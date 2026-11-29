@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-11-29T07:10:59Z",
+  "reviewedAt": "2026-11-29T13:09:20Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -12025,7 +12025,7 @@
       "precision": "area",
       "confidence": "claimed",
       "title": "Coalition says it intercepted two Houthi ballistic missiles aimed at Eastern Province",
-      "summary": "Coalition spokesman Turki al-Maliki claimed late on 28 Nov that air defences intercepted and destroyed two Houthi ballistic missiles fired towards Saudi Arabia's Eastern Province. He said debris fell without causing civilian casualties.",
+      "summary": "Coalition spokesman Turki al-Maliki claimed air defences destroyed Houthi ballistic missiles fired at the Eastern Province: two late on 28 Nov per KUNA, one early on 29 Nov over Al-Ahsa and Abqaiq per Arab News. No civilian casualties.",
       "sources": [
         {
           "publisher": "Kuwait Times (KUNA)",
@@ -12037,6 +12037,12 @@
           "publisher": "Kuwait Times (KUNA)",
           "title": "Coalition intercepts Houthi missiles fired at Riyadh, Eastern Province, strikes launch pad",
           "url": "https://kuwaittimes.com/article/54574/world/coalition-intercepts-houthi-missiles-fired-at-riyadh-eastern-province-strikes-launch-pad/",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites",
+          "url": "https://arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443",
           "date": "2026-11-29"
         }
       ]
@@ -12135,6 +12141,37 @@
       ]
     },
     {
+      "id": "2026-11-29-coalition-destroys-missile-launch-pad-saada",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi ballistic missile launch pad",
+      "place": "Saada governorate",
+      "country": "Yemen",
+      "lat": 16.94,
+      "lon": 43.7592,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Coalition says it destroyed a Houthi missile launch pad in Saada",
+      "summary": "Coalition spokesman Turki al-Maliki said coalition aircraft struck and destroyed a Houthi launch pad in Saada governorate early on 29 Nov, which he said had been used to fire ballistic missiles towards Jazan. No casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Kuwait Times (KUNA)",
+          "title": "Coalition intercepts Houthi missiles fired at Riyadh, Eastern Province, strikes launch pad",
+          "url": "https://kuwaittimes.com/article/54574/world/coalition-intercepts-houthi-missiles-fired-at-riyadh-eastern-province-strikes-launch-pad/",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Saudi Arabia intercepts missiles as Houthis target Riyadh, energy sites",
+          "url": "https://arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-coalition-intercepts-houthi-ballistic-missile-riyadh",
       "date": "2026-11-29",
       "time": null,
@@ -12192,6 +12229,68 @@
           "publisher": "Minute Mirror",
           "title": "US drone strike hits fishing boat off Iran’s coast, one missing",
           "url": "https://minutemirror.com.pk/us-drone-strike-hits-fishing-boat-off-irans-coast-one-missing-667083",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-irgc-claims-supertanker-mine-north-of-khasab",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed supertanker",
+      "place": "Strait of Hormuz, north of Khasab",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.1797,
+      "lon": 56.2475,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran says a supertanker hit a mine north of Khasab",
+      "summary": "Iran's IRGC Navy claimed, in a statement carried by IRIB, that a 'violating' supertanker carrying over 2 million barrels of crude struck a naval mine north of Oman's Khasab port on the morning of 29 Nov and exploded. It named no ship.",
+      "sources": [
+        {
+          "publisher": "Bernama (Anadolu)",
+          "title": "Iran Says 2 ‘Violating’ Oil Tankers Hit Sea Mines, Catch Fire In Strait Of Hormuz",
+          "url": "https://www.bernama.com/en/world/news.php?id=2641296",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Yeni Şafak (Anadolu)",
+          "title": "Iran says 2 ‘violating’ oil tankers hit sea mines, catch fire in Hormuz",
+          "url": "https://en.yenisafak.com/world/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-hormuz-3726130",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-irgc-claims-tanker-mine-eastern-hormuz",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran says a tanker hit a mine and caught fire in the eastern Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed, in a statement carried by IRIB, that a second 'violating' tanker struck a mine while exiting the Strait of Hormuz, in its eastern part, on the morning of 29 Nov and caught fire. It named no ship.",
+      "sources": [
+        {
+          "publisher": "Bernama (Anadolu)",
+          "title": "Iran Says 2 ‘Violating’ Oil Tankers Hit Sea Mines, Catch Fire In Strait Of Hormuz",
+          "url": "https://www.bernama.com/en/world/news.php?id=2641296",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Yeni Şafak (Anadolu)",
+          "title": "Iran says 2 ‘violating’ oil tankers hit sea mines, catch fire in Hormuz",
+          "url": "https://en.yenisafak.com/world/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-hormuz-3726130",
           "date": "2026-11-29"
         }
       ]
