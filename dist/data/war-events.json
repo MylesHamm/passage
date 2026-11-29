@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-11-29T13:09:20Z",
+  "reviewedAt": "2026-11-29T19:10:07Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -12198,6 +12198,37 @@
           "publisher": "Dawn",
           "title": "Saudi-led coalition says it destroyed ballistic missile launched towards Riyadh",
           "url": "https://www.dawn.com/live/iran-israel-war#2047847",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-houthis-say-saudi-strike-ras-isa-port",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Ras Isa fuel import port",
+      "place": "Ras Isa port, Hodeidah",
+      "country": "Yemen",
+      "lat": 15.2516,
+      "lon": 42.6078,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthi media say Saudi Arabia attacked Yemen's Ras Isa fuel port",
+      "summary": "Houthi-run Al Masirah TV claimed Saudi Arabia attacked Ras Isa port on 29 Nov, shortly after the coalition urged civilians to evacuate it. The coalition announced a 'military response' without confirming it. No casualties given.",
+      "sources": [
+        {
+          "publisher": "gCaptain (Reuters)",
+          "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts 'Military Response'",
+          "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "RTÉ",
+          "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
+          "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/",
           "date": "2026-11-29"
         }
       ]
