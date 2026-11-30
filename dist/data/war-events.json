@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-11-29T19:10:07Z",
+  "reviewedAt": "2026-11-30T01:09:34Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -11889,7 +11889,7 @@
       "precision": "area",
       "confidence": "confirmed",
       "title": "Armed men hijack cargo ship in the Gulf of Aden southwest of Balhaf",
-      "summary": "UKMTO said the master reported armed persons boarded a cargo ship about 64 nm southwest of Balhaf, Yemen, at 06:30 GMT on 28 Nov and were in command of it. AFP gave about 120 km. No group claimed it; the ship was not named.",
+      "summary": "UKMTO said armed persons boarded a cargo ship about 64 nm southwest of Balhaf at 06:30 GMT on 28 Nov, then later said they had left and the crew were safe. A security firm named it the Panama-flagged Marsa Virgo.",
       "sources": [
         {
           "publisher": "Kuwait Times (AFP)",
@@ -11902,6 +11902,12 @@
           "title": "Yemen airstrikes wound 15 as power plant burns, cargo ship hijacked",
           "url": "https://www.dailysabah.com/world/mid-east/yemen-airstrikes-wound-15-as-power-plant-burns-cargo-ship-hijacked",
           "date": "2026-11-28"
+        },
+        {
+          "publisher": "The Hans India (IANS)",
+          "title": "Hijackers leave cargo ship off Yemen, crew safe: UKMTO",
+          "url": "https://www.thehansindia.com/news/international/hijackers-leave-cargo-ship-off-yemen-crew-safe-ukmto-1146813",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -12203,21 +12209,77 @@
       ]
     },
     {
+      "id": "2026-11-29-coalition-intercepts-houthi-drone-three-cruise-missiles-western-region",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Western Saudi Arabia",
+      "place": "Western region",
+      "country": "Saudi Arabia",
+      "lat": 21.4225,
+      "lon": 39.8262,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it downed a Houthi drone and three cruise missiles over western region",
+      "summary": "The Saudi-led coalition claimed its air defences in the Western Region intercepted and destroyed one Houthi drone and three Houthi cruise missiles later on 29 Nov. No damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
+          "url": "https://www.arabnews.com/middle-east/coalition-says-it-hit-19-houthi-targets-in-response-to-attempted-attacks-on-civilians-3014523",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Houthis, Saudi-led coalition trade cross-border attacks as Yemen government forces acknowledge setbacks",
+          "url": "https://english.news.cn/20261130/64546b82e2004d51bf4b023c7eea4ef5/c.html",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-coalition-strikes-16-houthi-targets-saada-sanaa-amran",
+      "date": "2026-11-29",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi targets incl. leaders' headquarters",
+      "place": "Saada governorate",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Coalition says it destroyed 16 Houthi targets in Saada, Sanaa and Amran",
+      "summary": "The Saudi-led coalition said on 29 Nov it destroyed 16 Houthi targets in Sanaa, Saada and Amran governorates, including a Saada headquarters it said Houthi leaders used, after 19 launch-linked targets earlier. No casualties given.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
+          "url": "https://www.arabnews.com/middle-east/coalition-says-it-hit-19-houthi-targets-in-response-to-attempted-attacks-on-civilians-3014523",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-houthis-say-saudi-strike-ras-isa-port",
       "date": "2026-11-29",
       "time": null,
       "layer": "strikes-on-iran-yemen",
       "type": "air-strike",
-      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "actor": "Saudi-led coalition",
       "target": "Ras Isa fuel import port",
       "place": "Ras Isa port, Hodeidah",
       "country": "Yemen",
       "lat": 15.2516,
       "lon": 42.6078,
       "precision": "facility",
-      "confidence": "claimed",
-      "title": "Houthi media say Saudi Arabia attacked Yemen's Ras Isa fuel port",
-      "summary": "Houthi-run Al Masirah TV claimed Saudi Arabia attacked Ras Isa port on 29 Nov, shortly after the coalition urged civilians to evacuate it. The coalition announced a 'military response' without confirming it. No casualties given.",
+      "confidence": "confirmed",
+      "title": "Coalition says it hit five Houthi targets at Yemen's Ras Isa port",
+      "summary": "Houthi-run Al Masirah TV claimed Saudi Arabia attacked Ras Isa port on 29 Nov. Coalition spokesman Turki al-Maliki later said five targets linked to Houthi capabilities were hit there. No casualties were given.",
       "sources": [
         {
           "publisher": "gCaptain (Reuters)",
@@ -12230,6 +12292,18 @@
           "title": "Houthis threaten Saudi Red Sea ports as coalition mounts 'military response'",
           "url": "https://www.rte.ie/news/middle-east/2026/1129/1601052-saudi-arabia-yemen/",
           "date": "2026-11-29"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition says it struck Houthi targets in Yemen after attempted attacks on civilians",
+          "url": "https://www.arabnews.com/middle-east/coalition-says-it-hit-19-houthi-targets-in-response-to-attempted-attacks-on-civilians-3014523",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Houthis, Saudi-led coalition trade cross-border attacks as Yemen government forces acknowledge setbacks",
+          "url": "https://english.news.cn/20261130/64546b82e2004d51bf4b023c7eea4ef5/c.html",
+          "date": "2026-11-30"
         }
       ]
     },
