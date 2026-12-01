@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-01T13:11:31Z",
+  "reviewedAt": "2026-12-01T19:10:30Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -12700,6 +12700,130 @@
           "publisher": "Jordan News",
           "title": "Coalition Intercepts Two Houthi Cruise Missiles and Six Drones Targeting Saudi Arabia",
           "url": "https://www.jordannews.jo/Section-20/Middle-East/Coalition-Intercepts-Two-Houthi-Cruise-Missiles-and-Six-Drones-Targeting-Saudi-Arabia-59554",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-drone-attack-tanker-leader-exiting-hormuz",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Liberia-flagged crude oil tanker MT Leader",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Liberia-flagged tanker MT Leader targeted in drone attack while exiting Hormuz",
+      "summary": "India's shipping minister Sarbananda Sonowal said the Liberia-flagged crude tanker MT Leader was targeted in a drone attack on 1 Dec while exiting the Strait of Hormuz; all 10 Indian seafarers and the rest of the crew were safe.",
+      "sources": [
+        {
+          "publisher": "The Tribune (ANI)",
+          "title": "Liberia-flagged tanker carrying 10 Indians targeted in drone attack near Hormuz, crew reported safe",
+          "url": "https://www.tribuneindia.com/news/crude-oil-tanker/liberia-flagged-tanker-carrying-10-indians-targeted-in-drone-attack-near-hormuz-crew-reported-safe",
+          "date": "2026-12-01"
+        },
+        {
+          "publisher": "Free Press Journal (IANS)",
+          "title": "Drone Attack On Oil Tanker In Strait Of Hormuz, All 10 Indian Seafarers Safe, Confirms Sonowal",
+          "url": "https://freepressjournal.in/world/drone-attack-on-oil-tanker-in-strait-of-hormuz-all-10-indian-seafarers-safe-confirms-sonowal",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-houthi-missiles-kill-60-yemeni-soldiers-al-thuwaylah",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis (claimed by Yemeni military sources)",
+      "target": "Yemeni government military unit",
+      "place": "Al-Thuwaylah",
+      "country": "Saudi Arabia",
+      "lat": 17.525,
+      "lon": 43.6494,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+      "summary": "Yemeni military sources told AFP, in an unconfirmed claim, that three Houthi missiles hit a Yemeni government unit at Al-Thuwaylah in Saudi Arabia's Asir region overnight into 1 Dec, killing at least 60 soldiers and wounding over 150.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye (AFP)",
+          "title": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia: AFP",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia",
+          "date": "2026-12-01"
+        },
+        {
+          "publisher": "Yahoo News (AFP)",
+          "title": "Houthi strike kills 60 Yemeni soldiers across Saudi border",
+          "url": "https://www.yahoo.com/news/world/articles/houthi-strike-kills-60-yemeni-091719722.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-houthis-say-airstrike-hit-telecom-tower-khawkha",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Telecommunication tower",
+      "place": "Al-Khawkhah",
+      "country": "Yemen",
+      "lat": 13.8062,
+      "lon": 43.2494,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say an airstrike hit a telecom tower in Khawkha district, Hodeida",
+      "summary": "Houthi-run Al-Masirah claimed an airstrike hit a telecommunication tower in Khawkha district of Hodeida province on 1 Dec, AP reported. The Houthis blamed Saudi Arabia. No casualties were given.",
+      "sources": [
+        {
+          "publisher": "WRAL (AP)",
+          "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+          "url": "https://www.wral.com/news/ap/cc674-trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/",
+          "date": "2026-12-01"
+        },
+        {
+          "publisher": "Yahoo News (Investing.com, AP)",
+          "title": "Saudi-led coalition in Yemen intercepts strikes; Houthis report attacks on Sanaa",
+          "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-yemen-intercepts-152516879.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-houthis-say-strikes-hit-poultry-company-bani-al-harith",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Poultry company",
+      "place": "Bani al-Harith district, Sanaa",
+      "country": "Yemen",
+      "lat": 15.5135,
+      "lon": 44.2601,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say overnight airstrikes hit a poultry company in Sanaa's Bani al-Harith",
+      "summary": "Houthi-run Al-Masirah claimed overnight airstrikes into 1 Dec hit a poultry company in Sanaa's northern Bani al-Harith district, AP reported; Saba claimed six drones were shot down over Sanaa. The Houthis blamed Saudi Arabia.",
+      "sources": [
+        {
+          "publisher": "WRAL (AP)",
+          "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+          "url": "https://www.wral.com/news/ap/cc674-trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/",
+          "date": "2026-12-01"
+        },
+        {
+          "publisher": "Yahoo News (Investing.com, AP)",
+          "title": "Saudi-led coalition in Yemen intercepts strikes; Houthis report attacks on Sanaa",
+          "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-yemen-intercepts-152516879.html",
           "date": "2026-12-01"
         }
       ]
