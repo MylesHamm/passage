@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-01T07:08:56Z",
+  "reviewedAt": "2026-12-01T13:11:31Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -11809,6 +11809,37 @@
           "title": "Saudi-led coalition intercepts Houthi drone targeting Riyadh region",
           "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-drone-targeting-riyadh-region/4140370",
           "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27-houthi-drone-kills-three-thirtieth-street-taiz",
+      "date": "2026-11-27",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (claimed by Yemeni government)",
+      "target": "Civilians on a road",
+      "place": "Thirtieth Street, Taiz",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Yemeni army says Houthi drone killed three, including a child, in Taiz",
+      "summary": "Yemen's military claimed a projectile dropped by a Houthi drone hit a road on Thirtieth Street in Taiz, killing three, including a 10-year-old, and wounding one. The Taiz Human Rights Center said a bus was hit on 27 Nov.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Yemeni military claims 723 strikes on Houthis; says militia killed 3 civilians",
+          "url": "https://www.arabnews.pk/middle-east/yemeni-army-claims-723-strikes-on-houthis-says-militia-killed-3-civilians-3008444",
+          "date": "2026-11-29"
+        },
+        {
+          "publisher": "Yemen Monitor",
+          "title": "Human Rights Center Condemns Houthi Massacre That Claimed the Lives of 3 Civilians, Including a Child and His Father",
+          "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/189413",
+          "date": "2026-11-30"
         }
       ]
     },
