@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-11-30T13:12:04Z",
+  "reviewedAt": "2026-12-01T01:10:29Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -11875,6 +11875,37 @@
       ]
     },
     {
+      "id": "2026-11-27-tanker-hit-projectile-6nm-north-of-khasab",
+      "date": "2026-11-27",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Unnamed outbound tanker",
+      "place": "Strait of Hormuz, about 6 nm north of Khasab",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.2833,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "UKMTO says an outbound tanker was struck by a projectile 6 nm north of Khasab",
+      "summary": "UKMTO said on 30 Nov, in a late report, that an outbound tanker was struck by an unknown projectile about 6 nm north of Khasab, Oman, on Friday 27 Nov. No casualties or environmental impact were reported.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "UKMTO reports two tankers struck transiting through Hormuz",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz",
+          "date": "2026-11-30"
+        },
+        {
+          "publisher": "Dawn",
+          "title": "Vessel struck by unknown projectile north of Oman's Khasab while leaving Strait of Hormuz: UKMTO",
+          "url": "https://www.dawn.com/news/2048152/vessel-struck-by-unknown-projectile-north-of-omans-khasab-while-leaving-strait-of-hormuz-ukmto",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-armed-men-hijack-cargo-ship-southwest-of-balhaf",
       "date": "2026-11-28",
       "time": "06:30Z",
@@ -12143,6 +12174,56 @@
           "title": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iranian army",
           "url": "https://aa.com.tr/en/middle-east/oil-tanker-catches-fire-after-hitting-mine-in-strait-of-hormuz-iranian-army/4141730",
           "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-tanker-hit-projectile-13nm-northeast-of-limah",
+      "date": "2026-11-28",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Unnamed outbound tanker",
+      "place": "Strait of Hormuz, about 13 nm north-east of Limah",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.0951,
+      "lon": 56.5947,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "UKMTO says an outbound tanker was struck by a projectile 13 nm north-east of Limah",
+      "summary": "UKMTO said on 30 Nov that an outbound tanker was struck by an unknown projectile about 13 nm north-east of Limah, Oman, on Saturday 28 Nov. No casualties or environmental impact were reported.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "UKMTO reports two tankers struck transiting through Hormuz",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-tug-targeted-projectile-10nm-northeast-of-dibba",
+      "date": "2026-11-28",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Unnamed tug",
+      "place": "Gulf of Oman, about 10 nm north-east of Dibba",
+      "country": "United Arab Emirates (Gulf of Oman)",
+      "lat": 25.7344,
+      "lon": 56.3974,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "UKMTO says a tug was targeted by a projectile 10 nm north-east of Dibba",
+      "summary": "UKMTO said on 30 Nov that a tug was targeted with an unknown projectile about 10 nm north-east of Dibba, UAE, on Saturday 28 Nov. No casualties or environmental impact were reported.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "UKMTO reports two tankers struck transiting through Hormuz",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-reports-two-tankers-struck-transiting-through-strait-hormuz",
+          "date": "2026-11-30"
         }
       ]
     },
@@ -12490,6 +12571,43 @@
           "title": "US CENTCOM says it destroyed Iranian vessel \"attempting to lay sea mines\" in Strait of Hormuz",
           "url": "https://www.tribuneindia.com/news/iranian-sea-drone/us-centcom-says-it-destroyed-iranian-vessel-attempting-to-lay-sea-mines-in-strait-of-hormuz",
           "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-houthi-drone-attack-gas-facility-khamis-mushait",
+      "date": "2026-11-30",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Private gas facility",
+      "place": "Khamis Mushait",
+      "country": "Saudi Arabia",
+      "lat": 18.3,
+      "lon": 42.7333,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Houthi drones hit a gas facility in Khamis Mushait, Saudi-led coalition says",
+      "summary": "The Saudi-led coalition said Houthi drones attacked a gas facility in Khamis Mushait on 30 Nov, causing a limited fire with no injuries or impact on operations. Houthi spokesman Yahya Saree claimed a direct hit causing large fires.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Houthis claim responsibility for attack on gas facility in Saudi Arabia",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-responsibility-attack-gas-facility-saudi-arabia",
+          "date": "2026-11-30"
+        },
+        {
+          "publisher": "GMA News (Reuters)",
+          "title": "Saudi-led coalition says Yemen's Houthis attacked gas facility",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011255/saudi-led-coalition-says-yemen-s-houthis-attacked-gas-facility/story/",
+          "date": "2026-12-01"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Yemen's Houthis claim strike on Saudi gas facility",
+          "url": "https://english.news.cn/20261201/0a7c82dc131645e299106e2dbd8ca7c7/c.html",
+          "date": "2026-12-01"
         }
       ]
     }
