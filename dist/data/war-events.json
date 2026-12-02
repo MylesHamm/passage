@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-02T13:11:28Z",
+  "reviewedAt": "2026-12-02T19:15:01Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -12872,6 +12872,68 @@
       ]
     },
     {
+      "id": "2026-12-01-irgc-claims-tanker-mine-eastern-hormuz-night",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Eastern Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says two tankers hit naval mines, catch fire in Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 2 Dec that a second tanker struck a naval mine in the eastern Strait of Hormuz on the night of 1 Dec and caught fire, Trend reported. No ship or casualties were named; not independently verified.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Iran reports multiple tankers catching fire since yesterday after hitting mines in Strait of Hormuz",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Trend News Agency",
+          "title": "IRGC says two tankers hit naval mines, catch fire in Strait of Hormuz",
+          "url": "https://www.trend.az/iran/4253072.html",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-irgc-claims-tanker-mine-near-khasab-port-night",
+      "date": "2026-12-01",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Strait of Hormuz near Khasab port, Musandam",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.1797,
+      "lon": 56.2475,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says two tankers hit naval mines, catch fire in Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 2 Dec that a tanker struck a naval mine near Khasab port on the night of 1 Dec and caught fire, one of two more it announced that morning, Reuters reported. No ship was named; not verified.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Iran reports multiple tankers catching fire since yesterday after hitting mines in Strait of Hormuz",
+          "url": "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Trend News Agency",
+          "title": "IRGC says two tankers hit naval mines, catch fire in Strait of Hormuz",
+          "url": "https://www.trend.az/iran/4253072.html",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-irgc-claims-third-tanker-mine-north-of-musandam",
       "date": "2026-12-01",
       "time": null,
@@ -12934,6 +12996,99 @@
       ]
     },
     {
+      "id": "2026-12-02-coalition-destroys-missile-launch-platform-hajjah",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi ballistic missile launch platform",
+      "place": "Hajjah",
+      "country": "Yemen",
+      "lat": 15.6943,
+      "lon": 43.605,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Coalition says it destroyed a Houthi missile launch platform in Hajjah",
+      "summary": "Coalition spokesman Turki al-Maliki said on 2 Dec the coalition destroyed a ballistic missile launch platform in Hajjah that he said the Houthis had used in an attempted attack on the Jazan region that day. No casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Saudi air defenses intercept Houthi drones, missiles targeting Kingdom",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3008744",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi-led coalition says it destroyed missile launch platform in Yemen used by Houthis in 'attempted attack' on Jazan",
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-missile-launch-platform-in-yemen-used-by-houthis-in-attempted-attack-on-jazan/4145897",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-coalition-intercepts-houthi-ballistic-missile-jazan",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Jazan region",
+      "place": "Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Saudi-led coalition says it destroyed a Houthi ballistic missile aimed at Jazan",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 2 Dec that air defences intercepted and destroyed a Houthi ballistic missile launched toward the Jazan region, after Civil Defense alerts in Jazan and Khamis Mushait. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saud-led coalition says it destroyed Houthi ballistic missile targeting Jazan",
+          "url": "https://www.aa.com.tr/en/middle-east/saud-led-coalition-says-it-destroyed-houthi-ballistic-missile-targeting-jazan/4145782",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Saudi air defenses intercept Houthi drones, missiles targeting Kingdom",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3008744",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi-led coalition says it destroyed missile launch platform in Yemen used by Houthis in 'attempted attack' on Jazan",
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-missile-launch-platform-in-yemen-used-by-houthis-in-attempted-attack-on-jazan/4145897",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-coalition-intercepts-houthi-cruise-missile-western-region",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Western Saudi Arabia",
+      "place": "Western region",
+      "country": "Saudi Arabia",
+      "lat": 21.4225,
+      "lon": 39.8262,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi cruise missile aimed at the western region",
+      "summary": "The Saudi-led coalition claimed that on the evening of 2 Dec it intercepted and destroyed a cruise missile launched by the Houthis toward Saudi Arabia's western region, Arab News reported. No damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Saudi air defenses intercept Houthi drones, missiles targeting Kingdom",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3008744",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-coalition-intercepts-houthi-drone-riyadh",
       "date": "2026-12-02",
       "time": null,
@@ -12954,6 +13109,31 @@
           "publisher": "Arab News",
           "title": "Saudi air defenses intercept Houthi drone targeting Riyadh, ballistic missile targeting Jazan",
           "url": "https://www.arabnews.com/saudi-arabia/saudi-air-defenses-intercept-houthi-drone-targeting-riyadh-ballistic-missile-targeting-jazan-3014898",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-coalition-intercepts-houthi-drone-western-region",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Western Saudi Arabia",
+      "place": "Western region",
+      "country": "Saudi Arabia",
+      "lat": 21.4225,
+      "lon": 39.8262,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi drone aimed at the western region",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 2 Dec that Saudi air defences intercepted a Houthi drone launched toward the western region, Arab News reported. No damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Saudi air defenses intercept Houthi drones, missiles targeting Kingdom",
+          "url": "https://www.arabnews.pk/saudi-arabia/saudi-air-defenses-intercept-houthi-drones-missile-targeting-kingdom-3008744",
           "date": "2026-12-02"
         }
       ]
@@ -13041,6 +13221,37 @@
           "publisher": "Al-Monitor (Reuters)",
           "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
           "url": "https://www.al-monitor.com/originals/2026/12/iran-says-tanker-catches-fire-after-hitting-sea-mine-strait-hormuz",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-lng-tanker-glasgow-struck-projectile-hormuz",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Liberia-flagged LNG tanker MT Glasgow",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "LNG tanker struck in Hormuz strait: maritime agency",
+      "summary": "UKMTO said an LNG carrier was struck by an unknown projectile on 2 Dec while exiting the Gulf through the Strait of Hormuz; crew were reported safe. India's ports minister Sarbananda Sonowal named it as the Liberia-flagged MT Glasgow.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker hit by 'unknown projectile' while exiting Strait of Hormuz, UK maritime agency says",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency-says/4145593",
+          "date": "2026-12-02"
+        },
+        {
+          "publisher": "Arab News (AFP)",
+          "title": "LNG tanker struck in Hormuz strait: maritime agency",
+          "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3008780",
           "date": "2026-12-02"
         }
       ]
