@@ -19,7 +19,7 @@
     "check:events": "node scripts/check-events.mjs && node --test test/war-events.test.mjs test/curated-events.test.mjs test/ops-events.test.mjs"
   },
   "dependencies": {
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "wrangler": "4.149.0"
@@ -27,6 +27,7 @@
   "overrides": {
     "miniflare@5.20261006.1-alpha": {
       "undici": "7.30.1"
-    }
+    },
+    "ws": "$ws"
   }
 }
