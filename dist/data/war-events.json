@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-03T07:10:11Z",
+  "reviewedAt": "2026-12-03T13:12:29Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13164,6 +13164,37 @@
       ]
     },
     {
+      "id": "2026-12-02-houthi-drone-kills-four-children-tent-tur-al-bahah",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Tent of a displaced family, Khabat al-Rajaa area",
+      "place": "Khabat al-Rajaa, Tur al-Bahah district, Lahj",
+      "country": "Yemen",
+      "lat": 12.9995,
+      "lon": 44.4645,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Yemeni government says Houthi drone killed four children in displaced family's tent, Lahj",
+      "summary": "Yemen's Ministry of Information claimed a Houthi drone struck a displaced family's tent in Khabat al-Rajaa, Tur al-Bahah district, Lahj, around 9 pm on 2 Dec, killing four children and wounding six others. No Houthi comment.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Four children killed as Houthi drone strikes Yemen displaced family's tent",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-children-killed-houthi-drone-strikes-yemen-displaced-familys-tent",
+          "date": "2026-12-03"
+        },
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Houthi Attacks Follow Displaced Yemenis to Shelters in Lahj",
+          "url": "https://english.aawsat.com/arab-world/5348582-houthi-attacks-follow-displaced-yemenis-shelters-lahj",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-houthis-say-saudi-strikes-hit-hodeidah",
       "date": "2026-12-02",
       "time": null,
@@ -13308,6 +13339,37 @@
           "publisher": "Al Jazeera",
           "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-irgc-claims-tanker-mine-southern-route-hormuz",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says tanker hit sea mine in Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 3 Dec, via Fars, that an oil tanker leaving the Strait of Hormuz by what Iran calls the unauthorised southern route under US air cover hit a sea mine, exploded and caught fire, Reuters reported. It named no ship.",
+      "sources": [
+        {
+          "publisher": "WKZO (Reuters)",
+          "title": "Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+          "url": "https://wkzo.com/2026/12/03/irans-revolutionary-guards-say-tanker-hit-sea-mine-in-strait-of-hormuz/",
+          "date": "2026-12-03"
+        },
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Iran's Revolutionary Guards Say Tanker Hit Sea Mine in Strait of Hormuz",
+          "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
           "date": "2026-12-03"
         }
       ]
