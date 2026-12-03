@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-03T13:12:29Z",
+  "reviewedAt": "2026-12-03T19:12:23Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13195,6 +13195,31 @@
       ]
     },
     {
+      "id": "2026-12-02-houthis-say-saudi-backed-strike-kills-girl-hodeidah",
+      "date": "2026-12-02",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-backed forces (claimed by Houthis)",
+      "target": "Homes in Hodeidah",
+      "place": "Hodeidah",
+      "country": "Yemen",
+      "lat": 14.8022,
+      "lon": 42.9511,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi health ministry says Saudi-backed strike in Hodeidah killed a girl",
+      "summary": "The Houthi-run health ministry's spokesman claimed a Saudi-backed strike late on 2 Dec in the port city of Hodeidah killed a young girl, wounded 17 other people and destroyed three homes, AP reported.",
+      "sources": [
+        {
+          "publisher": "Bozeman Daily Chronicle (AP)",
+          "title": "Debris from intercepted Houthi missile in Riyadh injures 4, and other Mideast news",
+          "url": "https://www.bozemandailychronicle.com/wire/news/debris-from-intercepted-houthi-missile-in-riyadh-injures-4-and-other-mideast-news/article_42fe870c-7014-5186-9306-2ea53e132c04.html",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-houthis-say-saudi-strikes-hit-hodeidah",
       "date": "2026-12-02",
       "time": null,
@@ -13339,6 +13364,93 @@
           "publisher": "Al Jazeera",
           "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-houthis-claim-strike-king-khalid-airport-riyadh",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "King Khalid International Airport",
+      "place": "King Khalid International Airport, Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.9576,
+      "lon": 46.6988,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis claim strike on King Khalid International Airport in Riyadh",
+      "summary": "Houthi spokesman Yahya Saree claimed in a 3 Dec statement that the group struck King Khalid International Airport in Riyadh, causing damage. He gave no weapon or casualty details; no Saudi response was reported.",
+      "sources": [
+        {
+          "publisher": "The New Arab",
+          "title": "Houthis say Saudi officers killed, energy sites hit in new wave of strikes",
+          "url": "https://www.newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks",
+          "date": "2026-12-03"
+        },
+        {
+          "publisher": "This Is Beirut",
+          "title": "Houthis Claim 5 Attacks in Saudi Arabia",
+          "url": "https://thisisbeirut.com.lb/news/politics/houthis-claim-5-attacks-in-saudi-arabia",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-houthis-claim-strike-shuqaiq-power-plant",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Al-Shuqaiq power plant",
+      "place": "Al-Shuqaiq, Jazan",
+      "country": "Saudi Arabia",
+      "lat": 17.7167,
+      "lon": 42.0167,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim strike on Al-Shuqaiq power plant in Jazan province",
+      "summary": "Houthi spokesman Yahya Saree claimed in a 3 Dec statement that the group struck the Al-Shuqaiq power plant in Jazan province, causing damage. He gave no weapon or casualty details; no Saudi response was reported.",
+      "sources": [
+        {
+          "publisher": "The New Arab",
+          "title": "Houthis say Saudi officers killed, energy sites hit in new wave of strikes",
+          "url": "https://www.newarab.com/news/houthis-say-saudi-officers-killed-new-wave-attacks",
+          "date": "2026-12-03"
+        },
+        {
+          "publisher": "This Is Beirut",
+          "title": "Houthis Claim 5 Attacks in Saudi Arabia",
+          "url": "https://thisisbeirut.com.lb/news/politics/houthis-claim-5-attacks-in-saudi-arabia",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-houthis-say-airstrikes-hit-homes-sanaa-outskirts",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Unspecified (claimed by Houthis)",
+      "target": "Homes southeast of Sanaa",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi health ministry says airstrikes on Sanaa outskirts killed two",
+      "summary": "Houthi-run health ministry spokesman Anees al-Asbahi claimed airstrikes on the morning of 3 Dec hit homes in a small neighbourhood southeast of Sanaa, killing two people and wounding three, AP reported.",
+      "sources": [
+        {
+          "publisher": "Bozeman Daily Chronicle (AP)",
+          "title": "Debris from intercepted Houthi missile in Riyadh injures 4, and other Mideast news",
+          "url": "https://www.bozemandailychronicle.com/wire/news/debris-from-intercepted-houthi-missile-in-riyadh-injures-4-and-other-mideast-news/article_42fe870c-7014-5186-9306-2ea53e132c04.html",
           "date": "2026-12-03"
         }
       ]
