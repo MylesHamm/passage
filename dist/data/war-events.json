@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-04T07:10:00Z",
+  "reviewedAt": "2026-12-04T13:12:40Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13514,6 +13514,80 @@
           "title": "Iran's Revolutionary Guards Say Tanker Hit Sea Mine in Strait of Hormuz",
           "url": "https://english.aawsat.com/world/5348529-irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz",
           "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-irgc-claims-third-tanker-mine-near-musandam-night",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Strait of Hormuz near Musandam, Oman",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC claims a third tanker hit a mine near Musandam overnight into 4 Dec",
+      "summary": "Iran's IRGC Navy claimed on 4 Dec that since Thursday night (3 Dec) a third oil tanker struck a naval mine near the Musandam peninsula in the eastern strait and caught fire; two other tankers turned back. No ship named; not verified.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: IRGC says 3 tankers hit mines in Hormuz, 2 more left area",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+          "date": "2026-12-04"
+        },
+        {
+          "publisher": "Shafaq News",
+          "title": "Three tankers hit mines in Hormuz overnight",
+          "url": "https://shafaq.com/en/World/Three-tankers-hit-mines-in-Hormuz-overnight",
+          "date": "2026-12-04"
+        },
+        {
+          "publisher": "TASS (Russian state media)",
+          "title": "Three tankers hit sea mines in Hormuz — IRGC",
+          "url": "https://tass.com/world/2229649",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-irgc-claims-two-tankers-mines-north-of-khasab-night",
+      "date": "2026-12-03",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Two unnamed oil tankers",
+      "place": "Strait of Hormuz north of Khasab port, Musandam",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.1797,
+      "lon": 56.2475,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC claims two more tankers hit mines north of Khasab overnight into 4 Dec",
+      "summary": "Iran's IRGC Navy claimed on 4 Dec that since Thursday night (3 Dec) two oil tankers struck naval mines north of Oman's Khasab port, caught fire and could not continue. It named no ships or casualties; CENTCOM said main lanes were mine-free.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: IRGC says 3 tankers hit mines in Hormuz, 2 more left area",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+          "date": "2026-12-04"
+        },
+        {
+          "publisher": "Shafaq News",
+          "title": "Three tankers hit mines in Hormuz overnight",
+          "url": "https://shafaq.com/en/World/Three-tankers-hit-mines-in-Hormuz-overnight",
+          "date": "2026-12-04"
+        },
+        {
+          "publisher": "TASS (Russian state media)",
+          "title": "Three tankers hit sea mines in Hormuz — IRGC",
+          "url": "https://tass.com/world/2229649",
+          "date": "2026-12-04"
         }
       ]
     },
