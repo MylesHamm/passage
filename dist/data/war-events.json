@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-05T13:10:03Z",
+  "reviewedAt": "2026-12-05T19:10:00Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13710,6 +13710,37 @@
       ]
     },
     {
+      "id": "2026-12-05-coalition-intercepts-houthi-drone-southern-region",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Southern region",
+      "place": "Southern region (Asir)",
+      "country": "Saudi Arabia",
+      "lat": 18.2164,
+      "lon": 42.5053,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi drone launched towards the southern region",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 5 Dec that air defences intercepted and destroyed a Houthi drone launched towards Saudi Arabia's southern region. No target was named and no damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "NationPress",
+          "title": "Houthi missile strikes Farasan port pier, Saudi coalition says",
+          "url": "https://www.nationpress.com/international/houthi-missile-strikes-saudi-port-of-farasan",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-houthi-ballistic-missile-hits-farasan-port-pier",
       "date": "2026-12-05",
       "time": null,
@@ -13736,6 +13767,31 @@
           "publisher": "Middle East Eye",
           "title": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
           "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthi-media-say-coalition-raids-injure-12-sanaa-azal",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Al-Buhouth residential neighbourhood, Azal district",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi media say coalition air raids injured 12 in Sanaa's al-Buhouth neighbourhood",
+      "summary": "Houthi-affiliated media claimed coalition air raids on the al-Buhouth residential neighbourhood in Sanaa's Azal district on 5 Dec injured 12 people and damaged several homes, Al Jazeera reported. The coalition did not comment.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
           "date": "2026-12-05"
         }
       ]
