@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-05T07:09:34Z",
+  "reviewedAt": "2026-12-05T13:10:03Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13705,6 +13705,62 @@
           "publisher": "24 News HD (AFP)",
           "title": "Saudi-led coalition says downed missile, drone headed for Riyadh",
           "url": "https://www.24newshd.tv/05-Dec-2026/saudi-led-coalition-says-downed-missile-drone-headed-riyadh",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthi-ballistic-missile-hits-farasan-port-pier",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Farasan port pier",
+      "place": "Farasan port, Farasan Island",
+      "country": "Saudi Arabia",
+      "lat": 16.7,
+      "lon": 42.1167,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Saudi military says Houthi ballistic missile struck a pier at Farasan port",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 5 Dec that a Houthi ballistic missile struck a pier at Farasan port, causing limited damage and no casualties, and said it would be met with a response. The Houthis did not immediately comment.",
+      "sources": [
+        {
+          "publisher": "WRAL (AP)",
+          "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+          "url": "https://wral.com/news/ap/9e75a-saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
+          "url": "https://www.middleeasteye.net/news/Houthis-strike-Saudi-Red-Sea-port-attacks-kingdom-infrastructure-escalate",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthis-say-airstrike-hits-factory-sanaa",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Unspecified (claimed by Houthis)",
+      "target": "Factory",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say airstrike on a Sanaa factory killed one and wounded three",
+      "summary": "Houthi-run health ministry spokesman Anees al-Asbahi claimed an airstrike on a factory in Sanaa on 5 Dec killed one person and wounded three, AP reported; the Houthis said it was a Saudi strike. AP could not independently verify the claim.",
+      "sources": [
+        {
+          "publisher": "WRAL (AP)",
+          "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+          "url": "https://wral.com/news/ap/9e75a-saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
           "date": "2026-12-05"
         }
       ]
