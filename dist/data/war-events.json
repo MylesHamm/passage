@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-05T01:09:33Z",
+  "reviewedAt": "2026-12-05T07:09:34Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13623,6 +13623,31 @@
       ]
     },
     {
+      "id": "2026-12-04-yemen-government-says-16-coalition-strikes-taiz",
+      "date": "2026-12-04",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi positions, gatherings and equipment",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Yemeni government says coalition warplanes carried out 16 strikes on Houthis in Taiz",
+      "summary": "Yemen’s government claimed on 4 Dec that coalition warplanes carried out 16 strikes on Houthi positions, gatherings and equipment in Taiz governorate, AFP reported. No casualty figures were given.",
+      "sources": [
+        {
+          "publisher": "24 News HD (AFP)",
+          "title": "Saudi-led coalition says downed missile, drone headed for Riyadh",
+          "url": "https://www.24newshd.tv/05-Dec-2026/saudi-led-coalition-says-downed-missile-drone-headed-riyadh",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-coalition-intercepts-houthi-ballistic-missile-riyadh",
       "date": "2026-12-05",
       "time": null,
@@ -13649,6 +13674,37 @@
           "publisher": "Al Jazeera",
           "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-coalition-intercepts-houthi-drone-riyadh",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi drone targeting Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X early on 5 Dec that air defences intercepted and destroyed a Houthi drone targeting Riyadh, after a ballistic missile was downed. No damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Air defenses down Houthi missile, drone targeting Riyadh",
+          "url": "https://www.arabnews.com/saudi-arabia/air-defenses-down-houthi-missile-drone-targeting-riyadh-3015302",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "24 News HD (AFP)",
+          "title": "Saudi-led coalition says downed missile, drone headed for Riyadh",
+          "url": "https://www.24newshd.tv/05-Dec-2026/saudi-led-coalition-says-downed-missile-drone-headed-riyadh",
           "date": "2026-12-05"
         }
       ]
