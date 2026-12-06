@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-06T01:09:48Z",
+  "reviewedAt": "2026-12-06T07:10:42Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13803,6 +13803,68 @@
       ]
     },
     {
+      "id": "2026-12-05-coalition-says-it-struck-missile-launcher-dhamar",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi ballistic missile launcher",
+      "place": "Dhamar province",
+      "country": "Yemen",
+      "lat": 14.5427,
+      "lon": 44.4051,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it struck a Houthi ballistic missile launcher in Dhamar",
+      "summary": "The Saudi-led coalition claimed on 5 Dec that it struck a Houthi ballistic missile launcher in Dhamar that it said had been used to attack Riyadh, Anadolu reported. The Houthis did not confirm the strike.",
+      "sources": [
+        {
+          "publisher": "UA.NEWS (Anadolu)",
+          "title": "Saudi coalition says it struck missile launchers in Yemen",
+          "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-udari-po-puskovikh-ustanovkakh-u-emeni-anadolu-agency",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Gulf News (agencies)",
+          "title": "Middle East War: Houthis target Riyadh as US-Iran talks face deadlock",
+          "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-coalition-says-it-struck-missile-launcher-sanaa",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi ballistic missile launcher",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Coalition says it struck a Houthi ballistic missile launcher in Sanaa",
+      "summary": "The Saudi-led coalition claimed on 5 Dec that it struck a Houthi ballistic missile launcher in Sanaa that it said was used to attack Jizan, and posted video, Anadolu reported. The Houthis did not confirm the strike.",
+      "sources": [
+        {
+          "publisher": "UA.NEWS (Anadolu)",
+          "title": "Saudi coalition says it struck missile launchers in Yemen",
+          "url": "https://ua.news/en/dovkolo-svitu/saudivska-koalitsiia-zaiavila-pro-udari-po-puskovikh-ustanovkakh-u-emeni-anadolu-agency",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-houthi-ballistic-missile-hits-farasan-port-pier",
       "date": "2026-12-05",
       "time": null,
@@ -13859,6 +13921,68 @@
       ]
     },
     {
+      "id": "2026-12-05-houthi-tv-says-airstrikes-kill-six-al-salem-saada",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Residential house",
+      "place": "Al Salem district, Saada governorate",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi TV says two airstrikes on a house in Saada's Al Salem district killed six",
+      "summary": "Houthi-run al-Masirah TV claimed two Saudi airstrikes on a house in Al Salem district of Saada province on 5 Dec killed four children and two women, Xinhua and IANS reported. The claim was not independently verified.",
+      "sources": [
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 8 killed, 10 injured in fresh Saudi airstrikes",
+          "url": "https://english.news.cn/20261206/0e013a9481c04b74969c441e05b5973b/c.html",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Siasat Daily (IANS)",
+          "title": "Houthis claim Saudi airstrikes killed eight, injured 10 in Yemen",
+          "url": "https://www.siasat.com/houthis-claim-saudi-airstrikes-killed-eight-injured-10-in-yemen-3594377/",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthi-tv-says-five-strikes-hit-gas-facility-ibb",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Cooking gas facility",
+      "place": "Ibb governorate",
+      "country": "Yemen",
+      "lat": 13.9667,
+      "lon": 44.1833,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi TV says five airstrikes hit a cooking gas facility in Ibb",
+      "summary": "Houthi-run al-Masirah TV claimed five Saudi airstrikes hit a cooking gas facility in Ibb province on 5 Dec, Xinhua and IANS reported. No casualty figures were given and the claim was not independently verified.",
+      "sources": [
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 8 killed, 10 injured in fresh Saudi airstrikes",
+          "url": "https://english.news.cn/20261206/0e013a9481c04b74969c441e05b5973b/c.html",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Siasat Daily (IANS)",
+          "title": "Houthis claim Saudi airstrikes killed eight, injured 10 in Yemen",
+          "url": "https://www.siasat.com/houthis-claim-saudi-airstrikes-killed-eight-injured-10-in-yemen-3594377/",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-houthi-tv-says-saudi-attack-al-sabaha-fuel-depot",
       "date": "2026-12-05",
       "time": null,
@@ -13880,6 +14004,37 @@
           "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
           "url": "https://japantoday.com/category/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites",
           "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthi-tv-says-strikes-hit-telecoms-hodeidah",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Telecommunications infrastructure",
+      "place": "Hodeidah governorate",
+      "country": "Yemen",
+      "lat": 14.8022,
+      "lon": 42.9511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi TV says strikes on telecoms infrastructure in Hodeidah killed two, injured 10",
+      "summary": "Houthi-run al-Masirah TV claimed Saudi airstrikes on telecommunications infrastructure in Hodeidah province on 5 Dec killed two people, including a child, and injured 10, Xinhua and IANS reported. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 8 killed, 10 injured in fresh Saudi airstrikes",
+          "url": "https://english.news.cn/20261206/0e013a9481c04b74969c441e05b5973b/c.html",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Siasat Daily (IANS)",
+          "title": "Houthis claim Saudi airstrikes killed eight, injured 10 in Yemen",
+          "url": "https://www.siasat.com/houthis-claim-saudi-airstrikes-killed-eight-injured-10-in-yemen-3594377/",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -13998,6 +14153,43 @@
           "title": "Iran's Guards say five tankers catch fire in Hormuz Strait",
           "url": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317",
           "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-coalition-says-houthi-drones-destroyed-riyadh",
+      "date": "2026-12-06",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh region",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says air defences destroyed Houthi drones targeting the Riyadh area",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 6 Dec that air defences intercepted and destroyed Houthi drones aimed at the Riyadh area. Arab News reported three drones; Gulf News and Anadolu-based reports said one. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "tafs uz",
+          "title": "Saudi-led coalition intercepts Houthi drone flying toward the Riyadh region",
+          "url": "https://tafs.uz/en/2026/12/06/saudi-led-coalition-intercepts-houthi-drone-flying-toward-the-riyadh-region",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Gulf News (agencies)",
+          "title": "Middle East War: Houthis target Riyadh as US-Iran talks face deadlock",
+          "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
+          "date": "2026-12-06"
         }
       ]
     }
