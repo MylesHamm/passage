@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-05T19:10:00Z",
+  "reviewedAt": "2026-12-06T01:09:48Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -13623,6 +13623,68 @@
       ]
     },
     {
+      "id": "2026-12-04-tanker-at-anchor-hit-projectile-15nm-east-of-dibba",
+      "date": "2026-12-04",
+      "time": "20:06Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker at anchor",
+      "place": "Gulf of Oman, about 15 nm east of Dibba",
+      "country": "United Arab Emirates",
+      "lat": 25.6164,
+      "lon": 56.5437,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker at anchor struck by unknown projectile 15 nautical miles east of Dibba",
+      "summary": "UKMTO said, in a delayed report from military authorities, that a tanker at anchor was struck by an unknown projectile about 15 nm east of Dibba at 20:06 GMT on 4 Dec. Vessel and crew condition were unknown.",
+      "sources": [
+        {
+          "publisher": "APA",
+          "title": "UK maritime agency says tanker struck by projectile while at anchor in UAE",
+          "url": "https://en.apa.az/america/uk-maritime-agency-says-tanker-struck-by-projectile-while-at-anchor-in-uae-540442",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "Tankers off UAE coast hit by unidentified projectiles, UKMTO says",
+          "url": "https://www.jpost.com/middle-east/article-917176",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-tanker-hit-projectile-9nm-east-of-fujairah",
+      "date": "2026-12-04",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker",
+      "place": "Gulf of Oman, about 9 nm east of Fujairah",
+      "country": "United Arab Emirates",
+      "lat": 25.1221,
+      "lon": 56.5,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by projectile nine nautical miles east of Fujairah, crew injured",
+      "summary": "UKMTO said a projectile hit a tanker about 9 nm east of Fujairah on 4 Dec, causing an engine-room fire and injuring some crew, Reuters reported; AFP said several people were wounded. The ship was not named.",
+      "sources": [
+        {
+          "publisher": "Arab News (AFP)",
+          "title": "Iran's Guards say five tankers catch fire in Hormuz Strait",
+          "url": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "Tankers off UAE coast hit by unidentified projectiles, UKMTO says",
+          "url": "https://www.jpost.com/middle-east/article-917176",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-yemen-government-says-16-coalition-strikes-taiz",
       "date": "2026-12-04",
       "time": null,
@@ -13797,6 +13859,56 @@
       ]
     },
     {
+      "id": "2026-12-05-houthi-tv-says-saudi-attack-al-sabaha-fuel-depot",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Yemen Petroleum Company al-Sabaha fuel depot",
+      "place": "al-Sabaha, west of Sanaa",
+      "country": "Yemen",
+      "lat": 15.338,
+      "lon": 44.116,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi TV reports Saudi attack on al-Sabaha fuel depot near Sanaa",
+      "summary": "After the coalition told civilians to leave the al-Sabaha central fuel depot outside Sanaa on 5 Dec, Houthi-run Al Masirah TV claimed a Saudi attack on the site, giving no details, Reuters reported.",
+      "sources": [
+        {
+          "publisher": "Japan Today (Reuters)",
+          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
+          "url": "https://japantoday.com/category/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-houthis-claim-attack-riyadh-financial-district",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Financial district",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say they attacked Riyadh's financial district",
+      "summary": "The Houthis claimed on 5 Dec that they attacked Riyadh's financial district, after the coalition announced a 'decisive military response', Reuters reported. Reuters could not confirm the claim; no weapon type or damage was given.",
+      "sources": [
+        {
+          "publisher": "Japan Today (Reuters)",
+          "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
+          "url": "https://japantoday.com/category/world/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-houthis-say-airstrike-hits-factory-sanaa",
       "date": "2026-12-05",
       "time": null,
@@ -13817,6 +13929,74 @@
           "publisher": "WRAL (AP)",
           "title": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
           "url": "https://wral.com/news/ap/9e75a-saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-irgc-claims-five-tankers-explode-eastern-hormuz",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Iran (IRGC)",
+      "target": "Five oil tankers",
+      "place": "Eastern Strait of Hormuz",
+      "country": "Iran",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says five tankers struck by explosions and fires in eastern Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 5 Dec, via state TV, that five tankers doing ship-to-ship transfers on a southern route with tracking off were struck by explosions and fires. It named no ships or cause; not independently verified.",
+      "sources": [
+        {
+          "publisher": "Arab News (AFP)",
+          "title": "Iran's Guards say five tankers catch fire in Hormuz Strait",
+          "url": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Geo News (Reuters)",
+          "title": "Five tankers reportedly explode near Hormuz amid separate attacks on vessels off UAE",
+          "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tanker-hit-projectile-18nm-east-of-fujairah",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker",
+      "place": "Gulf of Oman, about 18 nm east of Fujairah",
+      "country": "United Arab Emirates",
+      "lat": 25.1218,
+      "lon": 56.6656,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by unknown projectile 18 nautical miles east of Fujairah, fire put out",
+      "summary": "UKMTO said a tanker was hit by a projectile about 18 nm east of Fujairah early on 5 Dec, causing a fire that was put out; all crew were safe and no environmental impact was reported. Vanguard said it was an India-flagged ship at anchor.",
+      "sources": [
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "Tankers off UAE coast hit by unidentified projectiles, UKMTO says",
+          "url": "https://www.jpost.com/middle-east/article-917176",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Arab News (AFP)",
+          "title": "Iran's Guards say five tankers catch fire in Hormuz Strait",
+          "url": "https://www.arabnews.com/middle-east/three-tankers-attacked-off-uae-maritime-agencies-3015317",
           "date": "2026-12-05"
         }
       ]
