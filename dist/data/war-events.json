@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-06T07:10:42Z",
+  "reviewedAt": "2026-12-06T13:10:01Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14122,6 +14122,37 @@
           "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
           "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-tanker-at-anchor-attacked-10nm-east-of-fujairah",
+      "date": "2026-12-05",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker at anchor",
+      "place": "Gulf of Oman, about 10 nm east of Fujairah",
+      "country": "United Arab Emirates",
+      "lat": 25.1221,
+      "lon": 56.5184,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker at anchor attacked 10 nautical miles east of Fujairah, three crew taken to hospital",
+      "summary": "UKMTO said on 5 Dec that a tanker at anchor about 10 nm east of Fujairah was attacked and three crew were taken to hospital, reclassifying the incident on a verified military report. It gave no time and did not name the ship.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker attacked off UAE’s Fujairah coast, UK maritime agency says",
+          "url": "https://aa.com.tr/en/middle-east/tanker-attacked-off-uae-s-fujairah-coast-uk-maritime-agency-says/4148929",
+          "date": "2026-12-05"
+        },
+        {
+          "publisher": "Al Jazeera (AFP)",
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+          "date": "2026-12-05"
         }
       ]
     },
