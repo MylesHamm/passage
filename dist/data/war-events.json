@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-07T13:12:55Z",
+  "reviewedAt": "2026-12-07T19:08:59Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14432,6 +14432,37 @@
           "title": "CENTCOM says it disabled commercial tanker 'trying to violate the naval blockade against Iran'",
           "url": "https://kvia.com/news/2026/12/06/centcom-says-it-disabled-commercial-tanker-trying-to-violate-the-naval-blockade-against-iran/",
           "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-coalition-intercepts-houthi-drone-western-region",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Western Saudi Arabia",
+      "place": "Western region",
+      "country": "Saudi Arabia",
+      "lat": 21.4225,
+      "lon": 39.8262,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi drone headed toward western Saudi Arabia",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X on 7 Dec that air defences intercepted and destroyed a Houthi drone launched toward western Saudi Arabia, Anadolu reported. He did not say where, or report casualties or damage.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
+          "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-houthi-drone-headed-toward-western-saudi-arabia/4150653",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "Express Tribune (Anadolu)",
+          "title": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
+          "url": "https://tribune.com.pk/story/2644408/saudi-led-coalition-says-it-intercepted-houthi-drone-headed-toward-western-saudi-arabia",
+          "date": "2026-12-07"
         }
       ]
     }
