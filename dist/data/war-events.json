@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-06T19:09:46Z",
+  "reviewedAt": "2026-12-07T01:10:42Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14219,6 +14219,37 @@
       ]
     },
     {
+      "id": "2026-12-06-coalition-intercepts-houthi-drones-southern-region",
+      "date": "2026-12-06",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Southern region",
+      "place": "Southern region (Asir)",
+      "country": "Saudi Arabia",
+      "lat": 18.2164,
+      "lon": 42.5053,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it destroyed Houthi drones launched towards the southern region",
+      "summary": "The Saudi-led coalition claimed on 6 Dec that it destroyed Houthi drones aimed at southern Saudi Arabia. Iran International reported one that morning; Arab News cited spokesman Turki al-Maliki as saying three. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Iran International",
+          "title": "Saudi-led coalition intercepts Houthi drone targeting southern Saudi Arabia",
+          "url": "https://www.iranintl.com/en/202612066048",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Houthi drone strike targets office tower in Riyadh, Civil Defense says",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-southern-region-3015404",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-coalition-says-houthi-drones-destroyed-riyadh",
       "date": "2026-12-06",
       "time": null,
@@ -14256,6 +14287,31 @@
       ]
     },
     {
+      "id": "2026-12-06-iran-army-claims-tanker-hit-mines-east-of-hormuz",
+      "date": "2026-12-06",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (army navy, claimed)",
+      "target": "Oil tanker",
+      "place": "East of the Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran's army says 'violating' tanker caught fire after hitting mines east of Hormuz",
+      "summary": "Iran's army navy claimed on 6 Dec that an oil tanker with its tracking systems off entered a forbidden area east of the Strait of Hormuz and caught fire after hitting naval mines. It named no ship; not independently verified.",
+      "sources": [
+        {
+          "publisher": "Social News XYZ (IANS)",
+          "title": "Iran's Army says 'violating' tanker caught fire after hitting mines in Hormuz Strait",
+          "url": "https://www.socialnews.xyz/2026/12/06/irans-army-says-violating-tanker-caught-fire-after-hitting-mines-in-hormuz-strait/",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-projectile-hits-al-faisaliah-tower-riyadh",
       "date": "2026-12-06",
       "time": null,
@@ -14288,6 +14344,62 @@
           "publisher": "News of Bahrain",
           "title": "Projectile hits Riyadh's Al Faisaliah Tower",
           "url": "https://newsofbahrain.com/en/article/projectile-hits-riyadhs-al-faisaliah-tower",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-tanker-hit-projectile-13nm-east-of-khor-fakkan",
+      "date": "2026-12-06",
+      "time": "05:56Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker at anchor",
+      "place": "Gulf of Oman, about 13 nm east of Khor Fakkan",
+      "country": "United Arab Emirates",
+      "lat": 25.3331,
+      "lon": 56.5896,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker at anchor struck by unknown projectile 13 nautical miles east of Khor Fakkan",
+      "summary": "UKMTO said a tanker at anchor about 13 nm east of Khor Fakkan was struck by an unknown projectile at 0556 UTC on 6 Dec; all crew were safe and accounted for and no environmental impact was reported. No attacker was named.",
+      "sources": [
+        {
+          "publisher": "Iran International",
+          "title": "Tanker struck by unknown projectile while at anchor off UAE coast, UKMTO says",
+          "url": "https://www.iranintl.com/en/202612064732",
+          "date": "2026-12-06"
+        },
+        {
+          "publisher": "Arab Times",
+          "title": "Tanker struck by unknown projectile off UAE's Khor Fakkan",
+          "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan/",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-us-aircraft-disables-tanker-fogas-gulf-of-oman",
+      "date": "2026-12-06",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "United States",
+      "target": "Angola-flagged tanker M/T Fogas",
+      "place": "Gulf of Oman",
+      "country": "Gulf of Oman",
+      "lat": 24.5,
+      "lon": 58.5,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "CENTCOM says US aircraft disabled tanker Fogas trying to breach Iran blockade",
+      "summary": "CENTCOM said a US military aircraft disabled the Angola-flagged tanker M/T Fogas with precision munitions in the Gulf of Oman after it left an Iranian port and ignored directions from US forces. It reported no crew injuries.",
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "CENTCOM says it disabled commercial tanker 'trying to violate the naval blockade against Iran'",
+          "url": "https://kvia.com/news/2026/12/06/centcom-says-it-disabled-commercial-tanker-trying-to-violate-the-naval-blockade-against-iran/",
           "date": "2026-12-06"
         }
       ]
