@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-07T01:10:42Z",
+  "reviewedAt": "2026-12-07T13:12:55Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14283,6 +14283,37 @@
           "title": "Middle East War: Houthis target Riyadh as US-Iran talks face deadlock",
           "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
           "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-coalition-says-houthis-attacked-farasan-power-plant",
+      "date": "2026-12-06",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Power plant",
+      "place": "Farasan Island",
+      "country": "Saudi Arabia",
+      "lat": 16.7,
+      "lon": 42.1167,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Coalition says Houthis attacked a power plant on Farasan Island",
+      "summary": "The Saudi-led coalition claimed late on 6 Dec that the Houthis attacked a power plant on Farasan Island in Jazan region, with no injuries reported, AFP and SANA reported. It gave no weapon type or extent of damage.",
+      "sources": [
+        {
+          "publisher": "Korea Times (AFP)",
+          "title": "Houthis strike Saudi skyscraper, Red Sea power plant",
+          "url": "https://www.koreatimes.co.kr/world/20261207/houthis-strike-saudi-skyscraper-red-sea-power-plant",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "SANA (Syrian state media)",
+          "title": "Houthi militia attacks power plant in southwestern Saudi Arabia, coalition says",
+          "url": "https://sana.sy/en/middle-east/2365697",
+          "date": "2026-12-07"
         }
       ]
     },
