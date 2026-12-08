@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-08T07:09:41Z",
+  "reviewedAt": "2026-12-08T13:10:42Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14705,6 +14705,74 @@
           "title": "Tanker struck by unidentified projectile in Strait of Hormuz - UKMTO",
           "url": "https://www.iranintl.com/en/202612070911",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-houthi-drone-hits-gas-station-khamis-mushait",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Private gas station",
+      "place": "Khamis Mushait",
+      "country": "Saudi Arabia",
+      "lat": 18.3,
+      "lon": 42.7333,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Houthi drone hits a gas station in Khamis Mushait, injuring four, coalition says",
+      "summary": "Coalition spokesman Turki al-Maliki said on 8 Dec that a drone launched by the Houthis struck a private gas station in Khamis Mushait, injuring four people according to preliminary estimates. No Houthi claim was reported.",
+      "sources": [
+        {
+          "publisher": "24 News HD (AFP)",
+          "title": "Saudi coalition says 4 injured after Houthi strike in country's south",
+          "url": "https://www.24newshd.tv/08-Dec-2026/saudi-coalition-says-4-injured-houthi-strike-country-s-south",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Saudi Arabia: Four injured in Houthi drone attack on gas station",
+          "url": "https://gulfnews.com/world/gulf/saudi/saudi-arabia-four-injured-in-houthi-drone-attack-on-gas-station-1.500775606",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition: Houthi drone targets Saudi gas facility, four people reported injured",
+          "url": "https://www.arabnews.pk/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3009341",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-small-boat-fires-on-cargo-ship-southeast-of-nishtun",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified armed persons",
+      "target": "Cargo ship",
+      "place": "Arabian Sea, about 103 nm southeast of Nishtun",
+      "country": "Yemen",
+      "lat": 14.6073,
+      "lon": 53.4377,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Small boat fires on cargo ship about 103 nm southeast of Nishtun, UKMTO says",
+      "summary": "UKMTO said a small red boat carrying six people approached a cargo ship about 103 nm southeast of Nishtun, Yemen, on 8 Dec and opened fire. The ship's armed security team returned fire and the boat left. Crew safe, no damage.",
+      "sources": [
+        {
+          "publisher": "Arab Times",
+          "title": "Cargo Ship Comes Under Fire Off Yemen",
+          "url": "https://www.arabtimesonline.com/news/cargo-ship-comes-under-fire-off-yemen/",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "JNS",
+          "title": "Cargo ship repels attack off Yemen's coast",
+          "url": "https://www.jns.org/news/world/cargo-ship-repels-attack-off-yemens-coast",
+          "date": "2026-12-08"
         }
       ]
     }
