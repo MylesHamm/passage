@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-08T13:10:42Z",
+  "reviewedAt": "2026-12-08T19:11:07Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14709,6 +14709,68 @@
       ]
     },
     {
+      "id": "2026-12-08-coalition-destroys-houthi-missile-launcher-saada",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi ballistic missile launch platform",
+      "place": "Saada governorate",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Saudi-led coalition says it destroyed a Houthi missile launch platform in Saada",
+      "summary": "The Saudi-led coalition said on 8 Dec that it destroyed a ballistic missile launch platform in Saada that it said the Houthis had used in that day's attack on Jazan. The Houthis did not comment.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-carried-out-missile-attack-jazan",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: US unveils new sanctions on Iran; Houthis attack Saudi gas station",
+          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-coalition-says-houthi-missile-attack-on-jazan",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Jazan region",
+      "place": "Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Saudi-led coalition says the Houthis carried out a missile attack on Jazan",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X on 8 Dec that the Houthis launched a missile attack on the Jazan region. He said no injuries were reported and authorities had begun work at the site. No Houthi claim was reported.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led coalition says Houthis carried out a missile attack on Jazan",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthis-carried-out-missile-attack-jazan",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: US unveils new sanctions on Iran; Houthis attack Saudi gas station",
+          "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-houthi-drone-hits-gas-station-khamis-mushait",
       "date": "2026-12-08",
       "time": null,
@@ -14741,6 +14803,62 @@
           "publisher": "Arab News",
           "title": "Coalition: Houthi drone targets Saudi gas facility, four people reported injured",
           "url": "https://www.arabnews.pk/saudi-arabia/coalition-houthi-drone-targets-saudi-gas-facility-four-people-reported-injured-3009341",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-houthi-tv-says-strikes-hit-poultry-plant-sanaa",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Poultry processing facility",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi TV says Saudi strikes hit a poultry plant in northern Sanaa",
+      "summary": "Houthi-run Al-Masirah TV claimed on 8 Dec that a new wave of Saudi strikes killed one person and wounded 10, and that a strike on a poultry processing facility in northern Sanaa damaged a bakery and homes, Xinhua reported. Not verified.",
+      "sources": [
+        {
+          "publisher": "Xinhua",
+          "title": "Yemen's Houthis report 1 killed, 10 wounded as Saudi airstrikes intensify",
+          "url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "NationPress",
+          "title": "Saudi airstrikes on Yemen kill 1, wound 10 in Sanaa: Houthis",
+          "url": "https://www.nationpress.com/all/saudi-strikes-kill-1-wound-10-in-yemen",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-irgc-claims-tanker-hit-mine-north-of-khasab",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Unnamed oil tanker",
+      "place": "Strait of Hormuz north of Khasab port, Musandam",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.1797,
+      "lon": 56.2475,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC claims an oil tanker hit a mine and caught fire north of Khasab",
+      "summary": "Iran's IRGC Navy claimed on 8 Dec that an oil tanker caught fire after striking a naval mine in waters north of Oman's Khasab port. It did not name the tanker or give crew or damage details; not independently verified.",
+      "sources": [
+        {
+          "publisher": "The National",
+          "title": "Qatar accuses Iran of hitting LNG tanker in Gulf",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/12/08/qatar-accuses-iran-of-hitting-lng-tanker-in-gulf/",
           "date": "2026-12-08"
         }
       ]
