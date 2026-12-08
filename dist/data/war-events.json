@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-07T19:08:59Z",
+  "reviewedAt": "2026-12-08T01:10:22Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14436,6 +14436,37 @@
       ]
     },
     {
+      "id": "2026-12-07-coalition-intercepts-houthi-ballistic-missile-riyadh",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Riyadh area",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi ballistic missile fired at Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed late on 7 Dec that air defences intercepted and destroyed a Houthi ballistic missile aimed at the Riyadh area, minutes after AFP heard a loud explosion across the city. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "Times of Israel (AFP)",
+          "title": "Saudi-led coalition intercepts Houthi missile fired at Riyadh",
+          "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-intercepts-houthi-missile-fired-at-riyadh",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-coalition-intercepts-houthi-drone-western-region",
       "date": "2026-12-07",
       "time": null,
@@ -14462,6 +14493,155 @@
           "publisher": "Express Tribune (Anadolu)",
           "title": "Saudi-led coalition says it intercepted Houthi drone headed toward western Saudi Arabia",
           "url": "https://tribune.com.pk/story/2644408/saudi-led-coalition-says-it-intercepted-houthi-drone-headed-toward-western-saudi-arabia",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-houthis-say-strike-on-hadda-market-kills-two-sanaa",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Market in Hadda neighbourhood",
+      "place": "Hadda, Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say dawn air raid on Sanaa market kills two restaurant workers",
+      "summary": "Houthi-run media claimed a Saudi air raid on a market in Sanaa's Hadda neighbourhood on 7 Dec killed two restaurant workers and wounded others, damaging homes and vehicles, AFP and Xinhua reported. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Al-Monitor (AFP)",
+          "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa",
+          "url": "https://english.news.cn/20261207/25beaac283b242899008adb1ffff74b5/c.html",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-houthis-say-strike-on-ibb-telecom-towers-kills-one",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Telecommunications towers",
+      "place": "Ibb governorate",
+      "country": "Yemen",
+      "lat": 13.9667,
+      "lon": 44.1833,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say strike on telecoms towers in Ibb kills one",
+      "summary": "Houthi media and Saba claimed a Saudi strike on telecommunications towers in Ibb province on 7 Dec killed one person and wounded four, AFP and Xinhua reported. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Al-Monitor (AFP)",
+          "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa",
+          "url": "https://english.news.cn/20261207/25beaac283b242899008adb1ffff74b5/c.html",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-houthis-say-strike-on-water-plant-kills-three-taiz",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Water plant",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on water plant in Taiz kills three",
+      "summary": "Houthi-run Saba claimed Saudi warplanes struck a water treatment plant in Taiz province on 7 Dec, killing three, AFP reported; al-Masirah TV called it a desalination plant and claimed three killed and six wounded, Xinhua said.",
+      "sources": [
+        {
+          "publisher": "Al-Monitor (AFP)",
+          "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa",
+          "url": "https://english.news.cn/20261207/25beaac283b242899008adb1ffff74b5/c.html",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-lng-tanker-hit-projectile-9nm-northeast-of-khasab",
+      "date": "2026-12-07",
+      "time": "16:32Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "LNG tanker",
+      "place": "Strait of Hormuz, about 9 nm northeast of Khasab",
+      "country": "Oman",
+      "lat": 26.2893,
+      "lon": 56.3682,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "LNG tanker on fire after projectile strike 9 nautical miles northeast of Khasab",
+      "summary": "UKMTO said an outbound LNG tanker was struck by an unknown projectile about 9 nm northeast of Khasab, Oman, at 1632 UTC on 7 Dec, causing a fire not yet fully contained; all crew were safe. The ship and attacker were not named.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "LNG tanker catches fire after projectile strike in Strait of Hormuz off Oman",
+          "url": "https://aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "gCaptain",
+          "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+          "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-tanker-struck-unknown-projectile-strait-of-hormuz",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker struck by unidentified projectile in Strait of Hormuz, UKMTO says",
+      "summary": "UKMTO said on 7 Dec that a tanker's company security officer reported the ship was struck by an unknown projectile in the Strait of Hormuz; all crew were safe and no damage or environmental impact was reported. No attacker was named.",
+      "sources": [
+        {
+          "publisher": "Iran International",
+          "title": "Tanker struck by unidentified projectile in Strait of Hormuz - UKMTO",
+          "url": "https://www.iranintl.com/en/202612070911",
           "date": "2026-12-07"
         }
       ]
