@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-08T01:10:22Z",
+  "reviewedAt": "2026-12-08T07:09:41Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14498,6 +14498,37 @@
       ]
     },
     {
+      "id": "2026-12-07-houthis-say-airstrike-on-house-kills-three-dhale",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "House",
+      "place": "Dhale governorate",
+      "country": "Yemen",
+      "lat": 13.6957,
+      "lon": 44.7314,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi airstrike on a house in Dhale kills three",
+      "summary": "Houthi-run Saba claimed a Saudi air raid in Dhale on 7 Dec killed three members of one family, AFP reported; a Houthi health official claimed the strike on a house killed three and wounded seven, AP said. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Al-Monitor (AFP)",
+          "title": "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-say-saudi-strikes-kill-9-after-riyadh-skyscraper-hit",
+          "date": "2026-12-07"
+        },
+        {
+          "publisher": "OPB (AP)",
+          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-houthis-say-strike-on-hadda-market-kills-two-sanaa",
       "date": "2026-12-07",
       "time": null,
@@ -14587,6 +14618,37 @@
           "title": "Yemen's Houthis report 6 killed in Saudi airstrikes as fresh blasts rock Sanaa",
           "url": "https://english.news.cn/20261207/25beaac283b242899008adb1ffff74b5/c.html",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07-irgc-claims-three-tankers-hit-mines-hormuz",
+      "date": "2026-12-07",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC, claimed)",
+      "target": "Three oil tankers",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says three tankers caught fire after hitting mines in Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 7 Dec that three tankers on an 'unauthorized' southern route hit mines and caught fire, one east of the strait and two west of Oman's Al Ghanam Island. It named no ships; AP could not verify the claim.",
+      "sources": [
+        {
+          "publisher": "OPB (AP)",
+          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "url": "https://www.opb.org/article/2026/12/07/iran-says-3-oil-tankers-struck-mines-in-the-strait-of-hormuz-and-other-mideast-news/",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "3 \"violating\" oilers exploded after colliding with mines in Hormuz Strait: Iran's IRGC",
+          "url": "https://english.news.cn/20261208/c389a8bc98f8420c9a90480b7148fc4b/c.html",
+          "date": "2026-12-08"
         }
       ]
     },
