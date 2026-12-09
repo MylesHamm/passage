@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-09T01:09:34Z",
+  "reviewedAt": "2026-12-09T07:10:18Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14808,6 +14808,68 @@
       ]
     },
     {
+      "id": "2026-12-08-houthi-media-say-strikes-kill-two-taiz",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Unspecified sites",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi media say Saudi strikes killed two in Taiz province",
+      "summary": "Houthi media claimed on 8 Dec that Saudi-led coalition strikes killed two people in Taiz province, AFP reported. No location within the province was given. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Latin Times",
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "The Sun Malaysia (AFP)",
+          "title": "Houthis threaten Riyadh landmark after deadly strikes",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/houthis-threaten-riyadh-landmark-after-deadly-strikes/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-houthi-media-say-two-strikes-kill-four-bani-al-harith",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Bani al-Harith area, including a power station",
+      "place": "Bani al-Harith district, Sanaa",
+      "country": "Yemen",
+      "lat": 15.5135,
+      "lon": 44.2601,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi media say two Saudi strikes killed four in Sanaa's Bani al-Harith area",
+      "summary": "Houthi media claimed on 8 Dec that two Saudi-led coalition strikes on the Bani al-Harith area of Sanaa, one of which hit a power station, killed four people, AFP reported. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Latin Times",
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "The Sun Malaysia (AFP)",
+          "title": "Houthis threaten Riyadh landmark after deadly strikes",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/houthis-threaten-riyadh-landmark-after-deadly-strikes/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-houthi-tv-says-strikes-hit-poultry-plant-sanaa",
       "date": "2026-12-08",
       "time": null,
@@ -14835,6 +14897,74 @@
           "title": "Saudi airstrikes on Yemen kill 1, wound 10 in Sanaa: Houthis",
           "url": "https://www.nationpress.com/all/saudi-strikes-kill-1-wound-10-in-yemen",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-houthis-say-strike-hit-khamseen-hospital-perimeter-sanaa",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Perimeter of Khamseen hospital",
+      "place": "Khamseen hospital, Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike damaged the perimeter of Khamseen hospital in Sanaa",
+      "summary": "The Houthi-run health ministry claimed on 8 Dec that the Saudi-led coalition targeted the perimeter of the Khamseen hospital in southern Sanaa, causing damage but no casualties, AFP reported. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Latin Times",
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "The Sun Malaysia (AFP)",
+          "title": "Houthis threaten Riyadh landmark after deadly strikes",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/houthis-threaten-riyadh-landmark-after-deadly-strikes/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-houthis-say-strike-on-al-hafa-power-station-injures-25",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Al-Hafa power station",
+      "place": "Al-Hafa power station, Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on Al-Hafa power station in Sanaa injured 25",
+      "summary": "The Houthi-run health ministry claimed on 8 Dec that a Saudi-led coalition strike on the Al-Hafa power station in Sanaa's Al Sabeen area injured 25 people, including women and children. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "TASS (Russian state media)",
+          "title": "Two dozen people injured in Saudi coalition strike on power substation in Sanaa",
+          "url": "https://tass.com/world/2231511",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Latin Times",
+          "title": "Yemen, Saudi Arabia Trade Heavy Strikes as Houthis Claim 128 Raids in 24 Hours; Ceasefire Collapse Deepens",
+          "url": "https://www.latintimes.com/houthis-claim-128-saudi-strikes-yemen-602422",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "The Sun Malaysia (AFP)",
+          "title": "Houthis threaten Riyadh landmark after deadly strikes",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/houthis-threaten-riyadh-landmark-after-deadly-strikes/",
+          "date": "2026-12-09"
         }
       ]
     },
@@ -14908,8 +15038,8 @@
       "lon": 46.6744,
       "precision": "facility",
       "confidence": "confirmed",
-      "title": "Houthi missile attack damages Riyadh's Kingdom Centre tower",
-      "summary": "Coalition spokesman Turki al-Maliki said early on 9 Dec that two Houthi ballistic missiles aimed at Riyadh were intercepted and a tower damaged. A Reuters reporter saw a missile near Kingdom Centre; owner Alwaleed bin Talal said it was hit.",
+      "title": "Houthi missile attack damages Riyadh's Kingdom Centre tower, injuring 13",
+      "summary": "Coalition spokesman Turki al-Maliki said on 9 Dec that two Houthi ballistic missiles aimed at Riyadh were intercepted and a tower damaged. Saudi Civil Defence said 13 people, seven Saudis and six foreigners, were hurt at Kingdom Centre.",
       "sources": [
         {
           "publisher": "Yahoo News (Reuters)",
@@ -14933,6 +15063,12 @@
           "publisher": "Arab News",
           "title": "Tower sustains material damage as Coalition stops two ballistic missiles in Riyadh",
           "url": "https://www.arabnews.com/saudi-arabia/tower-sustains-material-damage-as-coalition-stops-two-ballistic-missiles-in-riyadh-3015733",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "Al Jazeera (AFP, Reuters)",
+          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
           "date": "2026-12-09"
         }
       ]
