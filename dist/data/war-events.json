@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-09T13:09:58Z",
+  "reviewedAt": "2026-12-09T19:10:35Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15068,6 +15068,37 @@
       ]
     },
     {
+      "id": "2026-12-09-coalition-says-it-downed-two-drones-toward-riyadh",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh region",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it downed two Houthi drones headed for Riyadh and a missile in the west",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X on 9 Dec, after the Kingdom Centre strike, that air defences destroyed two Houthi drones launched toward the Riyadh region and a missile fired toward the western region. No damage reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "13 wounded after projectile hits Riyadh tower",
+          "url": "https://arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "SANA (Syrian state)",
+          "title": "Saudi-led coalition intercepts two Houthi drones, missile",
+          "url": "https://sana.sy/en/middle-east/2366585/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-houthi-missile-attack-damages-kingdom-centre-riyadh",
       "date": "2026-12-09",
       "time": null,
@@ -15112,6 +15143,81 @@
           "publisher": "Al Jazeera (AFP, Reuters)",
           "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
           "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-houthis-say-air-raids-hit-tax-building-sanaa",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Tax authority building, al-Sabeen district",
+      "place": "Tax authority building, al-Sabeen district, Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say air raids hit a tax authority building in Sanaa's al-Sabeen district",
+      "summary": "The Houthis claimed air raids on 9 Dec hit a tax authority building in Sanaa's al-Sabeen district, Al Jazeera reported. The Saudi-led coalition did not comment. No casualty figure was given for this strike.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-houthis-say-air-raids-hit-telecom-network-haydan",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Telecommunications network",
+      "place": "Haydan district, Saada",
+      "country": "Yemen",
+      "lat": 16.8333,
+      "lon": 43.55,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say air raids hit a telecommunications network in Saada's Haydan district",
+      "summary": "The Houthis claimed air raids on 9 Dec hit a telecommunications network in Haydan district, Saada governorate, Al Jazeera reported. No casualty figure was given.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-houthis-say-air-raids-hit-two-fuel-stations-taiz",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Two fuel stations",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say air raids hit two fuel stations in Taiz governorate",
+      "summary": "The Houthis claimed air raids on 9 Dec hit two fuel stations in Taiz governorate, Al Jazeera reported. No location within the province or casualty figure was given.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
+          "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
           "date": "2026-12-09"
         }
       ]
