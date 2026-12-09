@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-09T07:10:18Z",
+  "reviewedAt": "2026-12-09T13:09:58Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -14945,8 +14945,8 @@
       "lon": 44.191,
       "precision": "city",
       "confidence": "claimed",
-      "title": "Houthis say Saudi strike on Al-Hafa power station in Sanaa injured 25",
-      "summary": "The Houthi-run health ministry claimed on 8 Dec that a Saudi-led coalition strike on the Al-Hafa power station in Sanaa's Al Sabeen area injured 25 people, including women and children. Not independently verified.",
+      "title": "Houthis say Saudi strike on Al-Hafa power station in Sanaa killed at least eight",
+      "summary": "The Houthi-run health ministry first claimed on 8 Dec that a Saudi-led strike on Al-Hafa power station in Sanaa's Al Sabeen area injured 25. It later said 8 were killed and 51 wounded; Houthi-run Saba cited 11 killed. Unverified.",
       "sources": [
         {
           "publisher": "TASS (Russian state media)",
@@ -14964,6 +14964,18 @@
           "publisher": "The Sun Malaysia (AFP)",
           "title": "Houthis threaten Riyadh landmark after deadly strikes",
           "url": "https://thesun.my/news/malaysia-news/people-issues/houthis-threaten-riyadh-landmark-after-deadly-strikes/",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "TheJournal.ie (AFP)",
+          "title": "Houthis strike landmark Kingdom Tower in Saudi Arabia, injuring 13 people",
+          "url": "https://www.thejournal.ie/houthis-strike-landmark-kingdom-tower-in-saudi-arabia-riyadh-7252552-Dec2026/",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led air strike kills 11 civilians in Sanaa: Report",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-air-strike-kills-11-civilians-sanaa-report",
           "date": "2026-12-09"
         }
       ]
@@ -15021,6 +15033,37 @@
           "title": "Cargo ship repels attack off Yemen's coast",
           "url": "https://www.jns.org/news/world/cargo-ship-repels-attack-off-yemens-coast",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-yemen-government-air-force-strikes-sanaa-airport",
+      "date": "2026-12-08",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Yemeni government air force",
+      "target": "Houthi sites, including a drone storage hangar",
+      "place": "Sanaa International Airport",
+      "country": "Yemen",
+      "lat": 15.4763,
+      "lon": 44.2197,
+      "precision": "facility",
+      "confidence": "confirmed",
+      "title": "Yemen's government says its air force struck Houthi sites at and near Sanaa airport",
+      "summary": "Yemeni Information Ministry official Fayyad al-Numan said on 8 Dec the government air force struck Houthi sites in Sanaa: one blast inside the airport, two east of it in Bani al-Harith, and a drone hangar nearby. No casualty figures given.",
+      "sources": [
+        {
+          "publisher": "A News (Anadolu Agency)",
+          "title": "Yemen says its air force struck Houthi sites in Sanaa",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/08/yemen-says-its-air-force-struck-houthi-sites-in-sanaa",
+          "date": "2026-12-08"
+        },
+        {
+          "publisher": "Daily Times (agencies)",
+          "title": "Yemen says its air force struck Houthi sites in Sanaa",
+          "url": "https://dailytimes.com.pk/1593296/yemen-says-its-air-force-struck-houthi-sites-in-sanaa/",
+          "date": "2026-12-09"
         }
       ]
     },
