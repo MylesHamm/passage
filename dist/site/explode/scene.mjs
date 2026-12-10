@@ -1,0 +1,340 @@
+// The exploded home page. The top of the page is laid out inside one drawable
+// canvas and drawn by WebGL as layers (renderer.mjs). Scrolling through the tall
+// section lifts the layers apart and turns the camera; a drag turns it further,
+// a double click turns it back, and the toggle overrides the scroll until the
+// next scroll. Every drawn piece tells the browser where it sits on screen, so
+// links and the button stay clickable and focusable.
+//
+// The loop: ask for a paint, mark the pieces the browser says changed, upload
+// those (uploads only work inside a paint event), then draw. Builds that send no
+// paint event when nothing changed get a plain frame instead. Nothing runs while
+// the section is off screen.
+import { createRenderer } from './renderer.mjs';
+import { SHEET, camera, clamp, cssMatrix, explodeFromScroll, fitScale, screenMatrix, stepSpring } from './math.mjs';
+
+const DEG = Math.PI / 180;
+const YAW = -24 * DEG, TILT = 50 * DEG;            // the exploded view
+const TILT_MIN = 0.12, TILT_MAX = 1.3, YAW_TURN = 0.9;   // how far a drag may turn it (radians)
+const LIFT = 70, STAGGER = 12, THICK = 8;          // CSS px at e = 1: height per layer, the cards' extra step, wall depth
+const DPR_CAP = 2, TEX_CAP = 4096, FAIL_MS = 3000;
+const SUN = (() => { const v = [-0.38, -0.5, 0.78], l = Math.hypot(...v); return v.map(x => x / l); })();
+const INTERACTIVE = 'a[href],button,input,select,textarea,label,summary,[contenteditable]';
+const APART = 'Put it back together', TOGETHER = 'Take it apart';
+
+// The alpha of a computed colour such as rgb(24, 24, 24), rgba(0, 0, 0, 0) or color(srgb 0 0 0 / 0.5).
+const alphaOf = color => {
+  if (!color || color === 'transparent') return 0;
+  const parts = color.match(/[\d.]+%?/g) || [];
+  return parts.length < 4 ? 1 : parseFloat(parts[3]) / (parts[3].endsWith('%') ? 100 : 1);
+};
+const radiusOf = (value, w, h) => {
+  const r = parseFloat(value) || 0;
+  return Math.min(value.endsWith('%') ? r / 100 * Math.min(w, h) : r, Math.min(w, h) / 2);
+};
+
+/** Mounts the exploded view: pieces are [{ el, depth, kind }] bottom to top inside the sheet. Returns { destroy() }, or null after calling onFail. */
+export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, onReady, onFail }) {
+  let R = null;
+  try { R = createRenderer(canvas); } catch { R = null; }
+  if (!R) { onFail?.(new Error('The WebGL2 renderer could not start')); return null; }
+
+  let cards = 0;
+  const items = pieces.map(({ el, depth = 0, kind }) => ({
+    el, depth, kind, layer: R.layer(), style: el.getAttribute('style'),
+    lift: depth * LIFT + (kind === 'card' ? STAGGER * (cards++ % 3) : 0),
+    x: 0, y: 0, w: 0, h: 0, tw: 0, th: 0, radius: 0, alpha: 1, thick: 0, shadow: false, stale: true, up: false, css: '',
+  }));
+  const byEl = new Map(items.map(p => [p.el, p]));
+  const hasPaint = typeof canvas.requestPaint === 'function';
+
+  // e springs toward the goal; yaw and tilt are the drag's turn on top of the exploded view.
+  const st = { e: 0, v: 0, yaw: 0, tilt: 0, yawT: 0, tiltT: 0 };
+  let vw = canvas.clientWidth, vh = canvas.clientHeight, device = null;
+  let scrollGoal = 0, override = null, overrideY = 0, drag = null, last = 0;
+  let visible = false, pending = false, ticket = 0, layoutDirty = true, ready = false, dead = false, failTimer = 0;
+  let probed = false, hit = 'none';
+
+  const goal = () => override ?? scrollGoal;
+  const progress = () => {
+    const r = section.getBoundingClientRect(), span = r.height - stage.offsetHeight;
+    return span > 0 ? clamp(-r.top / span) : 0;
+  };
+  const label = () => {
+    const text = goal() > 0.5 ? APART : TOGETHER;
+    if (toggle && toggle.textContent !== text) toggle.textContent = text;
+  };
+  const setOverride = value => { override = value; overrideY = scrollY; label(); };
+
+  // Where each piece sits in the sheet (CSS px) and how it is drawn: from its computed style.
+  function measure() {
+    layoutDirty = false;
+    for (const p of items) {
+      const [x, y, w, h] = boxOf(p.el), cs = getComputedStyle(p.el);
+      if (Math.abs(w - p.w) > 0.5 || Math.abs(h - p.h) > 0.5) p.stale = true;
+      const solid = alphaOf(cs.backgroundColor) > 0.02 || cs.backgroundImage !== 'none';
+      Object.assign(p, {
+        x, y, w, h, radius: radiusOf(cs.borderTopLeftRadius, w, h), alpha: clamp(parseFloat(cs.opacity) || 0),
+        thick: solid ? (p.depth ? THICK : THICK * 2) : 0, shadow: p.depth > 0 && (solid || cs.boxShadow !== 'none'),
+      });
+    }
+  }
+  // A piece's layout box in the sheet. Not getBoundingClientRect: inside the canvas that follows where the piece is drawn.
+  function boxOf(el) {
+    let x = 0, y = 0;
+    for (let n = el; n && n !== sheet; n = n.offsetParent) { x += n.offsetLeft + (n === el ? 0 : n.clientLeft); y += n.offsetTop + (n === el ? 0 : n.clientTop); }
+    return [x, y, ...sizeOf(el)];
+  }
+  // The exact border box size (offsetWidth rounds to whole px, which would stretch the picture a little).
+  function sizeOf(el) {
+    const cs = getComputedStyle(el), px = name => parseFloat(cs[name]) || 0;
+    let w = parseFloat(cs.width), h = parseFloat(cs.height);
+    if (cs.boxSizing !== 'border-box') {
+      w += px('paddingLeft') + px('paddingRight') + px('borderLeftWidth') + px('borderRightWidth');
+      h += px('paddingTop') + px('paddingBottom') + px('borderTopWidth') + px('borderBottomWidth');
+    }
+    return Math.abs(w - el.offsetWidth) < 1 && Math.abs(h - el.offsetHeight) < 1 ? [w, h] : [el.offsetWidth, el.offsetHeight];
+  }
+
+  // Changed pieces, and pieces whose upload size no longer matches the stage, get a fresh texture
+  // (in motion a few percent off is fine; the flat page wants one texel per device pixel).
+  const texScale = () => Math.min(devicePixelRatio || 1, DPR_CAP) * fitScale({ width: vw, height: vh });
+  function upload() {
+    const k = texScale(), slack = n => st.e > 0 ? Math.max(2, n * 0.03) : 0;
+    let n = 0;
+    for (const p of items) {
+      if (!p.w || !p.h) continue;
+      const f = Math.min(k, TEX_CAP / Math.max(p.w, p.h)), tw = Math.max(1, Math.round(p.w * f)), th = Math.max(1, Math.round(p.h * f));
+      if (!p.stale && !p.again && Math.abs(tw - p.tw) <= slack(tw) && Math.abs(th - p.th) <= slack(th)) continue;
+      try {
+        R.upload(p.layer, p.el, tw, th);
+        // At a new size the browser may still hand over the picture painted for the old one: take it again at the next paints.
+        p.again = tw !== p.tw || th !== p.th ? 2 : Math.max(0, (p.again || 0) - 1);
+        Object.assign(p, { tw, th, stale: false, up: true });
+        n++;
+      } catch { /* no snapshot yet: the next paint brings one */ }
+    }
+    if (items.some(p => p.again)) need();
+    return n;
+  }
+  const allUp = () => items.every(p => p.up || !p.w || !p.h);
+
+  // How hit testing follows the picture: 'geometry', 'transform' or 'none'. The current
+  // API takes updateElementGeometry (a CSS transform there would also change the
+  // uploaded picture). Earlier builds may lack it or ignore it: move the page piece to
+  // a small box and ask what is under a spot inside that box and a spot it left
+  // (fresh spots each time, as hit test results are cached).
+  function probe() {
+    probed = true;
+    const api = typeof canvas.updateElementGeometry === 'function';
+    if (R.generation === 'current') return api ? 'geometry' : 'none';
+    if (!api) return 'transform';
+    const page = items[0], box = canvas.getBoundingClientRect(), others = items.slice(1);
+    const over = (x, y) => page.el.contains(document.elementFromPoint(box.left + x, box.top + y));
+    const clear = (x, y) => box.top + y > 0 && y < innerHeight - box.top && !others.some(q => x > q.x - 8 && x < q.x + q.w + 8 && y > q.y - 8 && y < q.y + q.h + 8);
+    try {
+      canvas.updateElementGeometry(page.el, { canvasTransform: new DOMMatrix([0.02, 0, 0, 0.02, 2, 2]) });
+      for (let y = 40; y < Math.min(page.h, vh); y += 48) for (let x = 40; x < Math.min(page.w, vw); x += 48) if (clear(x, y)) return over(3, 3) && !over(x, y) ? 'geometry' : 'transform';
+      return 'transform';
+    } catch { probed = false; return 'none'; }   // no snapshot yet: ask again at the next paint
+  }
+
+  // Tell the browser where each piece is drawn, so clicks and focus land on it.
+  function place(vp) {
+    for (const p of items) {
+      if (!p.w || !p.h || hit === 'none') continue;
+      const m = screenMatrix(vp, p.O, p.ex, p.ey, p.w, p.h, vw, vh);
+      if (hit === 'geometry') { try { canvas.updateElementGeometry(p.el, { canvasTransform: new DOMMatrix(m) }); } catch { /* no snapshot yet: placed next frame */ } continue; }
+      // Earlier builds: a CSS transform moves the hit box and leaves the picture alone.
+      const css = `matrix3d(${cssMatrix(m, p.x, p.y).map(v => +v.toFixed(6)).join(',')})`;
+      if (p.css !== css) { p.css = css; p.el.style.transformOrigin = '0 0'; p.el.style.transform = css; }
+    }
+  }
+
+  function frame(now) {
+    const dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60;
+    last = now;
+    scrollGoal = explodeFromScroll(progress());
+    const target = goal();
+    [st.e, st.v] = stepSpring(st.e, st.v, target, dt);
+    st.e = clamp(st.e, 0, 1.05);
+    const ease = 1 - Math.exp(-dt * 10);
+    st.yaw += (st.yawT - st.yaw) * ease; st.tilt += (st.tiltT - st.tilt) * ease;
+    const settled = Math.abs(st.e - target) < 1e-3 && Math.abs(st.v) < 1e-3 && Math.abs(st.yaw - st.yawT) < 1e-4 && Math.abs(st.tilt - st.tiltT) < 1e-4;
+    if (settled) Object.assign(st, { e: target, v: 0, yaw: st.yawT, tilt: st.tiltT });
+    label();
+
+    const e = st.e, drawn = [], corners = [], dpr = Math.min(devicePixelRatio || 1, DPR_CAP), k = texScale();
+    // Flat and at rest, each piece lands on whole device pixels at its texture's own size, so the page is copied texel for texel.
+    const snap = (v, size, half) => half + (Math.round((size / 2 + (v - half) * k / dpr) * dpr) / dpr - size / 2) * dpr / k;
+    for (const p of items) {
+      const z = p.lift * e;
+      p.flat = e === 0 && Math.abs(p.tw - p.w * k) <= 1 && Math.abs(p.th - p.h * k) <= 1;
+      if (p.flat) Object.assign(p, { O: [snap(p.x, vw, SHEET.W / 2), snap(p.y, vh, SHEET.H / 2), 0], ex: [p.tw / k, 0, 0], ey: [0, p.th / k, 0] });
+      else Object.assign(p, { O: [p.x, p.y, z], ex: [p.w, 0, 0], ey: [0, p.h, 0] });
+      if (!p.up || !p.w || !p.h) continue;
+      drawn.push({ layer: p.layer, O: p.O, ex: p.ex, ey: p.ey, thick: p.thick, radius: p.radius, alpha: p.alpha, shadow: p.shadow });
+      corners.push([p.x, p.y, z], [p.x + p.w, p.y, z], [p.x, p.y + p.h, z], [p.x + p.w, p.y + p.h, z]);
+    }
+    // The camera frames what is drawn (the page piece spans the sheet, so at e = 0 this is the flat fit).
+    const cam = camera({ e, yaw: YAW + st.yaw, tilt: clamp(TILT + st.tilt, TILT_MIN, TILT_MAX), width: vw, height: vh, points: corners });
+    // The buffer follows the canvas box in device px; resizing clears it, so it happens right before drawing.
+    const exact = device && dpr === devicePixelRatio && Math.abs(device.inline - vw * dpr) < 2 && Math.abs(device.block - vh * dpr) < 2;
+    const bufW = Math.max(1, exact ? device.inline : Math.round(vw * dpr)), bufH = Math.max(1, exact ? device.block : Math.round(vh * dpr));
+    if (canvas.width !== bufW || canvas.height !== bufH) { canvas.width = bufW; canvas.height = bufH; }
+    R.draw({ vp: cam.vp, eye: cam.eye, sun: SUN, e: clamp(e), background: [0, 0, 0], items: drawn });
+    place(cam.vp);
+    section.dataset.e = clamp(e).toFixed(2);
+    if (!ready) { ready = true; clearTimeout(failTimer); section.dataset.state = 'ready'; onReady?.(); }
+    // Back at rest flat, a texture still sized for motion gets one more paint to upload at its exact size.
+    const resample = e === 0 && items.some(p => p.up && p.w && !p.flat && Math.max(p.w, p.h) * k <= TEX_CAP);
+    if (!settled || drag || resample) need();
+  }
+
+  // One step of the loop, from a paint event (inPaint) or the plain frame fallback.
+  function tick(wanted, inPaint) {
+    if (dead || !visible) return;
+    vw = canvas.clientWidth; vh = canvas.clientHeight;
+    if (!vw || !vh) return;
+    try {
+      if (layoutDirty) measure();
+      const uploaded = inPaint || !hasPaint ? upload() : 0;
+      if (!allUp()) { need(); return; }   // draw nothing until every piece has a picture
+      if (!probed) {
+        hit = probe();
+        if (!probed) { need(); return; }
+        section.dataset.hit = hit;
+      }
+      if (wanted || uploaded || !ready) frame(performance.now());
+    } catch (error) { fail(error); }
+  }
+
+  // Ask for a paint event; some builds send none when nothing changed, so fall back to a plain frame.
+  function need() {
+    if (dead || !visible || pending || document.hidden) return;
+    pending = true;
+    const mine = ++ticket, late = () => { if (pending && mine === ticket) { pending = false; tick(true, false); } };
+    try { if (hasPaint) canvas.requestPaint(); } catch { /* the fallback below still runs */ }
+    requestAnimationFrame(() => requestAnimationFrame(late));
+    setTimeout(late, 90);
+  }
+  const onPaint = ev => {
+    const wanted = pending;
+    pending = false;
+    for (const el of ev.changedElements || []) {
+      const p = byEl.get(el) || byEl.get(el.closest?.('[drawable]'));
+      if (p) p.stale = true;
+      else for (const q of items) if (el.contains?.(q.el)) q.stale = true;   // the build named a container: refresh what it holds
+      layoutDirty = true;
+    }
+    tick(wanted, true);
+  };
+
+  function armFail() {
+    if (ready || failTimer) return;
+    failTimer = setTimeout(() => { if (!ready) fail(new Error('Canvas uploads never succeeded')); }, FAIL_MS);
+  }
+  function fail(error) {
+    if (dead) return;
+    destroy();
+    onFail?.(error);
+  }
+
+  // Input: scroll drives e, a drag turns, a double click turns back, the toggle overrides the scroll.
+  const onScroll = () => {
+    if (override != null && Math.abs(scrollY - overrideY) > 4) override = null;
+    if (!visible) return;
+    scrollGoal = explodeFromScroll(progress());
+    label();
+    need();
+  };
+  const onDown = ev => {
+    if (ev.button !== 0 || ev.target.closest?.(INTERACTIVE)) return;   // links and buttons keep the press
+    ev.preventDefault();
+    try { canvas.setPointerCapture(ev.pointerId); } catch { /* the drag still works while over the canvas */ }
+    drag = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, moved: 0 };
+    section.dataset.turning = '';
+  };
+  const onMove = ev => {
+    if (!drag || ev.pointerId !== drag.id) return;
+    const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+    Object.assign(drag, { x: ev.clientX, y: ev.clientY, moved: drag.moved + Math.abs(dx) + Math.abs(dy) });
+    if (drag.moved > 4 && goal() < 0.35) setOverride(0.35);   // a flat page has nothing to turn: lift it a little
+    st.yawT = clamp(st.yawT - dx * 0.004, -YAW_TURN, YAW_TURN);
+    st.tiltT = clamp(st.tiltT - dy * 0.004, TILT_MIN - TILT, TILT_MAX - TILT);
+    need();
+  };
+  const onUp = ev => {
+    if (!drag || ev.pointerId !== drag.id) return;
+    drag = null;
+    delete section.dataset.turning;
+    need();
+  };
+  const onDouble = ev => {
+    if (ev.target.closest?.(INTERACTIVE)) return;
+    st.yawT = 0; st.tiltT = 0; override = null;
+    label();
+    need();
+  };
+  const onToggle = () => {
+    const apart = goal() > 0.5;
+    setOverride(apart ? 0 : 1);
+    if (apart) { st.yawT = 0; st.tiltT = 0; }
+    need();
+  };
+  const onLost = ev => { ev.preventDefault(); fail(new Error('The WebGL context was lost')); };
+  const onVisibility = () => need();
+
+  const resize = new ResizeObserver(entries => {
+    for (const entry of entries) {
+      layoutDirty = true;
+      if (entry.target !== canvas) continue;
+      // The browser's own device pixel box: used only when it agrees with CSS size times DPR (emulators report CSS px).
+      const box = entry.devicePixelContentBoxSize?.[0];
+      device = box ? { inline: box.inlineSize, block: box.blockSize } : null;
+    }
+    need();
+  });
+  try { resize.observe(canvas, { box: 'device-pixel-content-box' }); } catch { resize.observe(canvas); }
+  for (const p of items) resize.observe(p.el);
+  const seen = new IntersectionObserver(entries => {
+    visible = entries[entries.length - 1].isIntersecting;
+    if (visible) { last = 0; armFail(); need(); }
+  });
+  seen.observe(section);
+
+  canvas.addEventListener('paint', onPaint);
+  canvas.addEventListener('pointerdown', onDown, true);
+  canvas.addEventListener('pointermove', onMove);
+  canvas.addEventListener('pointerup', onUp);
+  canvas.addEventListener('pointercancel', onUp);
+  canvas.addEventListener('dblclick', onDouble);
+  canvas.addEventListener('webglcontextlost', onLost);
+  toggle?.addEventListener('click', onToggle);
+  addEventListener('scroll', onScroll, { passive: true });
+  document.addEventListener('visibilitychange', onVisibility);
+  scrollGoal = explodeFromScroll(progress());
+  label();
+
+  function destroy() {
+    if (dead) return;
+    dead = true;
+    clearTimeout(failTimer);
+    resize.disconnect();
+    seen.disconnect();
+    canvas.removeEventListener('paint', onPaint);
+    canvas.removeEventListener('pointerdown', onDown, true);
+    canvas.removeEventListener('pointermove', onMove);
+    canvas.removeEventListener('pointerup', onUp);
+    canvas.removeEventListener('pointercancel', onUp);
+    canvas.removeEventListener('dblclick', onDouble);
+    canvas.removeEventListener('webglcontextlost', onLost);
+    toggle?.removeEventListener('click', onToggle);
+    removeEventListener('scroll', onScroll);
+    document.removeEventListener('visibilitychange', onVisibility);
+    delete section.dataset.turning;
+    // Hand each piece back with the style attribute it came with.
+    for (const p of items) if (p.css) { if (p.style == null) p.el.removeAttribute('style'); else p.el.setAttribute('style', p.style); }
+    try { R.dispose(); } catch { /* the canvas is going away */ }
+  }
+  return { destroy };
+}

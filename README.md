@@ -20,6 +20,8 @@ The design follows the landing page rules recorded in `test/design-system.test.m
 
 Sections load in once as they scroll into view: cards rise from below and resolve from blur, bars fill and lines draw, in reading order. Each card's chart then acts out a reading of its real data, a highlight stepping along the observed points with each one's own figure and date, and lists highlight one row at a time. The stories run on one clock that stops when they leave the screen. Nothing counts up or shows a value between observations, and with reduced motion every section shows its final state (`dist/site/stories.mjs`, `test/stories.test.mjs`).
 
+Chrome and Edge 157 and later draw the overview into a WebGL canvas with HTML in Canvas (`dist/site/explode/`) and pull it apart as you scroll: the hero, the proof figures and the cards lift into separate layers, lit by a soft sun. Drag to turn the view, and the button puts it back together. Links and live data keep working inside the canvas. Every other browser, phones, reduced motion and `?flat` get the ordinary page.
+
 When the vessel feeds are connected but nothing arrives from the region, the map says so. The AIS gap count pauses rather than counting silent ships as dark.
 
 Open Waters is read from its event stream, never its vessel snapshot, so every position is a dated, decoded position report (`lib/openwaters.mjs`, `docs/AIS-SNAPSHOT-PROVENANCE.md`). The hosted collector opts in with the `OPENWATERS` variable and connects with the `OPENWATERS_TOKEN` secret; locally it runs without a token unless `OPENWATERS_TOKEN` is set, and `OPENWATERS_DISABLED=true` turns it off.
