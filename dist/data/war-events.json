@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-09T19:10:35Z",
+  "reviewedAt": "2026-12-10T01:12:52Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15162,7 +15162,7 @@
       "precision": "city",
       "confidence": "claimed",
       "title": "Houthis say air raids hit a tax authority building in Sanaa's al-Sabeen district",
-      "summary": "The Houthis claimed air raids on 9 Dec hit a tax authority building in Sanaa's al-Sabeen district, Al Jazeera reported. The Saudi-led coalition did not comment. No casualty figure was given for this strike.",
+      "summary": "The Houthis claimed air raids on 9 Dec hit a tax authority building in Sanaa's al-Sabeen district. The Houthi-run health ministry claimed 59 people were killed or wounded in that day's raids on the capital. The coalition did not comment.",
       "sources": [
         {
           "publisher": "Al Jazeera",
