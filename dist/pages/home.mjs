@@ -1,6 +1,7 @@
 // Overview: the live Hormuz map as the hero visual, three live figures beside
 // the main action, and one card per view with its own real, dated figure.
 import '../site/shell.mjs';
+import { explodeHome } from '../site/explode/home-explode.mjs';
 import { $, load, every, stamp, fetchEvents, brentObservations } from '../site/data.mjs';
 import { mountHormuzMap } from '../site/hormuz-live.mjs';
 import { createReadAlong } from '../site/stories.mjs';
@@ -8,6 +9,8 @@ import { recentHormuzEvents, RECENT_EVENT_DAYS } from '../ops/hero-map.mjs';
 import { vesselCounts, vesselFeedNote, heroCountsMarkup, latestPrices, money, dayLabel, ageLabel, durationLabel, gapState, isTanker, aisCreditMarkup, trafficCounts, esc } from '../ops/panels.mjs';
 import { WAR_START, located } from '../ops/events.mjs';
 
+// On browsers that can draw HTML into a canvas the top of the page becomes the exploded view; others keep the page as is.
+explodeHome();
 const state = { vessels: null, vesselError: false, transits: null, oil: null, events: null };
 let live = null;
 // Each card's chart, read point by point; the stories start in reading order around the grid.
