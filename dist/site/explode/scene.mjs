@@ -1,22 +1,29 @@
 // The exploded home page. The top of the page is laid out inside one drawable
 // canvas and drawn by WebGL as layers (renderer.mjs). Scrolling through the tall
-// section lifts the layers apart and turns the camera; a drag turns it further,
-// a double click turns it back, and the toggle overrides the scroll until the
-// next scroll. Every drawn piece tells the browser where it sits on screen, so
-// links and the button stay clickable and focusable.
+// section scrubs one timeline T (0..1): the camera tilts and turns, the panels
+// lift in a cascade, the land bands rise layer by layer from the coast up, then
+// the camera keeps orbiting and dollies in toward the strait. A drag turns it
+// further, a double click turns it back, and the toggle plays the timeline to
+// either end until the next scroll. Every drawn piece tells the browser where it
+// sits on screen, so links and the button stay clickable and focusable.
 //
 // The loop: ask for a paint, mark the pieces the browser says changed, upload
 // those (uploads only work inside a paint event), then draw. Builds that send no
 // paint event when nothing changed get a plain frame instead. Nothing runs while
 // the section is off screen.
 import { createRenderer } from './renderer.mjs';
-import { SHEET, camera, clamp, cssMatrix, explodeFromScroll, fitScale, screenMatrix, stepSpring } from './math.mjs';
+import { SHEET, camera, clamp, cssMatrix, explodeFromScroll, fitScale, phase, screenMatrix, stepSpring } from './math.mjs';
 
 const DEG = Math.PI / 180;
-const YAW = -20 * DEG, TILT = 52 * DEG;            // the exploded view
 const TILT_MIN = 0.12, TILT_MAX = 1.3, YAW_TURN = 0.9;   // how far a drag may turn it (radians)
-const LIFT = 70, STAGGER = 12, THICK = 8;          // CSS px at e = 1: height per layer (flat layouts), the cards' extra step, wall depth
-const BAND_LIFT = 18, PANEL_Z = 200, CARD_STEP = 8;   // the map: each band's step, the panels' height over the top band, card stagger
+const LIFT = 70, STAGGER = 12, THICK = 8;          // CSS px at the end: height per layer (flat layouts), the cards' extra step, wall depth
+const BAND_LIFT = 18, PANEL_Z = 320, CARD_STEP = 8;   // the map: each band's step, the panels' height over the top band, card stagger
+// The timeline: each step is [start, length] in T. The camera tilts and turns in, then orbits on and dollies toward the strait.
+const TURN = [0.02, 0.43], ORBIT = [0.6, 0.4];
+const TILT_APART = 56 * DEG, YAW_APART = -30 * DEG, YAW_END = 15 * DEG, DOLLY = 1.25, STRAIT = [690, 400];
+const BAND_AT = (i) => [0.22 + 0.05 * i, 0.25];     // band i rises after the one below it
+const SLOT_AT = (s) => [0.1 + 0.05 * s, 0.25];      // panels: the hero, its figures and button, the section head, then each card
+const TOGGLE_S = 1.5;                               // seconds the toggle takes to play the whole timeline
 const RISE = { panel: 0, text: 6, proof: 10, card: 0, button: 20 };   // a panel kind's step above the panels' plane
 const GROUND = new Set(['sea', 'band', 'label']);  // map pieces that lie on the terrain: no rect shadows
 const DPR_CAP = 2, TEX_CAP = 4096, FAIL_MS = 3000;
@@ -52,30 +59,40 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, grid = nul
   // Map cards step down the column (the top one highest), so a tilted card never rises over the one above it.
   let cards = 0;
   const cardCount = pieces.filter(p => p.kind === 'card').length;
-  const liftOf = ({ kind, depth = 0, index = 0, host = -1, drop = 0 }) => {
+  // A panel piece rides on the top of the rising terrain and lifts in two parts: its group's height (the hero, the
+  // section head or the card itself) at the group's slot, then its own small step at its own slot, so text never
+  // sinks into the panel it sits on and a panel that has not lifted yet is never buried by the bands.
+  const panelOf = ({ kind, drop = 0, slot }, k, stagger) => {
+    const group = kind === 'card' ? 3 + k : drop ? 2 : 0;
+    return { base: PANEL_Z - drop, rise: (RISE[kind] ?? 0) + stagger, group, own: slot ?? (kind === 'proof' || kind === 'button' ? 1 : group) };
+  };
+  const liftOf = (piece) => {
+    const { kind, depth = 0, index = 0, host = -1 } = piece;
     const k = kind === 'card' ? cards++ : 0, stagger = kind !== 'card' ? 0 : map ? CARD_STEP * (cardCount - 1 - k) : STAGGER * (k % 3);
-    if (!map) return depth * LIFT + stagger;
-    if (kind === 'sea') return 0;
-    if (kind === 'band') return (index + 1) * BAND_LIFT;
-    if (kind === 'label') return (host + 1) * BAND_LIFT;
-    return bandTop + PANEL_Z + (RISE[kind] ?? 0) + stagger - drop;
+    if (!map) return { lift: depth * LIFT + stagger };
+    if (kind === 'sea') return { lift: 0 };
+    if (kind === 'band') return { lift: (index + 1) * BAND_LIFT, index };
+    if (kind === 'label') return { lift: (host + 1) * BAND_LIFT, host };
+    const panel = panelOf(piece, k, stagger);
+    return { lift: bandTop + panel.base + panel.rise, panel };
   };
   // Drawn bottom to top: the sea, its labels, each band then its labels, then the panels, lowest first.
   const rankOf = ({ kind, index = 0, host = -1 }, lift) => !map ? 0 : kind === 'sea' ? 0 : kind === 'band' ? 2 + 2 * index : kind === 'label' ? 3 + 2 * host : 1e4 + lift;
   const items = pieces.map(piece => {
-    const lift = liftOf(piece), { el, depth = 0, kind } = piece;
+    const height = liftOf(piece), { el, depth = 0, kind } = piece;
     return {
-      el, depth, kind, lift, rank: rankOf(piece, lift), layer: R.layer(), style: el.getAttribute('style'),
+      el, depth, kind, ...height, rank: rankOf(piece, height.lift), layer: R.layer(), style: el.getAttribute('style'),
       ground: map ? GROUND.has(kind) : depth === 0, low: kind === 'band',   // bands are static fills: textures at 1x, not times DPR
       x: 0, y: 0, w: 0, h: 0, tw: 0, th: 0, radius: 0, alpha: 1, thick: 0, shadow: false, stale: true, up: false, css: '',
     };
   }).sort((a, b) => a.rank - b.rank);
   const terrain = grid && { grid, z: new Float32Array(16) };   // z[k]: top of band k - 1 (z[0], the sea, stays 0)
+  const bandCount = bandTop / BAND_LIFT, bandZ = new Float32Array(Math.max(1, bandCount)), gap = new Float32Array(Math.max(1, bandCount));
   const byEl = new Map(items.map(p => [p.el, p]));
   const hasPaint = typeof canvas.requestPaint === 'function';
 
-  // e springs toward the goal; yaw and tilt are the drag's turn on top of the exploded view.
-  const st = { e: 0, v: 0, yaw: 0, tilt: 0, yawT: 0, tiltT: 0 };
+  // T springs toward the scroll (or plays toward the toggle's end); yaw and tilt are the drag's turn on top of the pose.
+  const st = { T: 0, v: 0, yaw: 0, tilt: 0, yawT: 0, tiltT: 0 };
   let vw = canvas.clientWidth, vh = canvas.clientHeight, device = null;
   let scrollGoal = 0, override = null, overrideY = 0, drag = null, last = 0;
   let visible = false, pending = false, ticket = 0, layoutDirty = true, ready = false, dead = false, failTimer = 0;
@@ -127,7 +144,7 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, grid = nul
   // (in motion a few percent off is fine; the flat page wants one texel per device pixel).
   const texScale = () => Math.min(devicePixelRatio || 1, DPR_CAP) * fitScale({ width: vw, height: vh });
   function upload() {
-    const sharp = texScale(), fit = fitScale({ width: vw, height: vh }), slack = n => st.e > 0 ? Math.max(2, n * 0.03) : 0;
+    const sharp = texScale(), fit = fitScale({ width: vw, height: vh }), slack = n => st.T > 0 ? Math.max(2, n * 0.03) : 0;
     let n = 0;
     for (const p of items) {
       if (!p.w || !p.h) continue;
@@ -178,44 +195,67 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, grid = nul
     }
   }
 
+  // Each piece's height at timeline T, and the pose and light that go with it.
+  function heights(T, turn) {
+    let z = 0;
+    for (let i = 0; i < bandCount; i++) { gap[i] = BAND_LIFT * phase(T, ...BAND_AT(i)); bandZ[i] = z += gap[i]; }
+    for (const p of items) {
+      if (!map) p.z = p.lift * turn;
+      else if (p.kind === 'band') p.z = bandZ[p.index] ?? 0;
+      else if (p.kind === 'label') p.z = p.host >= 0 ? bandZ[p.host] ?? 0 : 0;
+      else if (p.panel) p.z = z + p.panel.base * phase(T, ...SLOT_AT(p.panel.group)) + p.panel.rise * phase(T, ...SLOT_AT(p.panel.own));
+      else p.z = 0;
+    }
+  }
+
   function frame(now) {
     const dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60;
     last = now;
     scrollGoal = explodeFromScroll(progress());
     const target = goal();
-    [st.e, st.v] = stepSpring(st.e, st.v, target, dt);
-    st.e = clamp(st.e, 0, 1.05);
+    // The toggle plays the timeline at a steady pace; the scroll is followed by a spring.
+    if (override != null) { const step = dt / TOGGLE_S; st.T += clamp(target - st.T, -step, step); st.v = 0; }
+    else [st.T, st.v] = stepSpring(st.T, st.v, target, dt);
+    st.T = clamp(st.T, 0, 1);
     const ease = 1 - Math.exp(-dt * 10);
     st.yaw += (st.yawT - st.yaw) * ease; st.tilt += (st.tiltT - st.tilt) * ease;
-    const settled = Math.abs(st.e - target) < 1e-3 && Math.abs(st.v) < 1e-3 && Math.abs(st.yaw - st.yawT) < 1e-4 && Math.abs(st.tilt - st.tiltT) < 1e-4;
-    if (settled) Object.assign(st, { e: target, v: 0, yaw: st.yawT, tilt: st.tiltT });
+    const settled = Math.abs(st.T - target) < 1e-3 && Math.abs(st.v) < 1e-3 && Math.abs(st.yaw - st.yawT) < 1e-4 && Math.abs(st.tilt - st.tiltT) < 1e-4;
+    if (settled) Object.assign(st, { T: target, v: 0, yaw: st.yawT, tilt: st.tiltT });
     label();
 
-    const e = st.e, drawn = [], corners = [], dpr = Math.min(devicePixelRatio || 1, DPR_CAP), k = texScale();
+    const T = st.T, turn = phase(T, ...TURN), orbit = phase(T, ...ORBIT);
+    heights(T, turn);
+    const drawn = [], corners = [], dpr = Math.min(devicePixelRatio || 1, DPR_CAP), k = texScale();
     // Flat and at rest, each piece lands on whole device pixels at its texture's own size, so the page is copied texel for texel.
     const snap = (v, size, half) => half + (Math.round((size / 2 + (v - half) * k / dpr) * dpr) / dpr - size / 2) * dpr / k;
     for (const p of items) {
-      const z = p.lift * e;
-      p.flat = e === 0 && Math.abs(p.tw - p.w * k) <= 1 && Math.abs(p.th - p.h * k) <= 1;
+      const z = p.z;
+      p.flat = T === 0 && Math.abs(p.tw - p.w * k) <= 1 && Math.abs(p.th - p.h * k) <= 1;
       if (p.flat) Object.assign(p, { O: [snap(p.x, vw, SHEET.W / 2), snap(p.y, vh, SHEET.H / 2), 0], ex: [p.tw / k, 0, 0], ey: [0, p.th / k, 0] });
       else Object.assign(p, { O: [p.x, p.y, z], ex: [p.w, 0, 0], ey: [0, p.h, 0] });
       if (!p.up || !p.w || !p.h) continue;
-      drawn.push({ layer: p.layer, O: p.O, ex: p.ex, ey: p.ey, thick: p.thick, radius: p.radius, alpha: p.alpha, shadow: p.shadow, extrude: p.kind === 'band' ? BAND_LIFT : 0 });
+      // A band's side fills the gap under it (the renderer scales extrude by e, here the turn).
+      const extrude = p.kind === 'band' && turn > 0.01 ? (gap[p.index] ?? 0) / turn : 0;
+      drawn.push({ layer: p.layer, O: p.O, ex: p.ex, ey: p.ey, thick: p.thick, radius: p.radius, alpha: p.alpha, shadow: p.shadow, extrude });
       corners.push([p.x, p.y, z], [p.x + p.w, p.y, z], [p.x, p.y + p.h, z], [p.x + p.w, p.y + p.h, z]);
     }
-    // The camera frames what is drawn (the page piece spans the sheet, so at e = 0 this is the flat fit).
-    const cam = camera({ e, yaw: YAW + st.yaw, tilt: clamp(TILT + st.tilt, TILT_MIN, TILT_MAX), width: vw, height: vh, points: corners });
+    // The pose: tilt and turn in, then orbit on and dolly toward the strait. The camera frames what is drawn
+    // (the page piece spans the sheet, so at T = 0 this is the flat fit); a drag adds its turn on top.
+    const cam = camera({
+      e: turn, width: vw, height: vh, points: corners, zoom: 1 + (DOLLY - 1) * orbit, focus: [...STRAIT, bandTop / 2],
+      yaw: YAW_APART * turn + (YAW_END - YAW_APART) * orbit + st.yaw * turn, tilt: clamp((TILT_APART + st.tilt) * turn, 0, TILT_MAX),
+    });
     // The buffer follows the canvas box in device px; resizing clears it, so it happens right before drawing.
     const exact = device && dpr === devicePixelRatio && Math.abs(device.inline - vw * dpr) < 2 && Math.abs(device.block - vh * dpr) < 2;
     const bufW = Math.max(1, exact ? device.inline : Math.round(vw * dpr)), bufH = Math.max(1, exact ? device.block : Math.round(vh * dpr));
     if (canvas.width !== bufW || canvas.height !== bufH) { canvas.width = bufW; canvas.height = bufH; }
-    if (terrain) for (let k = 1; k < terrain.z.length; k++) terrain.z[k] = k * BAND_LIFT * e;
-    R.draw({ vp: cam.vp, eye: cam.eye, sun: SUN, e: clamp(e), background: [0, 0, 0], items: drawn, terrain });
+    if (terrain) for (let i = 1; i < terrain.z.length; i++) terrain.z[i] = bandZ[Math.min(i, bandCount) - 1] ?? 0;
+    R.draw({ vp: cam.vp, eye: cam.eye, sun: SUN, e: turn, background: [0, 0, 0], items: drawn, terrain });
     place(cam.vp);
-    section.dataset.e = clamp(e).toFixed(2);
+    section.dataset.e = T.toFixed(2);
     if (!ready) { ready = true; clearTimeout(failTimer); section.dataset.state = 'ready'; onReady?.(); }
     // Back at rest flat, a texture still sized for motion gets one more paint to upload at its exact size.
-    const resample = e === 0 && items.some(p => p.up && p.w && !p.low && !p.flat && Math.max(p.w, p.h) * k <= TEX_CAP);
+    const resample = T === 0 && items.some(p => p.up && p.w && !p.low && !p.flat && Math.max(p.w, p.h) * k <= TEX_CAP);
     if (!settled || drag || resample) need();
   }
 
@@ -287,9 +327,9 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, grid = nul
     if (!drag || ev.pointerId !== drag.id) return;
     const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
     Object.assign(drag, { x: ev.clientX, y: ev.clientY, moved: drag.moved + Math.abs(dx) + Math.abs(dy) });
-    if (drag.moved > 4 && goal() < 0.35) setOverride(0.35);   // a flat page has nothing to turn: lift it a little
+    if (drag.moved > 4 && goal() < 0.3) setOverride(0.3);   // a flat page has nothing to turn: play the timeline in a little
     st.yawT = clamp(st.yawT - dx * 0.004, -YAW_TURN, YAW_TURN);
-    st.tiltT = clamp(st.tiltT - dy * 0.004, TILT_MIN - TILT, TILT_MAX - TILT);
+    st.tiltT = clamp(st.tiltT - dy * 0.004, TILT_MIN - TILT_APART, TILT_MAX - TILT_APART);
     need();
   };
   const onUp = ev => {
