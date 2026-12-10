@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-10T01:12:52Z",
+  "reviewedAt": "2026-12-10T13:13:40Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15219,6 +15219,56 @@
           "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
           "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike",
           "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-yemen-government-says-16-air-strikes-hit-houthis-taiz",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Yemeni government forces (claimed)",
+      "target": "Houthi positions on the Sabir and northwest Taiz fronts",
+      "place": "Taiz",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Yemen government says its aircraft carried out 16 strikes on Houthi sites around Taiz",
+      "summary": "The government's Taiz axis media centre claimed military aircraft made 16 strikes on 9 Dec on Houthi sites on the Sabir front west of Taiz city and northwest of it, and claimed 75 Houthi fighters were neutralised. Unverified.",
+      "sources": [
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Trump claims US 'winning' war against Iran, Saudi-led coalition strikes Yemen's Sanaa",
+          "url": "https://www.newarab.com/news/trump-claims-us-winning-iran-war-fierce-fighting-yemen",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-houthi-media-say-saudi-strikes-hit-fuel-company-dhamar",
+      "date": "2026-12-10",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Yemen Petroleum Company branch building",
+      "place": "Dhamar",
+      "country": "Yemen",
+      "lat": 14.5427,
+      "lon": 44.4051,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi media say Saudi strikes hit Yemen Petroleum Company branch building in Dhamar",
+      "summary": "Houthi-run Saba claimed Saudi-led strikes on 10 Dec hit the Yemen Petroleum Company branch building in Dhamar, among strikes it reported on Sanaa, Hodeidah and Taiz. No casualty figure given; Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Trump claims US 'winning' war against Iran, Saudi-led coalition strikes Yemen's Sanaa",
+          "url": "https://www.newarab.com/news/trump-claims-us-winning-iran-war-fierce-fighting-yemen",
+          "date": "2026-12-10"
         }
       ]
     }
