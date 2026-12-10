@@ -10,7 +10,7 @@ export const SHEET = Object.freeze({ W: 1280, H: 760 });
 /** Vertical field of view in radians: narrow, so the tilted page keeps its shape. */
 export const FOV = 0.5;
 /** Share of the stage the flat sheet fills at e = 0, and the exploded stack at e = 1. */
-export const MARGIN = 0.92, MARGIN_APART = 0.86;
+export const MARGIN = 0.92, MARGIN_APART = 0.96;
 
 /** x limited to lo..hi. */
 export const clamp = (x, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, x));

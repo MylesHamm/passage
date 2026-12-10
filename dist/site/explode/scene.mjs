@@ -13,9 +13,12 @@ import { createRenderer } from './renderer.mjs';
 import { SHEET, camera, clamp, cssMatrix, explodeFromScroll, fitScale, screenMatrix, stepSpring } from './math.mjs';
 
 const DEG = Math.PI / 180;
-const YAW = -24 * DEG, TILT = 50 * DEG;            // the exploded view
+const YAW = -20 * DEG, TILT = 52 * DEG;            // the exploded view
 const TILT_MIN = 0.12, TILT_MAX = 1.3, YAW_TURN = 0.9;   // how far a drag may turn it (radians)
-const LIFT = 70, STAGGER = 12, THICK = 8;          // CSS px at e = 1: height per layer, the cards' extra step, wall depth
+const LIFT = 70, STAGGER = 12, THICK = 8;          // CSS px at e = 1: height per layer (flat layouts), the cards' extra step, wall depth
+const BAND_LIFT = 18, PANEL_Z = 200, CARD_STEP = 8;   // the map: each band's step, the panels' height over the top band, card stagger
+const RISE = { panel: 0, text: 6, proof: 10, card: 0, button: 20 };   // a panel kind's step above the panels' plane
+const GROUND = new Set(['sea', 'band', 'label']);  // map pieces that lie on the terrain: no rect shadows
 const DPR_CAP = 2, TEX_CAP = 4096, FAIL_MS = 3000;
 const SUN = (() => { const v = [-0.38, -0.5, 0.78], l = Math.hypot(...v); return v.map(x => x / l); })();
 const INTERACTIVE = 'a[href],button,input,select,textarea,label,summary,[contenteditable]';
@@ -32,18 +35,42 @@ const radiusOf = (value, w, h) => {
   return Math.min(value.endsWith('%') ? r / 100 * Math.min(w, h) : r, Math.min(w, h) / 2);
 };
 
-/** Mounts the exploded view: pieces are [{ el, depth, kind }] bottom to top inside the sheet. Returns { destroy() }, or null after calling onFail. */
-export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, onReady, onFail }) {
+/**
+ * Mounts the exploded view. Pieces are [{ el, depth, kind }] bottom to top inside the sheet; on the map, kinds are
+ * 'sea', 'band' (with its topo `index`), 'label' (with `host`, a band index or -1 for the sea) and the panel kinds
+ * ('panel', 'text', 'proof', 'button', 'card'). `grid` is topo.grid, for terrain shadows. Returns { destroy() }, or null after calling onFail.
+ */
+export function mountExplode({ section, stage, canvas, sheet, pieces, grid = null, toggle, onReady, onFail }) {
   let R = null;
   try { R = createRenderer(canvas); } catch { R = null; }
   if (!R) { onFail?.(new Error('The WebGL2 renderer could not start')); return null; }
 
+  // Height at e = 1. On the map: the sea at 0, band i at (i + 1) steps, a label with its host, the panels above the
+  // top band. A flat layout (no bands) lifts each piece by its depth.
+  const map = pieces.some(p => p.kind === 'band');
+  const bandTop = (1 + Math.max(-1, ...pieces.filter(p => p.kind === 'band').map(p => p.index ?? 0))) * BAND_LIFT;
+  // Map cards step down the column (the top one highest), so a tilted card never rises over the one above it.
   let cards = 0;
-  const items = pieces.map(({ el, depth = 0, kind }) => ({
-    el, depth, kind, layer: R.layer(), style: el.getAttribute('style'),
-    lift: depth * LIFT + (kind === 'card' ? STAGGER * (cards++ % 3) : 0),
-    x: 0, y: 0, w: 0, h: 0, tw: 0, th: 0, radius: 0, alpha: 1, thick: 0, shadow: false, stale: true, up: false, css: '',
-  }));
+  const cardCount = pieces.filter(p => p.kind === 'card').length;
+  const liftOf = ({ kind, depth = 0, index = 0, host = -1, drop = 0 }) => {
+    const k = kind === 'card' ? cards++ : 0, stagger = kind !== 'card' ? 0 : map ? CARD_STEP * (cardCount - 1 - k) : STAGGER * (k % 3);
+    if (!map) return depth * LIFT + stagger;
+    if (kind === 'sea') return 0;
+    if (kind === 'band') return (index + 1) * BAND_LIFT;
+    if (kind === 'label') return (host + 1) * BAND_LIFT;
+    return bandTop + PANEL_Z + (RISE[kind] ?? 0) + stagger - drop;
+  };
+  // Drawn bottom to top: the sea, its labels, each band then its labels, then the panels, lowest first.
+  const rankOf = ({ kind, index = 0, host = -1 }, lift) => !map ? 0 : kind === 'sea' ? 0 : kind === 'band' ? 2 + 2 * index : kind === 'label' ? 3 + 2 * host : 1e4 + lift;
+  const items = pieces.map(piece => {
+    const lift = liftOf(piece), { el, depth = 0, kind } = piece;
+    return {
+      el, depth, kind, lift, rank: rankOf(piece, lift), layer: R.layer(), style: el.getAttribute('style'),
+      ground: map ? GROUND.has(kind) : depth === 0, low: kind === 'band',   // bands are static fills: textures at 1x, not times DPR
+      x: 0, y: 0, w: 0, h: 0, tw: 0, th: 0, radius: 0, alpha: 1, thick: 0, shadow: false, stale: true, up: false, css: '',
+    };
+  }).sort((a, b) => a.rank - b.rank);
+  const terrain = grid && { grid, z: new Float32Array(16) };   // z[k]: top of band k - 1 (z[0], the sea, stays 0)
   const byEl = new Map(items.map(p => [p.el, p]));
   const hasPaint = typeof canvas.requestPaint === 'function';
 
@@ -72,9 +99,10 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, on
       const [x, y, w, h] = boxOf(p.el), cs = getComputedStyle(p.el);
       if (Math.abs(w - p.w) > 0.5 || Math.abs(h - p.h) > 0.5) p.stale = true;
       const solid = alphaOf(cs.backgroundColor) > 0.02 || cs.backgroundImage !== 'none';
+      const flatPiece = p.kind === 'band' || p.kind === 'label', base = p.kind === 'sea' || (!map && !p.depth);
       Object.assign(p, {
-        x, y, w, h, radius: radiusOf(cs.borderTopLeftRadius, w, h), alpha: clamp(parseFloat(cs.opacity) || 0),
-        thick: solid ? (p.depth ? THICK : THICK * 2) : 0, shadow: p.depth > 0 && (solid || cs.boxShadow !== 'none'),
+        x, y, w, h, radius: flatPiece ? 0 : radiusOf(cs.borderTopLeftRadius, w, h), alpha: clamp(parseFloat(cs.opacity) || 0),
+        thick: solid && !flatPiece ? (base ? THICK * 2 : THICK) : 0, shadow: !p.ground && (solid || cs.boxShadow !== 'none'),
       });
     }
   }
@@ -99,11 +127,11 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, on
   // (in motion a few percent off is fine; the flat page wants one texel per device pixel).
   const texScale = () => Math.min(devicePixelRatio || 1, DPR_CAP) * fitScale({ width: vw, height: vh });
   function upload() {
-    const k = texScale(), slack = n => st.e > 0 ? Math.max(2, n * 0.03) : 0;
+    const sharp = texScale(), fit = fitScale({ width: vw, height: vh }), slack = n => st.e > 0 ? Math.max(2, n * 0.03) : 0;
     let n = 0;
     for (const p of items) {
       if (!p.w || !p.h) continue;
-      const f = Math.min(k, TEX_CAP / Math.max(p.w, p.h)), tw = Math.max(1, Math.round(p.w * f)), th = Math.max(1, Math.round(p.h * f));
+      const f = Math.min(p.low ? fit : sharp, TEX_CAP / Math.max(p.w, p.h)), tw = Math.max(1, Math.round(p.w * f)), th = Math.max(1, Math.round(p.h * f));
       if (!p.stale && !p.again && Math.abs(tw - p.tw) <= slack(tw) && Math.abs(th - p.th) <= slack(th)) continue;
       try {
         R.upload(p.layer, p.el, tw, th);
@@ -172,7 +200,7 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, on
       if (p.flat) Object.assign(p, { O: [snap(p.x, vw, SHEET.W / 2), snap(p.y, vh, SHEET.H / 2), 0], ex: [p.tw / k, 0, 0], ey: [0, p.th / k, 0] });
       else Object.assign(p, { O: [p.x, p.y, z], ex: [p.w, 0, 0], ey: [0, p.h, 0] });
       if (!p.up || !p.w || !p.h) continue;
-      drawn.push({ layer: p.layer, O: p.O, ex: p.ex, ey: p.ey, thick: p.thick, radius: p.radius, alpha: p.alpha, shadow: p.shadow });
+      drawn.push({ layer: p.layer, O: p.O, ex: p.ex, ey: p.ey, thick: p.thick, radius: p.radius, alpha: p.alpha, shadow: p.shadow, extrude: p.kind === 'band' ? BAND_LIFT : 0 });
       corners.push([p.x, p.y, z], [p.x + p.w, p.y, z], [p.x, p.y + p.h, z], [p.x + p.w, p.y + p.h, z]);
     }
     // The camera frames what is drawn (the page piece spans the sheet, so at e = 0 this is the flat fit).
@@ -181,12 +209,13 @@ export function mountExplode({ section, stage, canvas, sheet, pieces, toggle, on
     const exact = device && dpr === devicePixelRatio && Math.abs(device.inline - vw * dpr) < 2 && Math.abs(device.block - vh * dpr) < 2;
     const bufW = Math.max(1, exact ? device.inline : Math.round(vw * dpr)), bufH = Math.max(1, exact ? device.block : Math.round(vh * dpr));
     if (canvas.width !== bufW || canvas.height !== bufH) { canvas.width = bufW; canvas.height = bufH; }
-    R.draw({ vp: cam.vp, eye: cam.eye, sun: SUN, e: clamp(e), background: [0, 0, 0], items: drawn });
+    if (terrain) for (let k = 1; k < terrain.z.length; k++) terrain.z[k] = k * BAND_LIFT * e;
+    R.draw({ vp: cam.vp, eye: cam.eye, sun: SUN, e: clamp(e), background: [0, 0, 0], items: drawn, terrain });
     place(cam.vp);
     section.dataset.e = clamp(e).toFixed(2);
     if (!ready) { ready = true; clearTimeout(failTimer); section.dataset.state = 'ready'; onReady?.(); }
     // Back at rest flat, a texture still sized for motion gets one more paint to upload at its exact size.
-    const resample = e === 0 && items.some(p => p.up && p.w && !p.flat && Math.max(p.w, p.h) * k <= TEX_CAP);
+    const resample = e === 0 && items.some(p => p.up && p.w && !p.low && !p.flat && Math.max(p.w, p.h) * k <= TEX_CAP);
     if (!settled || drag || resample) need();
   }
 

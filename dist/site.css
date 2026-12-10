@@ -360,21 +360,36 @@ html[data-menu=open] { overflow: hidden; }
 .explode-canvas { display: block; width: 100%; height: 100%; }
 .explode-sheet { position: absolute; left: 0; top: 0; width: 1280px; height: 760px; color: var(--text); font-family: var(--font); font-size: 16px; line-height: 24px; }
 .explode-page { position: absolute; left: 0; top: 0; width: 1280px; height: 760px; background: #000000; }
-.explode-left { position: absolute; left: 40px; top: 40px; width: 400px; height: 680px; display: flex; flex-direction: column; justify-content: space-between; }
-.explode-left > .container { display: grid; gap: 16px; justify-items: start; max-width: none; margin: 0; }
+.explode-page svg, .explode-band svg { display: block; }
+.explode-band { position: absolute; }
+.explode-label { position: absolute; width: 160px; height: 16px; color: #ffffff40; font-size: 12px; line-height: 16px; letter-spacing: .2em; text-align: center; text-transform: uppercase; white-space: nowrap; }
+.explode-label[data-on=land] { color: #ffffff73; }
+.explode-left { position: absolute; left: 32px; top: 32px; width: 400px; height: 696px; display: flex; flex-direction: column; justify-content: space-between; }
+.explode-group { position: relative; padding: 24px; }
+.explode-panel { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 1px solid #ffffff1a; border-radius: 16px; background: #000000b8; }
+.explode-group > :not(.explode-panel) { position: relative; }
+.explode-group > .container { display: grid; gap: 12px; justify-items: start; max-width: none; margin: 0; }
 .explode-left .hero-title { max-width: none; font-size: 36px; line-height: 40px; }
-.explode-left .hero-sub { font-size: 16px; line-height: 24px; }
+.explode-left .hero-sub { font-size: 14px; line-height: 20px; }
 .explode-left .proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: 100%; }
 .explode-left .proof li { min-width: 0; }
 .explode-left .section-head { gap: 8px; max-width: none; margin: 0; }
-.explode-left .section-head h2 { font-size: 30px; line-height: 36px; }
-.explode-left .section-head p { font-size: 16px; line-height: 24px; }
-.explode-right { position: absolute; left: 480px; top: 40px; width: 760px; height: 680px; }
-.explode-right .bento { height: 100%; grid-template-rows: auto 1fr; gap: 16px; }
-.explode-right .bento-card { min-height: 0; padding: 16px; gap: 8px; }
-.explode-right .bento-figure { gap: 4px; }
-.explode-right .bento-more { display: none; }
-.explode-right .bento-figure svg { height: 32px; }
+.explode-left .section-head h2 { font-size: 24px; line-height: 32px; }
+.explode-left .section-head p { font-size: 14px; line-height: 20px; }
+.explode-right { position: absolute; left: 880px; top: 32px; width: 368px; height: 696px; }
+.explode-right .bento { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 12px; height: 100%; }
+.explode-right .bento-card[data-span="2"] { grid-column: auto; }
+.explode-right .bento-card { display: grid; grid-template-columns: minmax(0, 1fr) 128px; grid-template-rows: auto 1fr auto; column-gap: 12px; row-gap: 4px; min-height: 0; padding: 8px 12px; border-radius: 16px; background: #000000b8; }
+.explode-right .bento-card .card-icon { grid-column: 1; grid-row: 1; }
+.explode-right .bento-card h3 { grid-column: 1; grid-row: 2; font-size: 16px; line-height: 24px; }
+.explode-right .bento-card p, .explode-right .bento-more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.explode-right .bento-figure { display: contents; }
+.explode-right .bento-figure > div { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+.explode-right .readalong { padding-top: 0; }
+.explode-right .ra-tip { display: none; }
+.explode-right .bento-figure svg { height: 40px; }
+.explode-right .bento-figure strong { grid-column: 1; grid-row: 3; font-size: 24px; line-height: 32px; }
+.explode-right .bento-figure small { grid-column: 2; grid-row: 3; align-self: center; }
 .explode-bar { position: absolute; left: 0; right: 0; bottom: 24px; display: flex; align-items: center; justify-content: center; gap: 16px; pointer-events: none; }
 .explode-bar > * { pointer-events: auto; }
 .explode-hint { color: var(--faint); font-size: 14px; line-height: 20px; }
