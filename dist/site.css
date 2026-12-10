@@ -355,7 +355,7 @@ html[data-menu=open] { overflow: hidden; }
 .readalong[data-kind=bars] .ra-dot { background: var(--strong); box-shadow: 0 0 0 4px #ffffff26; }
 
 /* Exploded home: the overview drawn into a canvas (HTML-in-Canvas) */
-.explode { position: relative; height: 260vh; }
+.explode { position: relative; height: 420vh; }
 .explode-stage { position: sticky; top: 80px; height: calc(100vh - 80px); overflow: hidden; }
 .explode-canvas { display: block; width: 100%; height: 100%; }
 .explode-sheet { position: absolute; left: 0; top: 0; width: 1280px; height: 760px; color: var(--text); font-family: var(--font); font-size: 16px; line-height: 24px; }
@@ -369,7 +369,7 @@ html[data-menu=open] { overflow: hidden; }
 .explode-panel { position: absolute; left: 0; top: 0; width: 100%; height: 100%; border: 1px solid #ffffff1a; border-radius: 16px; background: #000000b8; }
 .explode-group > :not(.explode-panel) { position: relative; }
 .explode-group > .container { display: grid; gap: 12px; justify-items: start; max-width: none; margin: 0; }
-.explode-left .hero-title { max-width: none; font-size: 36px; line-height: 40px; }
+.explode-left .hero-title { max-width: none; padding-bottom: 4px; font-size: 36px; line-height: 40px; }
 .explode-left .hero-sub { font-size: 14px; line-height: 20px; }
 .explode-left .proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; width: 100%; }
 .explode-left .proof li { min-width: 0; }
@@ -379,17 +379,18 @@ html[data-menu=open] { overflow: hidden; }
 .explode-right { position: absolute; left: 880px; top: 32px; width: 368px; height: 696px; }
 .explode-right .bento { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(5, minmax(0, 1fr)); gap: 12px; height: 100%; }
 .explode-right .bento-card[data-span="2"] { grid-column: auto; }
-.explode-right .bento-card { display: grid; grid-template-columns: minmax(0, 1fr) 128px; grid-template-rows: auto 1fr auto; column-gap: 12px; row-gap: 4px; min-height: 0; padding: 8px 12px; border-radius: 16px; background: #000000b8; }
-.explode-right .bento-card .card-icon { grid-column: 1; grid-row: 1; }
-.explode-right .bento-card h3 { grid-column: 1; grid-row: 2; font-size: 16px; line-height: 24px; }
+.explode-right .bento-card { display: grid; grid-template-columns: minmax(0, 1fr) 168px; grid-template-rows: auto auto auto 1fr; column-gap: 12px; row-gap: 2px; min-height: 0; padding: 8px 12px; border-radius: 16px; background: #000000b8; }
+.explode-right .bento-card .card-icon { grid-column: 1 / -1; grid-row: 1; font-size: 12px; line-height: 16px; }
+.explode-right .bento-card .card-icon .icon { width: 16px; height: 16px; }
+.explode-right .bento-card h3 { grid-column: 1 / -1; grid-row: 2; font-size: 16px; line-height: 24px; }
 .explode-right .bento-card p, .explode-right .bento-more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .explode-right .bento-figure { display: contents; }
-.explode-right .bento-figure > div { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+.explode-right .bento-figure > div { grid-column: 2; grid-row: 3; align-self: center; }
 .explode-right .readalong { padding-top: 0; }
 .explode-right .ra-tip { display: none; }
-.explode-right .bento-figure svg { height: 40px; }
-.explode-right .bento-figure strong { grid-column: 1; grid-row: 3; font-size: 24px; line-height: 32px; }
-.explode-right .bento-figure small { grid-column: 2; grid-row: 3; align-self: center; }
+.explode-right .bento-figure svg { height: 32px; }
+.explode-right .bento-figure strong { grid-column: 1; grid-row: 3; align-self: center; font-size: 24px; line-height: 32px; }
+.explode-right .bento-figure small { grid-column: 1 / -1; grid-row: 4; font-size: 12px; line-height: 16px; }
 .explode-bar { position: absolute; left: 0; right: 0; bottom: 24px; display: flex; align-items: center; justify-content: center; gap: 16px; pointer-events: none; }
 .explode-bar > * { pointer-events: auto; }
 .explode-hint { color: var(--faint); font-size: 14px; line-height: 20px; }

@@ -6,7 +6,7 @@ import { $, load, every, stamp, fetchEvents, brentObservations } from '../site/d
 import { mountHormuzMap } from '../site/hormuz-live.mjs';
 import { createReadAlong } from '../site/stories.mjs';
 import { recentHormuzEvents, RECENT_EVENT_DAYS } from '../ops/hero-map.mjs';
-import { vesselCounts, vesselFeedNote, heroCountsMarkup, latestPrices, money, dayLabel, ageLabel, durationLabel, gapState, isTanker, aisCreditMarkup, trafficCounts, esc } from '../ops/panels.mjs';
+import { vesselCounts, vesselFeedNote, heroCountsMarkup, latestPrices, money, dayLabel, ageLabel, isTanker, aisCreditMarkup, trafficCounts, esc } from '../ops/panels.mjs';
 import { WAR_START, located } from '../ops/events.mjs';
 
 // On browsers that can draw HTML into a canvas the top of the page becomes the exploded view; others keep the page as is.
@@ -19,7 +19,7 @@ const charts = {
   transits: createReadAlong($('#bento-transits-bars'), { label: 'Hormuz daily transits against the 2025 daily average', offset: .6, empty: 'No transit counts yet.' }),
   events: createReadAlong($('#bento-events-bars'), { label: 'War events per month since 28 February', offset: 1.2, empty: 'No events loaded yet.' }),
   oil: createReadAlong($('#bento-oil-line'), { kind: 'line', label: 'Brent daily spot, last 90 observed days', offset: 1.8, empty: 'No Brent observations yet.' }),
-  gaps: createReadAlong($('#bento-gaps-chart'), { label: 'AIS gaps closed in the last 7 days, by how long each ship was dark', offset: 2.4, empty: 'No gaps closed in the last 7 days.' }),
+  attacks: createReadAlong($('#bento-attacks-bars'), { label: 'Attacks on ships per day, last 30 days', offset: 2.4, empty: 'No attacks on ships reported yet.' }),
 };
 const monthLabel = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 /** Current vessels by minutes since their latest position, in 3 minute steps, oldest on the left. */
@@ -49,14 +49,6 @@ function renderVessels() {
   set('proof-ships', String(counts.total), counts.total ? `${t.stopped} stopped · ${moving}` : note);
   set('bento-vessels', String(counts.total), newest === null ? note : `vessels received · ${t.stopped} stopped · ${moving} · latest ${ageLabel(newest)}`);
   charts.vessels.set(counts.total ? freshness(counts.current) : []);
-  // Ships dark now: counted only once coverage is learned and while reception is steady.
-  const gaps = state.vessels.gaps, s = gaps?.summary || {}, gapMode = gapState(gaps);
-  if (gapMode === 'none') set('bento-gaps', '—', 'no gap record yet');
-  else if (gapMode === 'learning') set('bento-gaps', '—', 'learning where reception is reliable');
-  else if (gapMode === 'paused') set('bento-gaps', '—', 'paused until reception has been steady for a day');
-  else set('bento-gaps', String(s.darkNow ?? 0), `dark now · ${s.completed7d ?? 0} gaps closed in 7 days`);
-  const closed = gapMode === 'counting' ? [...(gaps.completed || [])].reverse() : [];
-  charts.gaps.set(closed.map(g => ({ value: g.hours, tip: `<b>${esc(durationLabel(g.hours))}</b> ${esc(g.name || `MMSI ${g.mmsi}`)} · ${esc(dayLabel(g.to.t))}` })));
   live?.setVessels(state.vessels);
 }
 async function loadVessels() {
@@ -90,12 +82,22 @@ async function loadOil() {
 async function loadEvents() {
   state.events = await fetchEvents(state.events);
   const events = state.events.events;
-  if (!events.length) { set('bento-events', state.events.reviewedAt ? '0' : unavailable); return; }
+  if (!events.length) { set('bento-events', state.events.reviewedAt ? '0' : unavailable); set('bento-attacks', state.events.reviewedAt ? '0' : unavailable); return; }
   set('bento-events', String(events.length), `events since ${dayLabel(WAR_START)} · latest ${dayLabel(events[0].date)}`);
   // One bar per month since the war began.
   const months = new Map();
   for (const e of events) months.set(e.date.slice(0, 7), (months.get(e.date.slice(0, 7)) || 0) + 1);
   charts.events.set([...months.keys()].sort().map(k => ({ value: months.get(k), tip: `<b>${months.get(k)} events</b> ${esc(monthLabel.format(Date.parse(k + '-01T00:00:00Z')))}` })));
+  // Attacks on ships: the count of the last 7 UTC days, and one bar per day for 30.
+  const day = 86_400_000, today = Math.floor(Date.now() / day) * day, perDay = new Map();
+  const attacks = events.filter(e => e.layer === 'shipping');
+  for (const e of attacks) perDay.set(e.date, (perDay.get(e.date) || 0) + 1);
+  const dayKey = back => new Date(today - back * day).toISOString().slice(0, 10);
+  const week = Array.from({ length: 7 }, (_, i) => dayKey(i)).reduce((sum, d) => sum + (perDay.get(d) || 0), 0);
+  const claimed = attacks.filter(e => e.confidence === 'claimed' && e.date >= dayKey(6) && e.date <= dayKey(0)).length;
+  const newest = attacks.map(e => e.date).sort().at(-1);
+  set('bento-attacks', String(week), `reported in 7 days · ${claimed} claimed by one side${newest ? ` · latest ${dayLabel(newest)}` : ''}`);
+  charts.attacks.set(Array.from({ length: 30 }, (_, i) => dayKey(29 - i)).map(d => { const n = perDay.get(d) || 0; return { value: n, tip: `<b>${n} ${n === 1 ? 'attack' : 'attacks'}</b> ${esc(dayLabel(d))}` }; }));
   live?.setEvents(events);
   renderVessels();
 }

@@ -3,7 +3,7 @@
 // the #explode section through four points, screenshots each, and checks that
 // a click on "Open the live map" would still land on the link.
 //
-//   node scripts/explode-shots.mjs [--url http://localhost:4192/] [--out build/explode-shots] [--expect-flat]
+//   node scripts/explode-shots.mjs [--url http://localhost:4192/] [--out build/explode-shots] [--steps 0,0.35,0.7,1] [--expect-flat]
 //
 // Chrome is /Applications/Google Chrome.app/... unless $CHROME says otherwise.
 // It never touches a real profile: each run uses a fresh temp user data dir.
@@ -18,6 +18,7 @@ const option = (name, fallback) => { const i = args.indexOf('--' + name); return
 const url = option('url', 'http://localhost:4192/');
 const outDir = resolve(option('out', 'build/explode-shots'));
 const expectFlat = flag('expect-flat');
+const steps = option('steps', '0,0.35,0.7,1').split(',').map(Number).filter(p => p >= 0 && p <= 1);
 const chromePath = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const sleep = ms => new Promise(done => setTimeout(done, ms));
 
@@ -141,7 +142,7 @@ async function main() {
     return {found: true, inView, x: Math.round(x), y: Math.round(y), hitsLink: Boolean(hit && (hit === link || link.contains(hit))), hit: hit ? hit.tagName.toLowerCase() + (hit.className ? '.' + String(hit.className).split(' ')[0] : '') : null};
   })()`);
 
-  for (const p of [0, 0.35, 0.7, 1]) {
+  for (const p of steps) {
     await goTo(p);
     await sleep(1500);
     const e = await run(`document.querySelector('#explode').dataset.e`);
@@ -155,7 +156,7 @@ async function main() {
   const point = await run(`(() => { const b = document.querySelector('#explode button'); if (!b) return null; const r = b.getBoundingClientRect(); return {x: r.left + r.width / 2, y: r.top + r.height / 2}; })()`);
   if (point) {
     for (const type of ['mouseMoved', 'mousePressed', 'mouseReleased']) await cdp.send('Input.dispatchMouseEvent', {type, x: point.x, y: point.y, button: 'left', clickCount: 1});
-    await sleep(1500);
+    await sleep(2500);   // the toggle plays the whole timeline in about 1.5 s
   }
   summary.toggle = {clicked: Boolean(point), labelBefore: before, labelAfter: await run(`document.querySelector('#explode button')?.textContent.trim() || null`), e: await run(`document.querySelector('#explode').dataset.e`)};
   await shot('toggle');

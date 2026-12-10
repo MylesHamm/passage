@@ -10,7 +10,7 @@ export const SHEET = Object.freeze({ W: 1280, H: 760 });
 /** Vertical field of view in radians: narrow, so the tilted page keeps its shape. */
 export const FOV = 0.5;
 /** Share of the stage the flat sheet fills at e = 0, and the exploded stack at e = 1. */
-export const MARGIN = 0.92, MARGIN_APART = 0.96;
+export const MARGIN = 0.92, MARGIN_APART = 0.9;
 
 /** x limited to lo..hi. */
 export const clamp = (x, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, x));
@@ -63,8 +63,11 @@ export function project(m, p, width, height) {
   return [(c[0] / c[3] + 1) / 2 * width, (1 - c[1] / c[3]) / 2 * height, c[3]];
 }
 
-/** The explode amount 0..1 for scroll progress p 0..1: flat until 0.12, fully apart by 0.7, eased between. */
-export function explodeFromScroll(p) { return smooth((p - 0.12) / 0.58); }
+/** The timeline position 0..1 for scroll progress p 0..1: the scroll itself, clamped (each step eases with phase). */
+export function explodeFromScroll(p) { return clamp(p); }
+
+/** How far along a step that runs from `start` for `length` of the timeline T is: 0 before, 1 after, eased between. */
+export const phase = (T, start, length) => smooth((T - start) / length);
 
 /** The scale that fits `sheet` inside `stage` ({ width, height }), filling `margin` of the limiting side. */
 export function fitScale(stage, sheet = SHEET, margin = MARGIN) {
@@ -85,17 +88,18 @@ export function orbit(yaw, tilt) {
 }
 
 /**
- * The camera for explode amount e on a width x height stage. At e = 0 it looks
- * straight down so the sheet sits centred at fitScale, exactly like a page; as e
- * rises it turns toward yaw and tilt (radians) and keeps the sheet and the top
- * of the lifted stack (z = top) framed, easing from MARGIN to MARGIN_APART.
- * `points` (world points to frame, such as the corners of every drawn piece)
- * replaces that box when given. Returns { vp, view, proj, eye, target, scale }.
+ * The camera on a width x height stage, turned by yaw and tilt (radians). At e = 0
+ * it looks straight down so the sheet sits centred at fitScale, exactly like a
+ * page; as e rises it keeps the sheet and the top of the lifted stack (z = top)
+ * framed, easing from MARGIN to MARGIN_APART. `points` (world points to frame,
+ * such as the corners of every drawn piece) replaces that box when given; a zoom
+ * above 1 then dollies in toward `focus`, only as far as keeps every point on the
+ * stage. Returns { vp, view, proj, eye, target, scale }.
  */
-export function camera({ e = 0, yaw = 0, tilt = 0, width, height, top = 0, points = null, fov = FOV }) {
+export function camera({ e = 0, yaw = 0, tilt = 0, zoom = 1, focus = null, width, height, top = 0, points = null, fov = FOV }) {
   const k = smooth(e), aspect = width / height, t = Math.tan(fov / 2), scale = fitScale({ width, height });
   const D0 = height / 2 / t / scale, flat = [SHEET.W / 2, SHEET.H / 2, 0];
-  const { dir, up } = orbit(yaw * k, tilt * k), right = unit(cross(dir, up));
+  const { dir, up } = orbit(yaw, tilt), right = unit(cross(dir, up));
   const proj = perspective(fov, aspect, D0 * 0.2, D0 * 6);
   const build = (target, D) => {
     const eye = target.map((v, i) => v + dir[i] * D), view = lookAt(eye, target, up);
@@ -117,6 +121,11 @@ export function camera({ e = 0, yaw = 0, tilt = 0, width, height, top = 0, point
     const cx = (x0 + x1) / 2 * D * t * aspect, cy = (y0 + y1) / 2 * D * t;
     target = target.map((v, j) => v + right[j] * cx + up[j] * cy);
     D *= Math.max((x1 - x0) / 2, (y1 - y0) / 2) / margin;
+  }
+  // Dolly toward the focus, easing the zoom back until nothing framed leaves the stage.
+  for (let z = zoom, i = 0; focus && z > 1.002 && i < 8; z = 1 + (z - 1) * 0.7, i++) {
+    const near = target.map((v, j) => lerp(v, focus[j], 1 - 1 / z)), view = build(near, D / z);
+    if (corners.every(c => { const q = transform(view.vp, c); return Math.abs(q[0] / q[3]) < 0.98 && Math.abs(q[1] / q[3]) < 0.98; })) return view;
   }
   return build(target, D);
 }
