@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-11T01:12:51Z",
+  "reviewedAt": "2026-12-11T07:13:33Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15223,6 +15223,43 @@
       ]
     },
     {
+      "id": "2026-12-09-irgc-claims-two-tankers-ablaze-east-of-hormuz",
+      "date": "2026-12-09",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Two unnamed oil tankers",
+      "place": "East of the Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC claims two tankers exploded and caught fire east of Hormuz",
+      "summary": "Iran's IRGC Navy claimed on 9 Dec that two tankers exploded and caught fire during a ship-to-ship crude transfer in the eastern Strait of Hormuz. Iran's army navy separately claimed a tanker hit a mine there. No ships named; unverified.",
+      "sources": [
+        {
+          "publisher": "LaPresse",
+          "title": "Iran: two oil tankers ablaze east of Hormuz",
+          "url": "https://uk.lapresse.it/world-en/2026/12/09/iran-two-oil-tankers-ablaze-east-of-hormuz/",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "Social News XYZ (IANS)",
+          "title": "Iran's IRGC says 2 'violating' vessels exploded in Hormuz Strait",
+          "url": "https://www.socialnews.xyz/2026/12/09/irans-irgc-says-2-violating-vessels-exploded-in-hormuz-strait/",
+          "date": "2026-12-09"
+        },
+        {
+          "publisher": "IntelliNews",
+          "title": "Iran reports tanker fires in eastern Hormuz as army says ship hit mine",
+          "url": "https://www.intellinews.com/iran-reports-tanker-fires-in-eastern-hormuz-as-army-says-ship-hit-mine/",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-yemen-government-says-16-air-strikes-hit-houthis-taiz",
       "date": "2026-12-09",
       "time": null,
@@ -15294,6 +15331,37 @@
           "title": "Trump claims US 'winning' war against Iran, Saudi-led coalition strikes Yemen's Sanaa",
           "url": "https://www.newarab.com/news/trump-claims-us-winning-iran-war-fierce-fighting-yemen",
           "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-houthis-claim-strike-on-saudi-base-near-samtah",
+      "date": "2026-12-10",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis (claimed)",
+      "target": "Saudi 11th Brigade base",
+      "place": "Samtah, Jazan region",
+      "country": "Saudi Arabia",
+      "lat": 16.596,
+      "lon": 42.944,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim strike on Saudi 11th Brigade base near Samtah in Jazan",
+      "summary": "Houthi military spokesman Yahya Saree claimed on 10 Dec that Houthi forces struck the Saudi 11th Brigade base in Samtah, Jazan region, causing many casualties. He gave no figures or weapon. Saudi authorities did not comment; unverified.",
+      "sources": [
+        {
+          "publisher": "Critical Threats (ISW)",
+          "title": "Iran Update, December 10, 2026",
+          "url": "https://www.criticalthreats.org/analysis/iran-update-december-10-2026-6b1b51ec97cf7",
+          "date": "2026-12-10"
+        },
+        {
+          "publisher": "Bastille Post",
+          "title": "Yemen's Houthis claim strike on Saudi military base, Saudi coalition targets Houthi military sites",
+          "url": "https://www.bastillepost.com/global/article/6447093-yemens-houthis-claim-strike-on-saudi-military-base-saudi-coalition-targets-houthi-military-sites",
+          "date": "2026-12-11"
         }
       ]
     },
