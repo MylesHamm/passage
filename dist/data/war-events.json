@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-10T19:12:10Z",
+  "reviewedAt": "2026-12-11T01:12:51Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15243,6 +15243,31 @@
           "publisher": "The New Arab (agencies)",
           "title": "Trump claims US 'winning' war against Iran, Saudi-led coalition strikes Yemen's Sanaa",
           "url": "https://www.newarab.com/news/trump-claims-us-winning-iran-war-fierce-fighting-yemen",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10-houthi-media-say-saudi-attack-wounds-two-hodeidah",
+      "date": "2026-12-10",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Hodeidah",
+      "place": "Hodeidah",
+      "country": "Yemen",
+      "lat": 14.7978,
+      "lon": 42.9545,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi media say Saudi attack on Hodeidah wounded two, including a child",
+      "summary": "Houthi-run Saba claimed a Saudi attack on the port city of Hodeidah on 10 Dec wounded two people, including a child, AFP reported. Saudi Arabia did not immediately respond.",
+      "sources": [
+        {
+          "publisher": "Africanews (AFP)",
+          "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+          "url": "https://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
           "date": "2026-12-10"
         }
       ]
