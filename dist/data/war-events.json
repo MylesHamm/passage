@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-11T13:12:34Z",
+  "reviewedAt": "2026-12-11T19:14:22Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15423,6 +15423,136 @@
           "publisher": "News of Bahrain",
           "title": "Saudi-Led Coalition Destroys Two Drones Heading Towards Riyadh",
           "url": "https://www.newsofbahrain.com/en/article/saudi-led-coalition-destroys-two-drones-heading-towards-riyadh",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-houthi-media-say-air-strike-on-saada-prison-kills-28",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Correctional facility",
+      "place": "Correctional facility, Saada",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi media say air strike on correctional facility in Saada killed 28",
+      "summary": "Houthi-run Saba claimed an air strike on a detention centre in Saada on 11 Dec killed 28 and wounded 23, EFE reported. Al-Masirah claimed 28 dead per The New Arab; IANS cited it as saying 10 inmates died. Saudis did not comment.",
+      "sources": [
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Houthis issue evacuation warnings after deadly Saudi strikes on Yemen",
+          "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "El Nuevo Diario (EFE)",
+          "title": "Al menos 28 muertos en ataque contra centro de detención hutí en Yemen",
+          "url": "https://elnuevodiario.com.do/al-menos-28-muertos-en-ataque-contra-centro-de-detencion-huti-en-yemen/",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "Telangana Today (IANS)",
+          "title": "Houthis warn of attacks on Jeddah port, Riyadh financial district",
+          "url": "https://telanganatoday.com/houthis-warn-of-attacks-on-jeddah-port-riyadh-financial-district",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-houthi-media-say-five-saudi-strikes-hit-hodeidah-port",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Hodeidah port",
+      "place": "Hodeidah port",
+      "country": "Yemen",
+      "lat": 14.8022,
+      "lon": 42.9511,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi media say five Saudi air strikes hit Hodeidah port",
+      "summary": "Houthi-run Al-Masirah claimed Saudi warplanes carried out five air strikes on Hodeidah port on 11 Dec, Anadolu reported. No casualty figure was given for the port. Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "A News (Anadolu)",
+          "title": "Houthis report Saudi airstrikes on Yemen’s Sanaa, Al Hudaydah, Saada",
+          "url": "https://anews.com.tr/world/2026/12/11/houthis-report-saudi-airstrikes-on-yemens-sanaa-al-hudaydah-saada",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "Telangana Today (IANS)",
+          "title": "Houthis warn of attacks on Jeddah port, Riyadh financial district",
+          "url": "https://telanganatoday.com/houthis-warn-of-attacks-on-jeddah-port-riyadh-financial-district",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-houthis-say-saudi-strike-on-oil-company-in-asr-kills-seven",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Oil company",
+      "place": "Asr, western Sanaa",
+      "country": "Yemen",
+      "lat": 15.3405,
+      "lon": 44.1664,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on oil company in Sanaa's 'Asr suburb killed 7",
+      "summary": "Houthi-run health ministry spokesman Anees al-Asbahi claimed on 11 Dec that a Saudi strike on an oil company in Sanaa's western suburb of 'Asr killed 7 and wounded 13. AP could not verify the claim; Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "Naharnet (AP)",
+          "title": "Houthis say airstrikes on Sanaa kill 8, wound 21",
+          "url": "https://www.naharnet.com/stories/en/324377-houthis-say-airstrikes-on-sanaa-kill-8-wound-21",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Houthis issue evacuation warnings after deadly Saudi strikes on Yemen",
+          "url": "https://www.newarab.com/news/houthis-issue-evacuation-warnings-after-saudi-strikes-yemen",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-houthis-say-saudi-strikes-hit-fuel-stations-bani-matar",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Fuel stations",
+      "place": "al-Sabaha, Bani Matar district, west of Sanaa",
+      "country": "Yemen",
+      "lat": 15.338,
+      "lon": 44.116,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strikes hit fuel stations in Bani Matar, west of Sanaa",
+      "summary": "Houthi health ministry spokesman Anees al-Asbahi claimed a strike on fuel stations in Bani Matar on 11 Dec killed 1 and wounded 8. Houthi-run Al-Masirah claimed 8 killed and 12 injured at a fuel facility in al-Sabaha.",
+      "sources": [
+        {
+          "publisher": "Naharnet (AP)",
+          "title": "Houthis say airstrikes on Sanaa kill 8, wound 21",
+          "url": "https://www.naharnet.com/stories/en/324377-houthis-say-airstrikes-on-sanaa-kill-8-wound-21",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "A News (Anadolu)",
+          "title": "Houthis report Saudi airstrikes on Yemen’s Sanaa, Al Hudaydah, Saada",
+          "url": "https://anews.com.tr/world/2026/12/11/houthis-report-saudi-airstrikes-on-yemens-sanaa-al-hudaydah-saada",
           "date": "2026-12-11"
         }
       ]
