@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-11T07:13:33Z",
+  "reviewedAt": "2026-12-11T13:12:34Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15380,13 +15380,81 @@
       "precision": "city",
       "confidence": "claimed",
       "title": "Houthis say Saudi strikes on Sanaa University's veterinary faculty injured 12",
-      "summary": "Houthi health ministry spokesman Anees Alasbahi claimed on 10 Dec that injuries from Saudi-led strikes on Sanaa University's Faculty of Veterinary Medicine rose to 12, including critical cases. Not independently verified.",
+      "summary": "Houthi health ministry spokesman Anees Alasbahi claimed on 10 Dec that injuries from Saudi-led strikes on Sanaa University's vet faculty rose to 12. Coalition spokesman Turki al-Maliki said on 11 Dec it did not target the university.",
       "sources": [
         {
           "publisher": "Middle East Eye",
           "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack",
           "date": "2026-12-10"
+        },
+        {
+          "publisher": "Arab News (Reuters)",
+          "title": "Coalition destroys two Houthi drones targeting Riyadh, southern region",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-coalition-says-it-destroyed-two-drones-toward-riyadh-south",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh region and southern Saudi Arabia",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it destroyed two Houthi drones headed for Riyadh and the south",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X on the morning of 11 Dec that air defences destroyed two Houthi drones launched toward the Riyadh region and southern Saudi Arabia. No damage reported; no other details given.",
+      "sources": [
+        {
+          "publisher": "Arab News (Reuters)",
+          "title": "Coalition destroys two Houthi drones targeting Riyadh, southern region",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-two-houthi-drones-targeting-riyadh-southern-region-3016074",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "News of Bahrain",
+          "title": "Saudi-Led Coalition Destroys Two Drones Heading Towards Riyadh",
+          "url": "https://www.newsofbahrain.com/en/article/saudi-led-coalition-destroys-two-drones-heading-towards-riyadh",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-skiff-fires-on-tanker-60nm-southwest-of-aden",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified armed persons",
+      "target": "Tanker",
+      "place": "Gulf of Aden, about 60 nm southwest of Aden",
+      "country": "Yemen",
+      "lat": 12.0924,
+      "lon": 44.3107,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Skiff fires on tanker about 60 nm southwest of Aden, UKMTO says",
+      "summary": "UKMTO said a small skiff carrying five people approached a tanker about 60 nm southwest of Aden on 11 Dec and fired several shots. The ship's armed security team returned fire and the skiff left. Vessel and crew safe.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker targeted by small boat in Gulf of Aden: UK maritime agency",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-targeted-by-small-boat-in-gulf-of-aden-uk-maritime-agency/4155718",
+          "date": "2026-12-11"
+        },
+        {
+          "publisher": "SANA (Syrian state)",
+          "title": "Oil tanker comes under fire in Gulf of Aden, UK maritime agency says",
+          "url": "https://sana.sy/en/middle-east/2367344/",
+          "date": "2026-12-11"
         }
       ]
     }
