@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-12T07:12:56Z",
+  "reviewedAt": "2026-12-12T13:13:54Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15503,8 +15503,8 @@
       "lon": 43.7639,
       "precision": "city",
       "confidence": "claimed",
-      "title": "Houthis say air strike on correctional facility in Saada killed 41",
-      "summary": "Houthi-run Saba claimed a strike on a Saada detention centre on 11 Dec killed 28, wounded 23 (EFE); IANS cited Al-Masirah as saying 10 inmates died. A Houthi health ministry spokesman later claimed 41 killed, 27 wounded (AFP).",
+      "title": "Houthis say air strike on correctional facility in Saada killed 55",
+      "summary": "Houthi media first claimed 10 killed (IANS), then 28 killed, 23 wounded (Saba, EFE) in a strike on a Saada detention centre on 11 Dec. A health ministry spokesman later claimed 41 (AFP); on 12 Dec Saba claimed 55 dead, 27 wounded (AFP).",
       "sources": [
         {
           "publisher": "The New Arab (agencies)",
@@ -15528,6 +15528,12 @@
           "publisher": "France 24 (AFP)",
           "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
           "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Aaj English TV (AFP)",
+          "title": "Blasts heard in Yemen's Aden after Houthis report Saudi strikes",
+          "url": "https://english.aaj.tv/news/330484576/blasts-heard-in-yemens-aden-after-houthis-report-saudi-strikes",
           "date": "2026-12-12"
         }
       ]
@@ -15688,6 +15694,37 @@
       ]
     },
     {
+      "id": "2026-12-12-aden-police-say-houthi-missiles-targeted-coast-guard-hq",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Coast guard headquarters",
+      "place": "Tawahi district, Aden",
+      "country": "Yemen",
+      "lat": 12.786,
+      "lon": 44.973,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Aden police source says Houthi missiles targeted coast guard headquarters in Tawahi",
+      "summary": "An Aden police source claimed to AFP that the Houthis targeted the coast guard headquarters in Aden’s Al-Tawahi district with missiles on 12 Dec. Three residents told AFP they heard three blasts. No casualty figures were given.",
+      "sources": [
+        {
+          "publisher": "Aaj English TV (AFP)",
+          "title": "Blasts heard in Yemen's Aden after Houthis report Saudi strikes",
+          "url": "https://english.aaj.tv/news/330484576/blasts-heard-in-yemens-aden-after-houthis-report-saudi-strikes",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Blasts rock Yemen's Aden as Houthis report 55 killed in Saudi airstrike",
+          "url": "https://www.turkiyetoday.com/region/blasts-rock-yemens-aden-as-houthis-report-55-killed-in-saudi-airstrike-3234384",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-coalition-says-it-destroyed-two-drones-toward-riyadh-west",
       "date": "2026-12-12",
       "time": null,
@@ -15714,6 +15751,37 @@
           "publisher": "Arab News",
           "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
           "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-houthi-tv-says-saudi-strike-on-sanaa-slaughterhouse-kills-one",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Poultry slaughterhouse",
+      "place": "Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi TV says Saudi strike on poultry slaughterhouse in Sanaa killed one",
+      "summary": "Houthi-run Al-Masirah TV claimed a Saudi strike on a poultry slaughterhouse in Sanaa on 12 Dec killed one person, AFP reported. An AFP journalist in Sanaa heard an explosion and saw a plume of smoke rise.",
+      "sources": [
+        {
+          "publisher": "Aaj English TV (AFP)",
+          "title": "Blasts heard in Yemen's Aden after Houthis report Saudi strikes",
+          "url": "https://english.aaj.tv/news/330484576/blasts-heard-in-yemens-aden-after-houthis-report-saudi-strikes",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Blasts rock Yemen's Aden as Houthis report 55 killed in Saudi airstrike",
+          "url": "https://www.turkiyetoday.com/region/blasts-rock-yemens-aden-as-houthis-report-55-killed-in-saudi-airstrike-3234384",
           "date": "2026-12-12"
         }
       ]
