@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-12T01:13:12Z",
+  "reviewedAt": "2026-12-12T07:12:56Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15428,6 +15428,37 @@
       ]
     },
     {
+      "id": "2026-12-11-coalition-says-it-destroyed-two-ballistic-missiles-toward-riyadh",
+      "date": "2026-12-11",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it destroyed two Houthi ballistic missiles fired toward Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X just after midnight Saudi time, as 11 Dec turned to 12 Dec, that air defences intercepted and destroyed two Houthi ballistic missiles launched toward Riyadh. No damage reported.",
+      "sources": [
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+          "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Kuwait Times (KUNA)",
+          "title": "Saudi-led coalition intercepts Houthi drones, missiles aimed at Riyadh",
+          "url": "https://kuwaittimes.com/article/55385/world/saudi-led-coalition-intercepts-houthi-drones-missiles-aimed-at-riyadh/",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-coalition-says-it-destroyed-two-drones-toward-riyadh-south",
       "date": "2026-12-11",
       "time": null,
@@ -15472,8 +15503,8 @@
       "lon": 43.7639,
       "precision": "city",
       "confidence": "claimed",
-      "title": "Houthi media say air strike on correctional facility in Saada killed 28",
-      "summary": "Houthi-run Saba claimed an air strike on a detention centre in Saada on 11 Dec killed 28 and wounded 23, EFE reported. Al-Masirah claimed 28 dead per The New Arab; IANS cited it as saying 10 inmates died. Saudis did not comment.",
+      "title": "Houthis say air strike on correctional facility in Saada killed 41",
+      "summary": "Houthi-run Saba claimed a strike on a Saada detention centre on 11 Dec killed 28, wounded 23 (EFE); IANS cited Al-Masirah as saying 10 inmates died. A Houthi health ministry spokesman later claimed 41 killed, 27 wounded (AFP).",
       "sources": [
         {
           "publisher": "The New Arab (agencies)",
@@ -15492,6 +15523,12 @@
           "title": "Houthis warn of attacks on Jeddah port, Riyadh financial district",
           "url": "https://telanganatoday.com/houthis-warn-of-attacks-on-jeddah-port-riyadh-financial-district",
           "date": "2026-12-11"
+        },
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+          "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -15646,6 +15683,37 @@
           "publisher": "Times of Israel (Reuters)",
           "title": "Tanker hit by unknown projectile while exiting Strait of Hormuz — UK maritime agency",
           "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency/",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-coalition-says-it-destroyed-two-drones-toward-riyadh-west",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh region and western Saudi Arabia",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it destroyed two Houthi drones headed for Riyadh and the west",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X early on 12 Dec that air defences intercepted and destroyed two Houthi drones launched toward the Riyadh region and western Saudi Arabia. No damage reported; no other details given.",
+      "sources": [
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Saudi-led coalition intercepts two Houthi missiles, drones fired at Riyadh",
+          "url": "https://www.france24.com/en/live-news/20261212-saudi-led-coalition-intercepts-two-houthi-missiles-fired-at-riyadh",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition intercepts Houthi drones, missiles fired toward Riyadh and western Saudi Arabia",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-intercepts-houthi-drones-missiles-fired-toward-riyadh-and-western-saudi-arabia-3016175",
           "date": "2026-12-12"
         }
       ]
