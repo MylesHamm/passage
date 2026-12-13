@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-13T13:13:22Z",
+  "reviewedAt": "2026-12-13T19:12:23Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15894,6 +15894,31 @@
       "confidence": "claimed",
       "title": "Houthis say Saudi-led coalition attack killed five in Taiz province",
       "summary": "Houthi health ministry spokesman Anees Alasbahi claimed a Saudi-led coalition attack in Taiz province on 12 Dec killed five people, including two children, AFP reported. No location within the province was given.",
+      "sources": [
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-houthis-say-coalition-attack-kills-four-al-bayda",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Unspecified sites",
+      "place": "Al-Bayda governorate",
+      "country": "Yemen",
+      "lat": 13.9852,
+      "lon": 45.5727,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi-led coalition attack killed four in Al-Bayda province",
+      "summary": "Houthi health ministry spokesman Anees Alasbahi claimed another Saudi-led coalition attack in the rebel-held Al-Bayda province on 12 Dec killed four people, AFP reported. No location within the province was given.",
       "sources": [
         {
           "publisher": "France 24 (AFP)",
