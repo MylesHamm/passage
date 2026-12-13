@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-12T13:13:54Z",
+  "reviewedAt": "2026-12-13T01:12:58Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15503,8 +15503,8 @@
       "lon": 43.7639,
       "precision": "city",
       "confidence": "claimed",
-      "title": "Houthis say air strike on correctional facility in Saada killed 55",
-      "summary": "Houthi media first claimed 10 killed (IANS), then 28 killed, 23 wounded (Saba, EFE) in a strike on a Saada detention centre on 11 Dec. A health ministry spokesman later claimed 41 (AFP); on 12 Dec Saba claimed 55 dead, 27 wounded (AFP).",
+      "title": "Houthis say air strike on correctional facility in Saada killed 57",
+      "summary": "Houthi media first claimed 10 killed (IANS), then 28 killed, 23 wounded (Saba, EFE) on 11 Dec. A health ministry spokesman claimed 41 (AFP); Saba then claimed 55 dead, 27 wounded; on 12 Dec spokesman Alasbahi claimed 57 dead (AFP).",
       "sources": [
         {
           "publisher": "The New Arab (agencies)",
@@ -15534,6 +15534,12 @@
           "publisher": "Aaj English TV (AFP)",
           "title": "Blasts heard in Yemen's Aden after Houthis report Saudi strikes",
           "url": "https://english.aaj.tv/news/330484576/blasts-heard-in-yemens-aden-after-houthis-report-saudi-strikes",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
           "date": "2026-12-12"
         }
       ]
@@ -15707,8 +15713,8 @@
       "lon": 44.973,
       "precision": "area",
       "confidence": "claimed",
-      "title": "Aden police source says Houthi missiles targeted coast guard headquarters in Tawahi",
-      "summary": "An Aden police source claimed to AFP that the Houthis targeted the coast guard headquarters in Aden’s Al-Tawahi district with missiles on 12 Dec. Three residents told AFP they heard three blasts. No casualty figures were given.",
+      "title": "Aden authority says Houthi attack on Tawahi coast guard HQ killed four",
+      "summary": "An Aden police source claimed to AFP that the Houthis fired missiles at the coast guard HQ in Al-Tawahi on 12 Dec; Yemen's armed forces said three drones were used. The Aden local authority said 4 were killed, 3 injured, 2 missing.",
       "sources": [
         {
           "publisher": "Aaj English TV (AFP)",
@@ -15720,6 +15726,18 @@
           "publisher": "Türkiye Today",
           "title": "Blasts rock Yemen's Aden as Houthis report 55 killed in Saudi airstrike",
           "url": "https://www.turkiyetoday.com/region/blasts-rock-yemens-aden-as-houthis-report-55-killed-in-saudi-airstrike-3234384",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "ARY News (AFP)",
+          "title": "Yemeni authorities say four killed in Houthi strike on Aden coast guards after arms seizure",
+          "url": "https://arynews.tv/yemeni-authorities-say-four-killed-in-houthi-strike-on-aden-coast-guards-after-arms-seizure",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
           "date": "2026-12-12"
         }
       ]
@@ -15782,6 +15800,99 @@
           "publisher": "Türkiye Today",
           "title": "Blasts rock Yemen's Aden as Houthis report 55 killed in Saudi airstrike",
           "url": "https://www.turkiyetoday.com/region/blasts-rock-yemens-aden-as-houthis-report-55-killed-in-saudi-airstrike-3234384",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-houthis-claim-attack-on-jeddah-port-and-pipeline",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Jeddah port; East-West pipeline pumping station No. 9",
+      "place": "Jeddah Islamic Port",
+      "country": "Saudi Arabia",
+      "lat": 21.4597,
+      "lon": 39.17,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on Jeddah port and an East-West pipeline pumping station",
+      "summary": "The Houthi military spokesman claimed on 12 Dec attacks on Jeddah port, causing material damage, and on pumping station No. 9 of the East-West oil pipeline, causing a fire. Weapons not specified. Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "ThePrint (Reuters)",
+          "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+          "url": "https://theprint.in/world/yemens-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline/3125093/",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+          "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-houthis-claim-attack-on-riyadh-financial-district-and-gas-plant",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "King Abdullah Financial District; gas facility supplying Riyadh",
+      "place": "King Abdullah Financial District, Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.762,
+      "lon": 46.64,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on Riyadh's financial district and a gas plant supplying the capital",
+      "summary": "The Houthis claimed on 12 Dec they attacked Riyadh's King Abdullah Financial District and a gas facility supplying the capital, saying a fire broke out at the gas site. Weapons not specified. Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+          "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-houthis-say-coalition-attack-kills-five-taiz",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Unspecified sites",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi-led coalition attack killed five in Taiz province",
+      "summary": "Houthi health ministry spokesman Anees Alasbahi claimed a Saudi-led coalition attack in Taiz province on 12 Dec killed five people, including two children, AFP reported. No location within the province was given.",
+      "sources": [
+        {
+          "publisher": "France 24 (AFP)",
+          "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
+          "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
           "date": "2026-12-12"
         }
       ]
