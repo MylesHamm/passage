@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-13T07:12:28Z",
+  "reviewedAt": "2026-12-13T13:13:22Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15900,6 +15900,136 @@
           "title": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen",
           "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
           "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-irgc-claims-three-tankers-hit-mines-hormuz-night",
+      "date": "2026-12-12",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC, claimed)",
+      "target": "Three oil tankers",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says three tankers hit mines and caught fire in Strait of Hormuz overnight",
+      "summary": "Iran's IRGC Navy claimed on 13 Dec that since Saturday night three tankers on unauthorised routes hit naval mines and caught fire, one in the eastern strait and two north of Ghanam Island. It named no ships; AP could not verify.",
+      "sources": [
+        {
+          "publisher": "TASS (Russian state media)",
+          "title": "Three tankers under US air cover hit mines in Strait of Hormuz — IRGC",
+          "url": "https://tass.com/world/2234233",
+          "date": "2026-12-13"
+        },
+        {
+          "publisher": "Yahoo News Canada (AP)",
+          "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+          "url": "https://ca.news.yahoo.com/houthis-saudi-strike-killed-6-103507384.html",
+          "date": "2026-12-13"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-coalition-says-it-destroyed-houthi-drone-toward-riyadh",
+      "date": "2026-12-13",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it destroyed a Houthi drone fired toward Riyadh",
+      "summary": "Coalition spokesman Maj. Gen. Turki al-Maliki claimed air defences intercepted and destroyed a Houthi drone fired early on 13 Dec toward the Riyadh region. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "The Peninsula (QNA)",
+          "title": "Coalition forces intercept drone launched towards Riyadh",
+          "url": "https://thepeninsulaqatar.com/article/13/12/2026/coalition-forces-intercept-drone-launched-towards-riyadh",
+          "date": "2026-12-13"
+        },
+        {
+          "publisher": "Yahoo News Canada (AP)",
+          "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+          "url": "https://ca.news.yahoo.com/houthis-saudi-strike-killed-6-103507384.html",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-houthis-say-saudi-strike-on-bajil-cement-factory-kills-two",
+      "date": "2026-12-13",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Cement factory",
+      "place": "Bajil district, Hodeidah governorate",
+      "country": "Yemen",
+      "lat": 15.0583,
+      "lon": 43.285,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on Bajil cement factory killed two",
+      "summary": "Houthi Health Ministry spokesman Anees al-Asbahi claimed an airstrike on a cement factory in Bajil district, Hodeida province, on 13 Dec killed at least two men and wounded two; he blamed Saudi Arabia. AP could not verify.",
+      "sources": [
+        {
+          "publisher": "Yahoo News Canada (AP)",
+          "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+          "url": "https://ca.news.yahoo.com/houthis-saudi-strike-killed-6-103507384.html",
+          "date": "2026-12-13"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-houthis-say-saudi-strike-on-sahar-house-kills-seven",
+      "date": "2026-12-13",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "House",
+      "place": "Sahar district, Saada",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on house in Saada province killed six children",
+      "summary": "Houthi Health Ministry spokesman Anees al-Asbahi claimed an airstrike on a house in Sahar district, Saada province, early on 13 Dec killed six children and an older man; he blamed Saudi Arabia. AP could not verify the claim.",
+      "sources": [
+        {
+          "publisher": "Yahoo News Canada (AP)",
+          "title": "Houthis say Saudi strike killed 6 children, and other Mideast news",
+          "url": "https://ca.news.yahoo.com/houthis-saudi-strike-killed-6-103507384.html",
+          "date": "2026-12-13"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
+          "date": "2026-12-13"
         }
       ]
     }
