@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-13T01:12:58Z",
+  "reviewedAt": "2026-12-13T07:12:28Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -15671,7 +15671,7 @@
     {
       "id": "2026-12-11-tanker-hit-projectile-15nm-northeast-of-khasab",
       "date": "2026-12-11",
-      "time": null,
+      "time": "15:35Z",
       "layer": "shipping",
       "type": "shipping-attack",
       "actor": "Unknown",
@@ -15695,6 +15695,12 @@
           "publisher": "Times of Israel (Reuters)",
           "title": "Tanker hit by unknown projectile while exiting Strait of Hormuz — UK maritime agency",
           "url": "https://www.timesofisrael.com/liveblog_entry/tanker-hit-by-unknown-projectile-while-exiting-strait-of-hormuz-uk-maritime-agency/",
+          "date": "2026-12-12"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437",
           "date": "2026-12-12"
         }
       ]
