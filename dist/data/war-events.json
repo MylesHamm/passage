@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-14T13:13:10Z",
+  "reviewedAt": "2026-12-14T19:13:44Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16009,6 +16009,37 @@
       ]
     },
     {
+      "id": "2026-12-13-dhow-emirates-5-hit-off-khasab",
+      "date": "2026-12-13",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "MSV Emirates 5 (UAE-flagged dhow, 11 Indian crew)",
+      "place": "Strait of Hormuz off Khasab, Musandam",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.1797,
+      "lon": 56.2475,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "UAE-flagged dhow Emirates 5 attacked near Khasab, Oman; two Indian crew missing",
+      "summary": "India said the UAE-flagged dhow MSV Emirates 5 was attacked near Khasab on 13 Dec; its shipping minister said an unknown projectile hit it and it caught fire. Of 11 Indian crew, 6 were rescued, 3 injured and 2 are missing.",
+      "sources": [
+        {
+          "publisher": "The Week",
+          "title": "MEA condemns attack on UAE-flagged dhow off Oman coast as 2 Indians missing, 3 injured",
+          "url": "https://www.theweek.in/news/middle-east/2026/12/14/mea-condemns-attack-uae-dhow-2-indians-missing.html",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump hosts G20 talks; Iran claims Kuwait attack as tanker hit off Oman",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-houthis-say-saudi-strike-on-bajil-cement-factory-kills-two",
       "date": "2026-12-13",
       "time": null,
@@ -16102,6 +16133,43 @@
       ]
     },
     {
+      "id": "2026-12-14-coalition-says-it-thwarted-houthi-drone-at-riyadh-landmark",
+      "date": "2026-12-14",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Unnamed civilian landmark in Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it thwarted a Houthi drone attack on a civilian landmark in Riyadh",
+      "summary": "Coalition spokesman Turki al-Malki claimed on 14 Dec forces thwarted a Houthi drone attack on an unnamed civilian landmark in Riyadh. An AFP journalist heard a loud blast and saw smoke near Al Faisaliah Tower. No casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Coalition Thwarts Terrorist Houthi Drone Attack on Civilian Object in Riyadh",
+          "url": "https://english.aawsat.com/gulf/5352660-coalition-thwarts-terrorist-houthi-drone-attack-civilian-object-riyadh",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Free Malaysia Today (AFP)",
+          "title": "Saudi-led coalition says thwarted attack on Riyadh tower after blast",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/saudi-led-coalition-says-thwarted-attack-on-riyadh-tower-after-blast",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump hosts G20 talks; Iran claims Kuwait attack as tanker hit off Oman",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-houthis-say-saudi-strike-on-bajil-hospital-kills-seven",
       "date": "2026-12-14",
       "time": null,
@@ -16133,6 +16201,43 @@
         {
           "publisher": "Gulf News",
           "title": "Middle East conflict: Trump threatens fresh Iran attacks as tanker hit off Oman, Kuwait intercepts drones",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-iran-navy-claims-tankers-hit-mines-east-of-hormuz",
+      "date": "2026-12-14",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (Navy, claimed)",
+      "target": "Four, later six, unnamed oil tankers (claimed)",
+      "place": "East of the Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran's navy says tankers hit mines and caught fire east of the Strait of Hormuz",
+      "summary": "Iran's navy claimed via Fars on 14 Dec that four tankers that switched off tracking caught fire after hitting mines in a restricted zone east of Hormuz; Fars later claimed a sixth since morning. Ships not named; not verified.",
+      "sources": [
+        {
+          "publisher": "Newsquawk",
+          "title": "Iranian Navy says a fourth tanker violating its rules has caught fire and come to a halt after hitting a naval mine east of the Strait of Hormuz, following three others earlier today, Fars reports",
+          "url": "https://www.newsquawk.com/headlines/iranian-navy-says-a-fourth-tanker-violating-its-rules-has-caught-fire-and-come-to-a-halt-after-hitting-a-naval-mine-east-of-the-strait-of-hormuz-following-three-others-earlier-today-fars-reports",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "The Week",
+          "title": "MEA condemns attack on UAE-flagged dhow off Oman coast as 2 Indians missing, 3 injured",
+          "url": "https://www.theweek.in/news/middle-east/2026/12/14/mea-condemns-attack-uae-dhow-2-indians-missing.html",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump hosts G20 talks; Iran claims Kuwait attack as tanker hit off Oman",
           "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
           "date": "2026-12-14"
         }
