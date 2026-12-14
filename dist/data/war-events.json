@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-14T01:13:47Z",
+  "reviewedAt": "2026-12-14T07:12:57Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16067,6 +16067,111 @@
           "title": "Middle East conflict: IRGC warns US after downing another drone, Houthis claim Saudi attacks",
           "url": "https://gulfnews.com/world/gulf/middle-east-conflict-irgc-warns-us-after-downing-another-drone-houthis-claim-saudi-attacks-1.500781835",
           "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-irgc-says-us-strike-on-hengam-island-telecom-tower",
+      "date": "2026-12-13",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "United States (claimed by IRGC)",
+      "target": "Telecommunications tower",
+      "place": "Hengam Island",
+      "country": "Iran",
+      "lat": 26.6333,
+      "lon": 55.8833,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "IRGC says US carried out unsuccessful air strike on telecom tower on Hengam Island",
+      "summary": "Iran's IRGC claimed the US launched an 'unsuccessful' air strike on a telecommunications tower on Iran's Hengam Island late on Sunday 13 Dec, violating Iranian airspace, Al Jazeera and AFP reported. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera (AFP)",
+          "title": "Iran claims drone attack on Kuwaiti airbase",
+          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump threatens fresh Iran attacks as tanker hit off Oman, Kuwait intercepts drones",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-irgc-drone-attack-on-ali-al-salem-air-base",
+      "date": "2026-12-14",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Iran (IRGC)",
+      "target": "US drone communications centre at Ali Al Salem Air Base",
+      "place": "Ali Al Salem Air Base",
+      "country": "Kuwait",
+      "lat": 29.3467,
+      "lon": 47.5208,
+      "precision": "facility",
+      "confidence": "confirmed",
+      "title": "Iran's IRGC says it targeted US drone centre at Kuwait's Ali Al Salem air base",
+      "summary": "Iran's IRGC claimed via IRNA it hit a centre used to guide US drones at Ali Al Salem air base early on 14 Dec. Kuwait's army said air defences intercepted hostile drones; its foreign ministry blamed Iran. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Arab News (AFP, Reuters)",
+          "title": "Kuwait calls Iranian drone attack ‘dangerous escalation’",
+          "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Al Jazeera (AFP)",
+          "title": "Iran claims drone attack on Kuwaiti airbase",
+          "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump threatens fresh Iran attacks as tanker hit off Oman, Kuwait intercepts drones",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-tanker-hit-projectile-11nm-northeast-of-limah",
+      "date": "2026-12-14",
+      "time": "00:05Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker, transiting outbound",
+      "place": "About 11 nm north-east of Limah, Musandam",
+      "country": "Oman (Strait of Hormuz)",
+      "lat": 26.0715,
+      "lon": 56.5684,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Outbound tanker struck by unknown projectile 11 nm north-east of Limah, Oman",
+      "summary": "UKMTO said an outbound tanker was hit on its starboard side by an unknown projectile about 11 nm north-east of Limah, Oman, at 00:05 UTC on 14 Dec, starting a fire on board. No casualties were reported; the ship was not named.",
+      "sources": [
+        {
+          "publisher": "investingLive",
+          "title": "UKMTO says tanker struck by projectile and set alight off Oman as it left Strait of Hormuz",
+          "url": "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East conflict: Trump threatens fresh Iran attacks as tanker hit off Oman, Kuwait intercepts drones",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-trump-threatens-fresh-iran-attacks-as-tanker-hit-off-oman-kuwait-intercepts-drones-1.500782639",
+          "date": "2026-12-14"
+        },
+        {
+          "publisher": "Arab News (AFP, Reuters)",
+          "title": "Kuwait calls Iranian drone attack ‘dangerous escalation’",
+          "url": "https://www.arabnews.com/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3016381",
+          "date": "2026-12-14"
         }
       ]
     }
