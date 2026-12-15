@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-15T07:12:28Z",
+  "reviewedAt": "2026-12-15T13:12:24Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16375,6 +16375,68 @@
           "publisher": "Free Malaysia Today (AFP)",
           "title": "Saudi coalition intercepts Houthi ballistic missile fired at Riyadh",
           "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/saudi-coalition-intercepts-houthi-ballistic-missile-fired-at-riyadh",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-coalition-says-it-intercepted-houthi-drones-toward-riyadh",
+      "date": "2026-12-15",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Saudi-led coalition says it intercepted Houthi drones headed for Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed air defences intercepted three Houthi drones headed for Riyadh in the late morning of 15 Dec, AP reported. Shafaq News cited him as saying three more were downed heading for western Saudi Arabia.",
+      "sources": [
+        {
+          "publisher": "Idaho Press (AP)",
+          "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+          "url": "https://www.idahopress.com/ap_news/us/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_7414f961-e9ee-5a92-8e0f-5a499035539c.html",
+          "date": "2026-12-15"
+        },
+        {
+          "publisher": "Shafaq News",
+          "title": "Saudi Arabia intercepts six Houthi drones, strikes hit Yemen",
+          "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-six-Houthi-drones-strikes-hit-Yemen",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-houthis-say-strike-on-sabir-al-mawadim-house-kills-four",
+      "date": "2026-12-15",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "House",
+      "place": "Sabir al-Mawadim district, Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5317,
+      "lon": 44.0461,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi airstrike on a house in Sabir al-Mawadim, Taiz, kills four",
+      "summary": "The Houthi-run Health Ministry claimed a Saudi airstrike on a house in Sabir al-Mawadim, Taiz, early 15 Dec killed three children and a man and wounded nine (AP). Al-Masirah gave eight wounded. No Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Idaho Press (AP)",
+          "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+          "url": "https://www.idahopress.com/ap_news/us/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_7414f961-e9ee-5a92-8e0f-5a499035539c.html",
+          "date": "2026-12-15"
+        },
+        {
+          "publisher": "Shafaq News",
+          "title": "Saudi Arabia intercepts six Houthi drones, strikes hit Yemen",
+          "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-six-Houthi-drones-strikes-hit-Yemen",
           "date": "2026-12-15"
         }
       ]
