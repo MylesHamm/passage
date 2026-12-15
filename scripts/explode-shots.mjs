@@ -5,7 +5,7 @@
 //
 //   node scripts/explode-shots.mjs [--url http://localhost:4192/] [--out build/explode-shots] [--steps 0,0.35,0.7,1] [--expect-flat]
 //
-// Chrome is /Applications/Google Chrome.app/... unless $CHROME says otherwise.
+// Chrome is /Applications/Google Chrome.app/... unless $CHROME or $CHROME_PATH says otherwise.
 // It never touches a real profile: each run uses a fresh temp user data dir.
 import {spawn} from 'node:child_process';
 import {mkdtemp, mkdir, rm, writeFile} from 'node:fs/promises';
@@ -19,7 +19,9 @@ const url = option('url', 'http://localhost:4192/');
 const outDir = resolve(option('out', 'build/explode-shots'));
 const expectFlat = flag('expect-flat');
 const steps = option('steps', '0,0.35,0.7,1').split(',').map(Number).filter(p => p >= 0 && p <= 1);
-const chromePath = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const chromePath = process.env.CHROME || process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+// Chrome will not start its sandbox as root, which is how cloud sessions run.
+const rootArgs = process.getuid?.() === 0 ? ['--no-sandbox'] : [];
 const sleep = ms => new Promise(done => setTimeout(done, ms));
 
 let chrome = null, profile = null;
@@ -34,7 +36,7 @@ async function cleanup() {
 // Start Chrome and read the DevTools address it prints on stderr.
 async function launch() {
   profile = await mkdtemp(join(tmpdir(), 'passage-explode-'));
-  chrome = spawn(chromePath, ['--headless=new', '--enable-unsafe-swiftshader', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', 'about:blank'], {stdio: ['ignore', 'ignore', 'pipe']});
+  chrome = spawn(chromePath, ['--headless=new', '--enable-unsafe-swiftshader', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-default-browser-check', ...rootArgs, 'about:blank'], {stdio: ['ignore', 'ignore', 'pipe']});
   return new Promise((done, fail) => {
     let text = '';
     const timer = setTimeout(() => fail(new Error('Chrome did not report a DevTools address in 15 s.')), 15000);
