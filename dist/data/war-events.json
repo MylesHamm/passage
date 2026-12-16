@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-16T01:11:58Z",
+  "reviewedAt": "2026-12-16T07:12:34Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16474,6 +16474,37 @@
           "publisher": "Shafaq News",
           "title": "Saudi Arabia intercepts six Houthi drones, strikes hit Yemen",
           "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-six-Houthi-drones-strikes-hit-Yemen",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-houthi-tv-says-saudi-strike-on-mocha-medical-centre-kills-two",
+      "date": "2026-12-15",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Medical centre",
+      "place": "Mokha",
+      "country": "Yemen",
+      "lat": 13.3203,
+      "lon": 43.25,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthi TV says Saudi strike on a medical centre in Mocha kills two",
+      "summary": "Houthi-run Al Masirah TV claimed a Saudi strike on a medical centre in the Red Sea port of Mocha on 15 Dec killed at least two people and injured eight, The New Arab reported. Saudi officials did not comment; not independently verified.",
+      "sources": [
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Houthis say they attacked Saudi oil refinery, Riyadh targets",
+          "url": "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+          "date": "2026-12-15"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Yemen’s Houthis say launched six attacks on Saudi Arabia",
+          "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
           "date": "2026-12-15"
         }
       ]
