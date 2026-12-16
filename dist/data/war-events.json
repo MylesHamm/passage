@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-15T19:12:21Z",
+  "reviewedAt": "2026-12-16T01:11:58Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16585,6 +16585,37 @@
           "publisher": "Aaj English TV (AFP)",
           "title": "Houthi rebels say launched six attacks on Saudi Arabia",
           "url": "https://english.aaj.tv/news/330485041/houthi-rebels-say-launched-six-attacks-on-saudi-arabia",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-houthis-say-saudi-strikes-on-saada-gas-station-kill-six",
+      "date": "2026-12-15",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Gas station",
+      "place": "Saada",
+      "country": "Yemen",
+      "lat": 16.9402,
+      "lon": 43.7639,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strikes on a gas station in Saada kill six",
+      "summary": "The Houthi health ministry claimed six people were killed on 15 Dec in Saudi strikes on a gas station in Saada, The New Arab and Türkiye Today reported. The claim was not independently verified.",
+      "sources": [
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Yemen’s Houthis say launched six attacks on Saudi Arabia",
+          "url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+          "date": "2026-12-15"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Houthis claim six attacks on Saudi Arabia as Riyadh reports missile, drone intercepts",
+          "url": "https://www.turkiyetoday.com/region/houthis-claim-six-attacks-on-saudi-arabia-as-riyadh-reports-missile-drone-intercepts-3234611",
           "date": "2026-12-15"
         }
       ]
