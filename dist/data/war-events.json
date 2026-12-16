@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-16T13:12:25Z",
+  "reviewedAt": "2026-12-16T19:14:02Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16479,6 +16479,37 @@
       ]
     },
     {
+      "id": "2026-12-15-drone-hits-tanker-pure-point-near-basra-oil-port",
+      "date": "2026-12-15",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Tanker Pure Point, loading fuel",
+      "place": "Near Basra oil port, Iraqi waters",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.6819,
+      "lon": 48.8097,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Drone hits tanker Pure Point while loading near Basra oil port",
+      "summary": "Iraqi officials told Reuters a drone struck the tanker Pure Point on 15 Dec while it loaded fuel near Basra's oil port, causing minor damage, and all crew were safe. Security Media Cell head Saad Maan said damage was limited to the bow.",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Drones Hit Two More Tankers Off Iraq’s Basra Oil Port",
+          "url": "https://thedefensepost.com/2026/12/16/drones-hit-tankers-basra/",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Arab News Pakistan (Reuters)",
+          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore",
+          "url": "https://www.arabnews.pk/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3010187",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-houthi-tv-says-saudi-strike-on-mocha-medical-centre-kills-two",
       "date": "2026-12-15",
       "time": null,
@@ -16709,6 +16740,161 @@
           "publisher": "Arab News",
           "title": "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh",
           "url": "https://www.arabnews.com/middle-east/coalition-air-defenses-intercept-houthi-cruise-missile-headed-towards-riyadh-3016666",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-drones-hit-two-tankers-west-of-basra-port",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Two foreign tankers loading petroleum products",
+      "place": "Iraqi waters about 7 to 8 km west of Basra port",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.6819,
+      "lon": 48.8097,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Drones hit two tankers at a loading area near Basra port, one set on fire",
+      "summary": "Iraq's Security Media Cell said drones hit two foreign tankers about 7 to 8 km west of Basra port on 16 Dec. Officials told Reuters one was struck at the stern and set on fire, the other damaged; crews evacuated, no casualties.",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Drones Hit Two More Tankers Off Iraq’s Basra Oil Port",
+          "url": "https://thedefensepost.com/2026/12/16/drones-hit-tankers-basra/",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Arab News Pakistan (Reuters)",
+          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore",
+          "url": "https://www.arabnews.pk/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3010187",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-irgc-claims-four-tankers-exploded-hormuz",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC, claimed)",
+      "target": "Four unnamed oil tankers (claimed)",
+      "place": "East and west of the Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says four tankers exploded and caught fire on both sides of Hormuz",
+      "summary": "Iran's IRGC claimed on 16 Dec that two tankers exploded during ship to ship transfers east of Hormuz and two hit naval mines west of it, starting fires. It named no ships. Reuters could not verify the claim.",
+      "sources": [
+        {
+          "publisher": "Korea Times (Reuters)",
+          "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+          "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Iran says four oil tankers were hit by explosions and fires near the Strait of Hormuz",
+          "url": "https://www.turkiyetoday.com/region/iran-says-four-oil-tankers-were-hit-by-explosions-and-fires-near-the-strait-of-hormuz-3234685",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-projectile-debris-hits-vessels-at-fujairah-anchorage",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Vessels at anchor",
+      "place": "Fujairah anchorage",
+      "country": "United Arab Emirates",
+      "lat": 25.1881,
+      "lon": 56.3597,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Debris from unknown projectiles damages vessels at Fujairah anchorage",
+      "summary": "UKMTO said on 16 Dec that debris from unknown projectiles landed on vessels at Fujairah anchorage, causing minor damage (warning 249-26). No injuries were reported and the ships were not named; authorities are investigating.",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Vessels at UAE's Fujairah anchorage hit by falling debris, UK military reports",
+          "url": "https://www.arabnews.com/middle-east/vessels-at-uaes-fujairah-anchorage-hit-by-falling-debris-uk-military-reports-3016743",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tanker-hit-projectile-96nm-east-of-ras-al-khafji",
+      "date": "2026-12-16",
+      "time": "05:55Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Persian Gulf, about 96 nm east of Ras Al Khafji",
+      "country": "Saudi Arabia (Persian Gulf)",
+      "lat": 28.4167,
+      "lon": 48.5,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by unknown projectile 96 nm east of Ras Al Khafji, engine room on fire",
+      "summary": "UKMTO said a tanker was hit on its port quarter by an unknown projectile about 96 nm east of Ras Al Khafji at 05:55 GMT on 16 Dec, starting an engine-room fire. It gave no crew status and named no attacker or ship.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker struck by unidentified projectile off Saudi Arabia, triggering fire: UKMTO",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-off-saudi-arabia-triggering-fire-ukmto/4161389",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Arab News Pakistan (Reuters)",
+          "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore",
+          "url": "https://www.arabnews.pk/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3010187",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tanker-sunk-33nm-northeast-of-djibouti",
+      "date": "2026-12-16",
+      "time": "13:37Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Gulf of Aden, about 33 nm northeast of Djibouti City",
+      "country": "Djibouti (Gulf of Aden)",
+      "lat": 11.9828,
+      "lon": 43.5454,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker sinks after projectile strike 33 nm northeast of Djibouti, UKMTO says",
+      "summary": "UKMTO said a tanker was hit by an unidentified projectile about 33 nm northeast of Djibouti on 16 Dec (warning 250-26), causing multiple casualties and sinking it. It gave no toll and did not name the ship or the attacker.",
+      "sources": [
+        {
+          "publisher": "gCaptain",
+          "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+          "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf",
+          "url": "https://aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
           "date": "2026-12-16"
         }
       ]
