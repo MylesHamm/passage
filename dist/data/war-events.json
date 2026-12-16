@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-16T07:12:34Z",
+  "reviewedAt": "2026-12-16T13:12:25Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16679,6 +16679,37 @@
           "title": "Saudi Arabia intercepts six Houthi drones, strikes hit Yemen",
           "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-six-Houthi-drones-strikes-hit-Yemen",
           "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-coalition-says-it-intercepted-houthi-cruise-missile-at-riyadh",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Saudi-led coalition says it intercepted a Houthi cruise missile fired at Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 16 Dec that air defences intercepted and destroyed a cruise missile launched by the Houthis toward the Riyadh region, Arab News and Asharq Al-Awsat reported. No damage was reported.",
+      "sources": [
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Coalition: Houthi Cruise Missile Fired at Riyadh Region Intercepted and Destroyed",
+          "url": "https://english.aawsat.com/gulf/5353277-coalition-houthi-cruise-missile-fired-riyadh-region-intercepted-and-destroyed",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Coalition air defenses intercept Houthi cruise missile headed towards Riyadh",
+          "url": "https://www.arabnews.com/middle-east/coalition-air-defenses-intercept-houthi-cruise-missile-headed-towards-riyadh-3016666",
+          "date": "2026-12-16"
         }
       ]
     }
