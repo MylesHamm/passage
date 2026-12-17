@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-17T01:13:11Z",
+  "reviewedAt": "2026-12-17T07:12:51Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16802,6 +16802,62 @@
           "publisher": "Xinhua",
           "title": "Saudi-led coalition says power plant in Jazan hit by Yemen's Houthis",
           "url": "https://english.news.cn/20261217/58353e0eed31496baadf2949d398c19b/c.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-houthis-say-saudi-strike-hits-hazm-customs-headquarters",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Customs headquarters",
+      "place": "al-Hazm, al-Jawf",
+      "country": "Yemen",
+      "lat": 16.1642,
+      "lon": 44.7767,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike hit the customs headquarters in al-Hazm",
+      "summary": "Houthi-run al-Masirah claimed a series of Saudi airstrikes overnight into 16 Dec, one hitting the customs headquarters in al-Hazm, capital of al-Jawf, AP reported. No casualties were given. Saudi Arabia did not comment.",
+      "sources": [
+        {
+          "publisher": "Siasat Daily (AP)",
+          "title": "Houthi military reports airstrikes in rebel-held areas of Yemen",
+          "url": "https://www.siasat.com/houthi-military-reports-airstrikes-in-rebel-held-areas-of-yemen-3602620/",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-houthis-say-saudi-strike-on-dhale-tents-kills-15",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Tents of Bedouins and displaced people",
+      "place": "Dhale governorate",
+      "country": "Yemen",
+      "lat": 13.6957,
+      "lon": 44.7314,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on Bedouin tents in Dhale kills 15",
+      "summary": "Houthi media claimed an attack on Bedouin tents in Dhale killed 13, Reuters said; three residents told it there were no air strikes. A later Houthi statement claimed a Saudi strike in Beit al-Haidari on 16 Dec killed 15 (AFP).",
+      "sources": [
+        {
+          "publisher": "WHBL (Reuters)",
+          "title": "Yemen's Houthi media say 13 killed in attack on Bedouin tents; report is unconfirmed",
+          "url": "https://whbl.com/2026/12/16/yemens-houthi-media-say-13-killed-in-attack-on-bedouin-tents-report-is-unconfirmed/",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Gulf News (AFP)",
+          "title": "Yemen's Houthis claim Saudi strike kills 15, mostly children",
+          "url": "https://gulfnews.com/world/mena/yemens-houthis-claim-saudi-strike-kills-15-mostly-children-1.500786390",
           "date": "2026-12-17"
         }
       ]
