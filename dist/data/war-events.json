@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-16T19:14:02Z",
+  "reviewedAt": "2026-12-17T01:13:11Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -16776,6 +16776,37 @@
       ]
     },
     {
+      "id": "2026-12-16-houthi-projectile-hits-jazan-power-plant",
+      "date": "2026-12-16",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Power plant in Jazan region",
+      "place": "Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Houthi projectile hits power plant in Saudi Arabia's Jazan region",
+      "summary": "The Saudi-led coalition said a Houthi projectile hit a power plant in the Jazan region on 16 Dec. An Energy Ministry source told SPA there were no injuries and power was cut to a limited number of customers, most since reconnected.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "No injuries after Houthis fire projectile at Jazan power plant",
+          "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Saudi-led coalition says power plant in Jazan hit by Yemen's Houthis",
+          "url": "https://english.news.cn/20261217/58353e0eed31496baadf2949d398c19b/c.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-irgc-claims-four-tankers-exploded-hormuz",
       "date": "2026-12-16",
       "time": null,
@@ -16883,7 +16914,7 @@
       "precision": "sea-area",
       "confidence": "confirmed",
       "title": "Tanker sinks after projectile strike 33 nm northeast of Djibouti, UKMTO says",
-      "summary": "UKMTO said a tanker was hit by an unidentified projectile about 33 nm northeast of Djibouti on 16 Dec (warning 250-26), causing multiple casualties and sinking it. It gave no toll and did not name the ship or the attacker.",
+      "summary": "UKMTO said a tanker was hit by an unidentified projectile about 33 nm northeast of Djibouti on 16 Dec (warning 250-26), causing multiple casualties and sinking it. Lloyd's List later said 19 crew were rescued and four missing (dpa).",
       "sources": [
         {
           "publisher": "gCaptain",
@@ -16895,6 +16926,12 @@
           "publisher": "Al Jazeera",
           "title": "Iran war live: Tanker hit, sinks off Djibouti as vessels attacked in Gulf",
           "url": "https://aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+          "date": "2026-12-16"
+        },
+        {
+          "publisher": "Yahoo News (dpa)",
+          "title": "Four missing after tanker sunk in suspected attack in Gulf of Aden",
+          "url": "https://www.yahoo.com/news/world/articles/four-missing-tanker-sunk-suspected-201829946.html",
           "date": "2026-12-16"
         }
       ]
