@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-17T19:13:28Z",
+  "reviewedAt": "2026-12-18T07:12:45Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17044,6 +17044,81 @@
           "publisher": "Al Jazeera",
           "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
           "url": "https://aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-houthis-say-saudi-strike-hit-ras-issa-port",
+      "date": "2026-12-17",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Port",
+      "place": "Ras Issa port",
+      "country": "Yemen",
+      "lat": 15.2167,
+      "lon": 42.6167,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi aircraft struck Ras Issa port",
+      "summary": "Houthi-run Saba claimed on 17 Dec that Saudi aircraft struck Ras Issa port in Hodeidah province, Anadolu reported. Saba reported no casualties or damage. No Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Yemen's army says 163 Houthis killed in airstrikes as UN urges de-escalation",
+          "url": "https://www.aa.com.tr/en/middle-east/yemens-army-says-163-houthis-killed-in-airstrikes-as-un-urges-de-escalation/4163056",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-houthis-say-saudi-strike-hit-sanaa-market",
+      "date": "2026-12-17",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Market",
+      "place": "Bani al-Harith district, Sanaa",
+      "country": "Yemen",
+      "lat": 15.45,
+      "lon": 44.2167,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike hit a market in Sanaa's Bani al-Harith district",
+      "summary": "Houthi-run Saba claimed on 17 Dec that Saudi aircraft struck a market in Sanaa's Bani al-Harith district, causing fires and damaging shops and nearby homes, Anadolu reported. No casualties were given. No Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Yemen's army says 163 Houthis killed in airstrikes as UN urges de-escalation",
+          "url": "https://www.aa.com.tr/en/middle-east/yemens-army-says-163-houthis-killed-in-airstrikes-as-un-urges-de-escalation/4163056",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-houthis-say-saudi-strikes-hit-hodeidah-port",
+      "date": "2026-12-17",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Port",
+      "place": "Hodeidah port",
+      "country": "Yemen",
+      "lat": 14.8333,
+      "lon": 42.9333,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi aircraft carried out three strikes on Hodeidah port",
+      "summary": "Houthi-run Saba claimed on 17 Dec that Saudi aircraft carried out three strikes on Hodeidah port on the Red Sea, Anadolu reported. Saba reported no casualties or damage. No Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Yemen's army says 163 Houthis killed in airstrikes as UN urges de-escalation",
+          "url": "https://www.aa.com.tr/en/middle-east/yemens-army-says-163-houthis-killed-in-airstrikes-as-un-urges-de-escalation/4163056",
           "date": "2026-12-17"
         }
       ]
