@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-18T07:12:45Z",
+  "reviewedAt": "2026-12-18T13:12:14Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17176,6 +17176,31 @@
           "title": "Iran live updates: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-houthis-say-saudi-strike-hit-bajil-power-station",
+      "date": "2026-12-18",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Power station",
+      "place": "Bajil district, Hodeidah governorate",
+      "country": "Yemen",
+      "lat": 15.0583,
+      "lon": 43.285,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike hit power station in Bajil, Hodeidah",
+      "summary": "Houthi-run Al-Masirah TV claimed on 18 Dec that Saudi forces struck an electricity facility in Bajil district, Hodeidah province, Anadolu reported. It gave no casualty or damage details. No Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Yemen’s Houthis report Saudi strike on power station in Al Hudaydah province",
+          "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-report-saudi-strike-on-power-station-in-al-hudaydah-province/4163310",
+          "date": "2026-12-18"
         }
       ]
     }
