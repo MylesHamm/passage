@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-18T13:12:14Z",
+  "reviewedAt": "2026-12-18T19:13:38Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17176,6 +17176,99 @@
           "title": "Iran live updates: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-houthis-claim-attack-on-eastern-province-gas-facility",
+      "date": "2026-12-18",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Gas facility in the Eastern Province",
+      "place": "Eastern Province",
+      "country": "Saudi Arabia",
+      "lat": 26.4207,
+      "lon": 50.0888,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on a gas facility in Saudi Arabia's Eastern Province",
+      "summary": "Houthi spokesman Yahya Saree claimed on Telegram on 18 Dec attacks on a refinery and power stations in Riyadh, an oil refinery in Jizan and a gas facility in the Eastern Province, Reuters reported. No Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia; no Saudi confirmation",
+          "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-no-saudi-confirmation",
+          "date": "2026-12-18"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "8 oil tankers hit in Hormuz, fighting centres on Yemen’s Taiz",
+          "url": "https://newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-houthis-claim-attack-on-jizan-oil-refinery",
+      "date": "2026-12-18",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Jazan refinery",
+      "place": "Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on an oil refinery in Jizan",
+      "summary": "Houthi spokesman Yahya Saree claimed on Telegram on 18 Dec attacks on a refinery and power stations in Riyadh, an oil refinery in Jizan and a gas facility in the Eastern Province, Reuters reported. No Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia; no Saudi confirmation",
+          "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-no-saudi-confirmation",
+          "date": "2026-12-18"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "8 oil tankers hit in Hormuz, fighting centres on Yemen’s Taiz",
+          "url": "https://newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-houthis-claim-attack-on-riyadh-refinery-and-power-stations",
+      "date": "2026-12-18",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Refinery and power stations in Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on a Riyadh refinery and power stations",
+      "summary": "Houthi spokesman Yahya Saree claimed on Telegram on 18 Dec attacks on a refinery and power stations in Riyadh, an oil refinery in Jizan and a gas facility in the Eastern Province, Reuters reported. No Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia; no Saudi confirmation",
+          "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-no-saudi-confirmation",
+          "date": "2026-12-18"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "8 oil tankers hit in Hormuz, fighting centres on Yemen’s Taiz",
+          "url": "https://newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+          "date": "2026-12-18"
         }
       ]
     },
