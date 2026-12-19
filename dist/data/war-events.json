@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-19T01:14:04Z",
+  "reviewedAt": "2026-12-19T07:12:57Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17176,6 +17176,37 @@
           "title": "Iran live updates: Tanker hit by projectile in Strait of Hormuz, UKMTO says",
           "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-houthi-projectile-hits-al-madaya-power-station",
+      "date": "2026-12-18",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Electricity distribution station in Al-Madaya",
+      "place": "Al-Madaya, Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.7697,
+      "lon": 42.7311,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Houthis hit electricity distribution station in Al-Madaya, Jazan, coalition says",
+      "summary": "Coalition spokesman Turki al-Maliki said the Houthis attacked an electricity distribution station in Al-Madaya, Jazan, on 18 Dec. The Energy Ministry said a projectile started a transformer fire, put out with no injuries.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthis attack electricity distribution station in Saudi Arabia's Jazan: Coalition",
+          "url": "https://www.aa.com.tr/en/middle-east/houthis-attack-electricity-distribution-station-in-saudi-arabia-s-jazan-coalition/4164216",
+          "date": "2026-12-18"
+        },
+        {
+          "publisher": "Arab News",
+          "title": "Houthis attack second power facility in space of 3 days in Saudi Arabia's Jazan region",
+          "url": "https://www.arabnews.pk/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3010428",
+          "date": "2026-12-19"
         }
       ]
     },
