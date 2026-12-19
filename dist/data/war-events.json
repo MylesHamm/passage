@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-19T13:12:57Z",
+  "reviewedAt": "2026-12-19T19:12:17Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17355,6 +17355,37 @@
           "publisher": "Devdiscourse (Reuters)",
           "title": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region, no Saudi confirmation",
           "url": "https://www.devdiscourse.com/article/international/4023496-yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-houthis-say-saudi-strikes-kill-seven-north-of-sanaa",
+      "date": "2026-12-19",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Main road and gas station",
+      "place": "North of Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strikes on a road and gas station north of Sanaa killed seven",
+      "summary": "Houthi-run Saba claimed Saudi aircraft struck a main road and a gas station north of Sanaa on 19 Dec, killing seven people including two women and wounding 20, a preliminary toll, AFP reported. No immediate Saudi comment.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye (AFP)",
+          "title": "Yemen's Houthis say Saudi strikes kill seven in Sana'a",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-saudi-strikes-kill-seven-sanaa",
+          "date": "2026-12-19"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Saudi-led coalition strikes Sanaa as Houthis target Saudi power stations",
+          "url": "https://www.newarab.com/news/coalition-strikes-sanaa-houthis-target-saudi-power-stations",
           "date": "2026-12-19"
         }
       ]
