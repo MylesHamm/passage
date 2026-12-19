@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-19T07:12:57Z",
+  "reviewedAt": "2026-12-19T13:12:57Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17325,6 +17325,68 @@
           "title": "Yemen’s Houthis report Saudi strike on power station in Al Hudaydah province",
           "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-report-saudi-strike-on-power-station-in-al-hudaydah-province/4163310",
           "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-houthis-claim-strikes-on-three-jazan-power-stations",
+      "date": "2026-12-19",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Three power stations",
+      "place": "Jazan region",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim strikes on three power stations in Jazan region",
+      "summary": "The Houthis claimed on 19 Dec that they struck three power stations in Saudi Arabia's southwestern Jazan region, Reuters reported. There was no immediate Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Yemen’s Houthis say they hit three power stations in Saudi Arabia",
+          "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabia",
+          "date": "2026-12-19"
+        },
+        {
+          "publisher": "Devdiscourse (Reuters)",
+          "title": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region, no Saudi confirmation",
+          "url": "https://www.devdiscourse.com/article/international/4023496-yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabias-jazan-region-no-saudi-confirmation",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-irgc-claims-two-tankers-hit-mines-hormuz",
+      "date": "2026-12-19",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy, claimed)",
+      "target": "Two unnamed oil tankers",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "IRGC says two tankers hit mines and caught fire in Strait of Hormuz",
+      "summary": "Iran's IRGC Navy claimed two oil tankers on 'unauthorised' routes hit mines and caught fire on 19 Dec, one north of Oman's Al Ghanam Island and one in the strait's eastern waters, and were abandoned. It named no ships.",
+      "sources": [
+        {
+          "publisher": "Shafaq News",
+          "title": "IRGC: Two tankers hit mines in Hormuz",
+          "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz",
+          "date": "2026-12-19"
+        },
+        {
+          "publisher": "Free Press Journal (IANS)",
+          "title": "2 Oil Tankers Explode In Strait Of Hormuz, Iran Warns Ships Against Using 'Unauthorised' Routes",
+          "url": "https://www.freepressjournal.in/world/2-oil-tankers-explode-in-strait-of-hormuz-iran-warns-ships-against-using-unauthorised-routes",
+          "date": "2026-12-19"
         }
       ]
     }
