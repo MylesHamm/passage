@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-20T07:12:43Z",
+  "reviewedAt": "2026-12-20T13:12:50Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17459,15 +17459,15 @@
       "layer": "shipping",
       "type": "mine",
       "actor": "Iran (IRGC Navy, claimed)",
-      "target": "Two unnamed oil tankers",
+      "target": "Four unnamed oil tankers (claimed)",
       "place": "Strait of Hormuz",
       "country": "Strait of Hormuz",
       "lat": 26.5667,
       "lon": 56.25,
       "precision": "sea-area",
       "confidence": "claimed",
-      "title": "IRGC says two tankers hit mines and caught fire in Strait of Hormuz",
-      "summary": "Iran's IRGC Navy claimed two oil tankers on 'unauthorised' routes hit mines and caught fire on 19 Dec, one north of Oman's Al Ghanam Island and one in the strait's eastern waters, and were abandoned. It named no ships.",
+      "title": "IRGC says four tankers hit by mines or explosions and caught fire in Hormuz",
+      "summary": "Iran's IRGC Navy claimed two tankers on unauthorised routes hit mines on 19 Dec, north of Oman's Al Ghanam Island and in eastern waters, then said two more exploded during ship to ship oil transfers in the east. No ships named.",
       "sources": [
         {
           "publisher": "Shafaq News",
@@ -17480,6 +17480,49 @@
           "title": "2 Oil Tankers Explode In Strait Of Hormuz, Iran Warns Ships Against Using 'Unauthorised' Routes",
           "url": "https://www.freepressjournal.in/world/2-oil-tankers-explode-in-strait-of-hormuz-iran-warns-ships-against-using-unauthorised-routes",
           "date": "2026-12-19"
+        },
+        {
+          "publisher": "Yeni Safak (AA)",
+          "title": "Two more oil tankers rocked by explosions in eastern Hormuz: IRGC",
+          "url": "https://en.yenisafak.com/world/two-more-oil-tankers-rocked-by-explosions-in-hormuz-3726917",
+          "date": "2026-12-19"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "IRGC says four tankers on fire in Hormuz after explosions",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-coalition-says-houthi-drone-hit-jeddah-gas-facility",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (per coalition)",
+      "target": "Khazeen Gas Co, a GASCO subsidiary",
+      "place": "Jeddah",
+      "country": "Saudi Arabia",
+      "lat": 21.4858,
+      "lon": 39.1925,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Saudi-led coalition says Houthi drone hit a gas company in Jeddah",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X that a Houthi drone attacked the Khazeen gas company in Jeddah on 20 Dec and vowed a firm response. No casualty or damage details. The Houthis made no claim.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera (AFP)",
+          "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+          "url": "https://aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Houthi drone strikes Saudi gas facility in Jeddah as Red Sea tensions escalate",
+          "url": "https://www.turkiyetoday.com/region/houthi-drone-strikes-saudi-gas-facility-in-jeddah-as-red-sea-tensions-escalate-3234904",
+          "date": "2026-12-20"
         }
       ]
     }
