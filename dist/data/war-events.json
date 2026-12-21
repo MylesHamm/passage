@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-21T11:05:15Z",
+  "reviewedAt": "2026-12-21T13:13:29Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17631,16 +17631,16 @@
       "time": null,
       "layer": "missile-drone",
       "type": "drone",
-      "actor": "Houthis (claimed)",
+      "actor": "Houthis",
       "target": "Port of Jazan",
       "place": "Jazan port",
       "country": "Saudi Arabia",
       "lat": 16.8892,
       "lon": 42.5511,
       "precision": "city",
-      "confidence": "claimed",
-      "title": "Houthis claim attack on the port of Jazan",
-      "summary": "Houthi spokesman Yahya Saree claimed on 20 Dec that the group targeted the port of Jazan, causing damage, Anadolu reported. AFP said it came hours after a Saudi civil defence warning there. No Saudi confirmation.",
+      "confidence": "confirmed",
+      "title": "Projectile hits Jazan port pier, killing a worker; coalition blames the Houthis",
+      "summary": "Houthi spokesman Yahya Saree claimed an attack on Jazan port on 20 Dec. A Saudi energy ministry official said a projectile hit a pier there that day, killing one worker and wounding two, Reuters reported. The coalition blamed the Houthis.",
       "sources": [
         {
           "publisher": "Anadolu Agency",
@@ -17652,6 +17652,18 @@
           "publisher": "Geo News (AFP, Reuters)",
           "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
           "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "KELO (Reuters)",
+          "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+          "url": "https://kelo.com/2026/12/21/saudi-arabia-says-one-killed-two-wounded-in-attack-on-jazan-port/",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "The National",
+          "title": "Filipino worker killed in Houthi attack on Saudi port of Jazan",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/21/filipino-worker-killed-and-two-others-injured-in-houthi-attack-on-saudi-port-of-jazan/",
           "date": "2026-12-21"
         }
       ]
@@ -17813,6 +17825,37 @@
           "publisher": "Khaama Press (Reuters)",
           "title": "Bulk Carrier Hit by Projectile in Strait of Hormuz, UK Maritime Agency Says",
           "url": "https://khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tanker-hit-by-projectile-north-of-sohar",
+      "date": "2026-12-21",
+      "time": "09:55Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Gulf of Oman, about 8 nm north of Sohar",
+      "country": "Oman (Gulf of Oman)",
+      "lat": 24.4752,
+      "lon": 56.7299,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by unknown projectile about 8 nm north of Sohar, Oman",
+      "summary": "UKMTO said a tanker was struck by an unknown projectile 8 nm north of Sohar on 21 Dec, Reuters reported. Gulf News said it was reported at 09:55 UTC and the crew were safe. Damage and environmental impact unknown. Ship not named.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye (Reuters)",
+          "title": "UKMTO says tanker struck by projectile north of Oman's Sohar",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East war: Iran threatens US blockade; Filipino worker killed in Saudi port attack",
+          "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
           "date": "2026-12-21"
         }
       ]
