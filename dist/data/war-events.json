@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-20T19:12:59Z",
+  "reviewedAt": "2026-12-21T01:14:02Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17496,21 +17496,52 @@
       ]
     },
     {
+      "id": "2026-12-20-bulk-carrier-hit-by-projectile-in-strait-of-hormuz",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed bulk carrier",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Bulk carrier hit by unknown projectile in the Strait of Hormuz, starting a fire",
+      "summary": "UKMTO said the master of a bulk carrier in the Strait of Hormuz reported an unknown projectile hit its starboard quarter and started a fire, Reuters reported. Gulf News said UKMTO logged it at 21:45 UTC on 20 Dec. Ship not named.",
+      "sources": [
+        {
+          "publisher": "Arab News (Reuters)",
+          "title": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+          "url": "https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "UKMTO reports projectile strike on bulk carrier in Strait of Hormuz, fire breaks out",
+          "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-coalition-says-houthi-drone-hit-jeddah-gas-facility",
       "date": "2026-12-20",
       "time": null,
       "layer": "missile-drone",
       "type": "drone",
-      "actor": "Houthis (per coalition)",
+      "actor": "Houthis",
       "target": "Khazeen Gas Co, a GASCO subsidiary",
       "place": "Jeddah",
       "country": "Saudi Arabia",
       "lat": 21.4858,
       "lon": 39.1925,
       "precision": "city",
-      "confidence": "claimed",
+      "confidence": "confirmed",
       "title": "Saudi-led coalition says Houthi drone hit a gas company in Jeddah",
-      "summary": "Coalition spokesman Turki al-Maliki claimed on X that a Houthi drone attacked the Khazeen gas company in Jeddah on 20 Dec and vowed a firm response. No casualty or damage details. The Houthis made no claim.",
+      "summary": "Coalition spokesman Turki al-Maliki said on X that a Houthi drone attacked the Khazeen gas company in Jeddah on 20 Dec. Houthi spokesman Yahya Saree claimed an attack on GASCO, Khazeen's parent. No casualties reported.",
       "sources": [
         {
           "publisher": "Al Jazeera (AFP)",
@@ -17523,6 +17554,235 @@
           "title": "Houthi drone strikes Saudi gas facility in Jeddah as Red Sea tensions escalate",
           "url": "https://www.turkiyetoday.com/region/houthi-drone-strikes-saudi-gas-facility-in-jeddah-as-red-sea-tensions-escalate-3234904",
           "date": "2026-12-20"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-drone-hits-tanker-sht2-south-of-al-faw",
+      "date": "2026-12-20",
+      "time": "10:55Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Marshall Islands flagged oil tanker SHT2",
+      "place": "About 22.5 nm south of Al Faw, Iraq",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.6011,
+      "lon": 48.4722,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Drone of unknown origin hits tanker SHT2 off Iraq, about 22.5 nm south of Al Faw",
+      "summary": "Iraq's Security Media Cell said a drone of unknown origin hit the tanker SHT2 in Iraqi waters at 10:55 GMT on 20 Dec, with no casualties, AFP reported. UKMTO said it was struck about 22.5 nm south of Al Faw, causing damage.",
+      "sources": [
+        {
+          "publisher": "Citizen Digital (AFP)",
+          "title": "Drone hits oil tanker off Iraq: authorities",
+          "url": "https://citizen.digital/article/drone-hits-oil-tanker-off-iraq-authorities-n395925",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-claim-attack-on-east-west-pipeline-pumping-station",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (claimed)",
+      "target": "East-West oil pipeline pumping station",
+      "place": "Riyadh region (East-West pipeline pumping station)",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on an East-West pipeline pumping station in the Riyadh region",
+      "summary": "Houthi spokesman Yahya Saree claimed on 20 Dec that the group targeted a pumping station on the East-West oil pipeline in the Riyadh region and achieved its objective, Anadolu reported. No Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-claim-attack-on-jazan-port",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (claimed)",
+      "target": "Port of Jazan",
+      "place": "Jazan port",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on the port of Jazan",
+      "summary": "Houthi spokesman Yahya Saree claimed on 20 Dec that the group targeted the port of Jazan, causing damage, Anadolu reported. AFP said it came hours after a Saudi civil defence warning there. No Saudi confirmation.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-claim-attack-on-jeddah-port",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (claimed)",
+      "target": "Port of Jeddah",
+      "place": "Jeddah Islamic Port",
+      "country": "Saudi Arabia",
+      "lat": 21.4597,
+      "lon": 39.17,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on the port of Jeddah",
+      "summary": "Houthi spokesman Yahya Saree claimed on 20 Dec an operation against the National Gas and Industrialization Company and the port of Jeddah, causing damage and fires, Anadolu reported. No Saudi confirmation of a port strike.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-say-saudi-strike-hit-sanaa-oxygen-plant",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Medical oxygen plant and hospital equipment warehouse",
+      "place": "Dhahban area, Sanaa",
+      "country": "Yemen",
+      "lat": 15.3694,
+      "lon": 44.191,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strikes hit a medical oxygen plant in Sanaa, killing one",
+      "summary": "Houthi-run Saba claimed Saudi strikes on 20 Dec hit a medical oxygen plant and a private hospital equipment warehouse in the Dhahban area of Sanaa, killing one and wounding one. AFP could not verify the claim.",
+      "sources": [
+        {
+          "publisher": "Antiwar.com",
+          "title": "Saudi Airstrikes on Yemen's Sanaa and Hodeidah Kill at Least 16 Civilians Over Two Days",
+          "url": "https://news.antiwar.com/2026/12/20/saudi-airstrikes-on-yemens-sanaa-and-hodeidah-kill-at-least-16-civilians-over-two-days/",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "9 killed in Saudi airstrikes in Yemen: Houthi media",
+          "url": "https://english.news.cn/20261221/099b276cee5f4b17b91816e185fdc1ee/c.html",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-say-saudi-strike-on-al-hawk-home-kills-five",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Residential home",
+      "place": "Al-Hawk district, Hodeidah",
+      "country": "Yemen",
+      "lat": 14.8022,
+      "lon": 42.9511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on a home in Hodeidah killed five",
+      "summary": "Houthi-run Saba claimed a Saudi airstrike on a home in Hodeidah's Al-Hawk district on 20 Dec killed five and wounded three, Xinhua and Antiwar.com reported. AFP said Al-Masirah gave four killed in Hodeidah province. Not verified.",
+      "sources": [
+        {
+          "publisher": "Antiwar.com",
+          "title": "Saudi Airstrikes on Yemen's Sanaa and Hodeidah Kill at Least 16 Civilians Over Two Days",
+          "url": "https://news.antiwar.com/2026/12/20/saudi-airstrikes-on-yemens-sanaa-and-hodeidah-kill-at-least-16-civilians-over-two-days/",
+          "date": "2026-12-20"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "9 killed in Saudi airstrikes in Yemen: Houthi media",
+          "url": "https://english.news.cn/20261221/099b276cee5f4b17b91816e185fdc1ee/c.html",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Geo News (AFP, Reuters)",
+          "title": "Houthis target Saudi LPG company in Jeddah, claim strikes on ports, East-West oil pipeline",
+          "url": "https://www.geo.tv/latest/695886-houthis-widen-attacks-on-saudi-arabia-target-jeddah-gas-facility-and-oil-pipeline",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-houthis-say-saudi-strike-on-sabir-al-mawadim-home-kills-three",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Residential home",
+      "place": "Sabir al-Mawadim district, Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5317,
+      "lon": 44.0461,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say Saudi strike on a home in Taiz killed three",
+      "summary": "Houthi-run Al-Masirah TV claimed a Saudi airstrike on a home in Taiz's Sabir al-Mawadim district killed three and wounded two, Xinhua reported on 20 Dec. Not independently verified.",
+      "sources": [
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "9 killed in Saudi airstrikes in Yemen: Houthi media",
+          "url": "https://english.news.cn/20261221/099b276cee5f4b17b91816e185fdc1ee/c.html",
+          "date": "2026-12-21"
         }
       ]
     }
