@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-21T01:14:02Z",
+  "reviewedAt": "2026-12-21T11:05:15Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17782,6 +17782,37 @@
           "publisher": "Xinhua (Chinese state media)",
           "title": "9 killed in Saudi airstrikes in Yemen: Houthi media",
           "url": "https://english.news.cn/20261221/099b276cee5f4b17b91816e185fdc1ee/c.html",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-tanker-hit-by-projectile-in-strait-of-hormuz",
+      "date": "2026-12-20",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by unknown projectile on the bow in the Strait of Hormuz, starting a fire",
+      "summary": "UKMTO said a tanker master reported an unknown projectile hit the bow in the Strait of Hormuz on 20 Dec, starting a fire that was put out, Reuters reported. No casualties or environmental impact were reported. Ship not named.",
+      "sources": [
+        {
+          "publisher": "Arab News (Reuters)",
+          "title": "Two vessels struck, set ablaze in Hormuz: maritime agency",
+          "url": "https://www.arabnews.pk/middle-east/two-vessels-struck-set-ablaze-in-hormuz-maritime-agency-3010608",
+          "date": "2026-12-21"
+        },
+        {
+          "publisher": "Khaama Press (Reuters)",
+          "title": "Bulk Carrier Hit by Projectile in Strait of Hormuz, UK Maritime Agency Says",
+          "url": "https://khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz",
           "date": "2026-12-21"
         }
       ]
