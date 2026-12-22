@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-22T07:13:26Z",
+  "reviewedAt": "2026-12-22T13:12:50Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17892,6 +17892,68 @@
       ]
     },
     {
+      "id": "2026-12-21-tanker-hit-two-projectiles-32nm-southeast-of-al-faw",
+      "date": "2026-12-21",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker",
+      "place": "About 32 nm southeast of Al Faw, Iraq",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.5983,
+      "lon": 48.9057,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker struck by two unknown projectiles about 32 nm southeast of Al Faw",
+      "summary": "UKMTO said a tanker was hit on its starboard side by two unknown projectiles about 32 nm southeast of Al Faw on 21 Dec, after a delayed report from the master, Reuters and Anadolu reported. No casualties or environmental impact.",
+      "sources": [
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "Tanker struck by unknown projectiles off coast of Iraq, UKMTO announces",
+          "url": "https://www.jpost.com/middle-east/article-918959",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "A News (Anadolu)",
+          "title": "Tanker struck by 2 unidentified projectiles off Iraq's coast: UK maritime agency",
+          "url": "https://www.anews.com.tr/world/2026/12/22/tanker-struck-by-2-unidentified-projectiles-off-iraqs-coast-uk-maritime-agency",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-cargo-ship-hit-10nm-east-of-khor-fakkan",
+      "date": "2026-12-22",
+      "time": "06:31Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Cargo ship",
+      "place": "Gulf of Oman, about 10 nm east of Khor Fakkan",
+      "country": "United Arab Emirates",
+      "lat": 25.3332,
+      "lon": 56.5343,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Cargo ship struck by unknown projectile about 10 nm east of Khor Fakkan",
+      "summary": "UKMTO said a cargo ship was hit by an unknown projectile about 10 nm east of Khor Fakkan on 22 Dec, Newsquawk (06:31 GMT) and Iran International (0630 GMT) reported. All crew safe, no environmental impact. No attacker named.",
+      "sources": [
+        {
+          "publisher": "Newsquawk",
+          "title": "UKMTO says a cargo ship was hit by an unknown projectile 10NM east of Khor Fakkan, UAE, at 06:31 GMT on 22nd December",
+          "url": "https://www.newsquawk.com/headlines/ukmto-says-a-cargo-ship-was-hit-by-an-unknown-projectile-10nm-east-of-khor-fakkan-uae-at-0631-gmt-on-22nd-december",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "Live - Iran blames US for Iraq killings, security chief vows revenge for assassinations",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-coalition-says-it-intercepted-houthi-missile-toward-eastern-province",
       "date": "2026-12-22",
       "time": null,
@@ -17949,6 +18011,43 @@
           "publisher": "Anadolu Agency",
           "title": "Saudi coalition intercepts Houthi ballistic missile targeting eastern region",
           "url": "https://aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-lng-tanker-hit-7nm-southeast-of-khor-fakkan",
+      "date": "2026-12-22",
+      "time": "06:30Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "LNG tanker",
+      "place": "Gulf of Oman, about 7 nm southeast of Khor Fakkan",
+      "country": "United Arab Emirates",
+      "lat": 25.2509,
+      "lon": 56.4412,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "LNG tanker struck by unknown projectile about 7 nm southeast of Khor Fakkan",
+      "summary": "UKMTO said an LNG tanker was hit on its port side by an unknown projectile about 7 nm southeast of Khor Fakkan on 22 Dec, starting a fire that was put out, Reuters and AFP reported. Crew safe. Iran International gave 0630 GMT.",
+      "sources": [
+        {
+          "publisher": "Arab News (Reuters, AFP)",
+          "title": "LNG tanker struck by unknown projectile off UAE's Khor Fakkan, UKMTO says",
+          "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "EWN (AFP)",
+          "title": "'Unknown projectile' hits gas tanker off UAE: maritime agency",
+          "url": "https://www.ewn.co.za/unknown-projectile-hits-gas-tanker-off-uae-maritime-agency",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "Live - Iran blames US for Iraq killings, security chief vows revenge for assassinations",
+          "url": "https://www.iranintl.com/en/liveblog/202612126297",
           "date": "2026-12-22"
         }
       ]
