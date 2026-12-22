@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-22T01:12:44Z",
+  "reviewedAt": "2026-12-22T07:13:26Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17888,6 +17888,68 @@
           "title": "Middle East war: Iran threatens US blockade; Filipino worker killed in Saudi port attack",
           "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905",
           "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-coalition-says-it-intercepted-houthi-missile-toward-eastern-province",
+      "date": "2026-12-22",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Eastern Province",
+      "place": "Eastern Province",
+      "country": "Saudi Arabia",
+      "lat": 26.4207,
+      "lon": 50.0888,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi ballistic missile fired toward eastern Saudi Arabia",
+      "summary": "Coalition spokesman Turki al-Maliki claimed early on 22 Dec that air defences intercepted and destroyed a Houthi ballistic missile launched toward eastern Saudi Arabia, Anadolu reported. No casualties or damage were given.",
+      "sources": [
+        {
+          "publisher": "Xinhua",
+          "title": "Saudi-led coalition intercepts ballistic missile, 2 drones launched by Houthis",
+          "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi coalition intercepts Houthi ballistic missile targeting eastern region",
+          "url": "https://aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-coalition-says-it-intercepted-two-houthi-drones-toward-riyadh",
+      "date": "2026-12-22",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Riyadh region",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted two Houthi drones launched toward Riyadh",
+      "summary": "The Saudi-led coalition claimed in a statement dated 22 Dec that air defences intercepted and destroyed two Houthi drones launched toward the Riyadh region, Xinhua and Anadolu reported. No casualties or damage were given.",
+      "sources": [
+        {
+          "publisher": "Xinhua",
+          "title": "Saudi-led coalition intercepts ballistic missile, 2 drones launched by Houthis",
+          "url": "https://english.news.cn/20261222/8ae47e2286494cf0806a4640b798fd69/c.html",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi coalition intercepts Houthi ballistic missile targeting eastern region",
+          "url": "https://aa.com.tr/en/middle-east/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region/4166645",
+          "date": "2026-12-22"
         }
       ]
     }
