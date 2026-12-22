@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-21T13:13:29Z",
+  "reviewedAt": "2026-12-22T01:12:44Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -17826,6 +17826,37 @@
           "title": "Bulk Carrier Hit by Projectile in Strait of Hormuz, UK Maritime Agency Says",
           "url": "https://khaama.com/bulk-carrier-hit-projectile-strait-of-hormuz",
           "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-irgc-missiles-at-patriot-site-ali-al-salem",
+      "date": "2026-12-21",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Iran (IRGC)",
+      "target": "US Patriot missile defence site at Ali Al Salem Air Base",
+      "place": "Ali Al Salem Air Base",
+      "country": "Kuwait",
+      "lat": 29.3467,
+      "lon": 47.5208,
+      "precision": "facility",
+      "confidence": "confirmed",
+      "title": "Iran's IRGC says it fired missiles at US Patriot site at Kuwait's Ali Al Salem base",
+      "summary": "Iran's IRGC said it fired missiles at a US Patriot site at Ali Al Salem Air Base on 21 Dec over a failed US incursion near Jask, Reuters reported. Kuwait's army said it responded to hostile drone and missile threats.",
+      "sources": [
+        {
+          "publisher": "Korea Times (Reuters)",
+          "title": "Iran’s Revolutionary Guards say they struck US Patriot system at Kuwait airbase",
+          "url": "https://www.koreatimes.co.kr/world/20261222/irans-revolutionary-guards-says-they-struck-us-patriot-system-at-kuwait-airbase",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Iran claims missile strike on US Patriot system in Kuwait after alleged Jask attack",
+          "url": "https://gulfnews.com/world/gulf/kuwait/iran-claims-missile-strike-on-us-patriot-system-in-kuwait-after-alleged-jask-attack-1.500792062",
+          "date": "2026-12-22"
         }
       ]
     },
