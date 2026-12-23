@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-22T19:13:30Z",
+  "reviewedAt": "2026-12-23T07:13:53Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18016,6 +18016,37 @@
       ]
     },
     {
+      "id": "2026-12-22-coalition-says-it-struck-houthi-supply-sites-in-taiz",
+      "date": "2026-12-22",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Houthi supply and mobilization sites",
+      "place": "Taiz governorate",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Coalition says it carried out air strikes on Houthi supply and mobilization sites in Taiz",
+      "summary": "Coalition spokesman Turki al-Maliki said on X on 22 Dec the coalition carried out targeted air strikes on Houthi supply and mobilization sites in Taiz province, Anadolu reported. He gave no casualty or damage figures.",
+      "sources": [
+        {
+          "publisher": "Aaj English TV",
+          "title": "Saudi coalition strikes Houthi sites as missiles, drones intercepted",
+          "url": "https://english.aaj.tv/news/330485935/saudi-coalition-strikes-houthi-sites-as-missiles-drones-intercepted",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting western Saudi Arabia",
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia/4167927",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-houthis-claim-attack-on-aramco-facilities-in-riyadh",
       "date": "2026-12-22",
       "time": null,
@@ -18173,6 +18204,62 @@
           "title": "Live - Iran blames US for Iraq killings, security chief vows revenge for assassinations",
           "url": "https://www.iranintl.com/en/liveblog/202612126297",
           "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-us-aircraft-disables-cargo-ship-ken-g-gulf-of-oman",
+      "date": "2026-12-22",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "United States",
+      "target": "Panama-flagged cargo ship (M/V Ken G)",
+      "place": "Gulf of Oman",
+      "country": "Gulf of Oman",
+      "lat": 24.5,
+      "lon": 58.5,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "CENTCOM says US aircraft disabled cargo ship Ken G in the Gulf of Oman under the blockade",
+      "summary": "CENTCOM said a US aircraft struck the Panama-flagged cargo ship Ken G with precision munitions in the Gulf of Oman on 22 Dec after it left Bandar Abbas and ignored warnings. It said the crew was unharmed. Stars and Stripes named it M/V Ken.",
+      "sources": [
+        {
+          "publisher": "Stars and Stripes",
+          "title": "US aircraft disables vessel attempting to breach naval blockade, CENTCOM says",
+          "url": "https://www.stripes.com/theaters/middle_east/2026-12-22/centcom-forces-disable-vessel-gulf-of-oman-23835307.html",
+          "date": "2026-12-22"
+        },
+        {
+          "publisher": "TASS (Russian state media)",
+          "title": "US strikes Panama-flagged commercial ship in Gulf of Oman",
+          "url": "https://tass.com/world/2239681",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-coalition-says-it-intercepted-houthi-cruise-missile-and-drone-toward-west",
+      "date": "2026-12-23",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Western Saudi Arabia",
+      "place": "Western region",
+      "country": "Saudi Arabia",
+      "lat": 21.4225,
+      "lon": 39.8262,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted Houthi cruise missile and drone toward western Saudi Arabia",
+      "summary": "Coalition spokesman Turki al-Maliki claimed in separate posts on X early on 23 Dec that air defences intercepted and destroyed a Houthi cruise missile and a drone launched toward western Saudi Arabia, Anadolu reported. No damage reported.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting western Saudi Arabia",
+          "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-western-saudi-arabia/4167927",
+          "date": "2026-12-23"
         }
       ]
     }
