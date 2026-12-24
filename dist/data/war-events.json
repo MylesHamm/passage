@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-24T07:13:38Z",
+  "reviewedAt": "2026-12-24T13:12:24Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18475,6 +18475,68 @@
           "publisher": "Devdiscourse (ANI)",
           "title": "Houthis claim attacks on Riyadh power station, 2 Saudi refineries",
           "url": "https://www.devdiscourse.com/article/international/4025495-houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tanker-hit-at-anchor-22nm-north-of-sohar",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker at anchor",
+      "place": "Gulf of Oman, about 22 nm north of Sohar",
+      "country": "Oman (Gulf of Oman)",
+      "lat": 24.7084,
+      "lon": 56.7299,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker at anchor hit by unknown projectile about 22 nm north of Sohar, Oman",
+      "summary": "UKMTO said a tanker at anchor about 22 nm north of Sohar was struck by an unknown projectile on 24 Dec, citing local authorities, Reuters reported. Multiple casualties were reported, with no count given. Ship not named.",
+      "sources": [
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Two Tankers Hit off Oman, UKMTO Says",
+          "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Devdiscourse (Reuters)",
+          "title": "Two tankers attacked off Oman, UKMTO says",
+          "url": "https://www.devdiscourse.com/article/international/4025617-two-tankers-attacked-off-oman-ukmto-says",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tug-hit-by-projectile-off-shinas",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Tug attached to an anchored tanker",
+      "place": "Off Shinas, Oman",
+      "country": "Oman (Gulf of Oman)",
+      "lat": 24.7426,
+      "lon": 56.4659,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Tug beside anchored tanker hit by unknown projectile off Shinas, Oman",
+      "summary": "UKMTO first said a tanker at anchor off Shinas was hit by an unknown projectile on 24 Dec, then said the impact was on a tug attached to it, Reuters reported. All crew were safe; no environmental impact. Vessels not named.",
+      "sources": [
+        {
+          "publisher": "Asharq Al-Awsat",
+          "title": "Two Tankers Hit off Oman, UKMTO Says",
+          "url": "https://english.aawsat.com/world/5356387-two-tankers-hit-oman-ukmto-says",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Devdiscourse (Reuters)",
+          "title": "Two tankers attacked off Oman, UKMTO says",
+          "url": "https://www.devdiscourse.com/article/international/4025617-two-tankers-attacked-off-oman-ukmto-says",
           "date": "2026-12-24"
         }
       ]
