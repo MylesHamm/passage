@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-24T13:12:24Z",
+  "reviewedAt": "2026-12-24T19:12:47Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18480,6 +18480,37 @@
       ]
     },
     {
+      "id": "2026-12-24-kuwait-says-air-defences-responding-to-hostile-drones",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Unattributed",
+      "target": "Kuwait",
+      "place": "Kuwait",
+      "country": "Kuwait",
+      "lat": 29.3759,
+      "lon": 47.9774,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Kuwait says its air defences are responding to hostile drones",
+      "summary": "Kuwait's army claimed on 24 Dec that its air defences were responding to hostile drone threats and said explosions heard were interceptions, AFP and Anadolu reported. It named no attacker; no casualties or damage were reported.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (AFP)",
+          "title": "Kuwait army says it is intercepting hostile drones",
+          "url": "https://www.timesofisrael.com/liveblog_entry/kuwait-army-says-it-is-intercepting-hostile-drones",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Anadolu Agency via A News",
+          "title": "Kuwait’s air defenses engage ‘hostile’ drones: Army",
+          "url": "https://www.anews.com.tr/middle-east/2026/12/24/kuwaits-air-defenses-engage-hostile-drones-army",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-tanker-hit-at-anchor-22nm-north-of-sohar",
       "date": "2026-12-24",
       "time": null,
@@ -18494,7 +18525,7 @@
       "precision": "sea-area",
       "confidence": "confirmed",
       "title": "Tanker at anchor hit by unknown projectile about 22 nm north of Sohar, Oman",
-      "summary": "UKMTO said a tanker at anchor about 22 nm north of Sohar was struck by an unknown projectile on 24 Dec, citing local authorities, Reuters reported. Multiple casualties were reported, with no count given. Ship not named.",
+      "summary": "UKMTO said a tanker at anchor about 22 nm north of Sohar was struck by an unknown projectile on 24 Dec, with multiple casualties, Reuters reported. India said the tanker Al Tarf, hit off Shinas, had 3 Indian crew injured and 2 missing.",
       "sources": [
         {
           "publisher": "Asharq Al-Awsat",
@@ -18506,6 +18537,18 @@
           "publisher": "Devdiscourse (Reuters)",
           "title": "Two tankers attacked off Oman, UKMTO says",
           "url": "https://www.devdiscourse.com/article/international/4025617-two-tankers-attacked-off-oman-ukmto-says",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Al Jazeera (AFP)",
+          "title": "Two Indian crew missing after tankers struck off Oman coast",
+          "url": "https://aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "The National",
+          "title": "Three Indian sailors injured and two missing after attack on tanker off Oman",
+          "url": "https://thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman",
           "date": "2026-12-24"
         }
       ]
