@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-24T01:13:19Z",
+  "reviewedAt": "2026-12-24T07:13:38Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18371,6 +18371,111 @@
           "title": "Iran's navy says another vessel hits mine, catches fire near Hormuz",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz",
           "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-coalition-says-it-intercepted-houthi-missile-toward-eastern-province",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Eastern Saudi Arabia",
+      "place": "Eastern Province",
+      "country": "Saudi Arabia",
+      "lat": 26.4207,
+      "lon": 50.0888,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Coalition says it intercepted a Houthi ballistic missile fired toward eastern Saudi Arabia",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on 24 Dec that air defences intercepted and destroyed a Houthi ballistic missile fired toward eastern Saudi Arabia, Reuters and Al Jazeera reported. He said falling debris injured no one.",
+      "sources": [
+        {
+          "publisher": "WHTC (Reuters)",
+          "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+          "url": "https://whtc.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-houthis-claim-attack-on-riyadh-power-station-and-refinery",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Power station No. 10 and a refinery in Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attacks on a Riyadh power station and refinery",
+      "summary": "Houthi spokesman Yahya Saree claimed on 24 Dec attacks on power station number 10 and a refinery in Riyadh, ANI and Reuters reported. The group did not say when. Saudi authorities did not immediately comment; no damage was confirmed.",
+      "sources": [
+        {
+          "publisher": "WHTC (Reuters)",
+          "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+          "url": "https://whtc.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Devdiscourse (ANI)",
+          "title": "Houthis claim attacks on Riyadh power station, 2 Saudi refineries",
+          "url": "https://www.devdiscourse.com/article/international/4025495-houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-houthis-claim-attack-on-yanbu-refinery",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Distillation tower at the Yanbu refinery",
+      "place": "Yanbu",
+      "country": "Saudi Arabia",
+      "lat": 24.0895,
+      "lon": 38.0618,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on a distillation tower at the Yanbu refinery",
+      "summary": "Houthi spokesman Yahya Saree claimed on 24 Dec an attack on a distillation tower at the Yanbu refinery, saying it caused a fire, Reuters and Al Jazeera reported. The group did not say when. Saudi authorities did not immediately comment.",
+      "sources": [
+        {
+          "publisher": "WHTC (Reuters)",
+          "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+          "url": "https://whtc.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+          "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Devdiscourse (ANI)",
+          "title": "Houthis claim attacks on Riyadh power station, 2 Saudi refineries",
+          "url": "https://www.devdiscourse.com/article/international/4025495-houthis-claim-attacks-on-riyadh-power-station-2-saudi-refineries",
+          "date": "2026-12-24"
         }
       ]
     }
