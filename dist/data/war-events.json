@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-25T01:14:54Z",
+  "reviewedAt": "2026-12-25T07:13:31Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18469,6 +18469,37 @@
           "publisher": "Al Jazeera",
           "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
           "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-houthis-claim-attack-on-shedgum-gas-plant",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Shedgum gas plant",
+      "place": "Shedgum gas plant, Eastern Province",
+      "country": "Saudi Arabia",
+      "lat": 25.6516,
+      "lon": 49.3855,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on the Shedgum gas plant in eastern Saudi Arabia",
+      "summary": "The Houthis claimed on 24 Dec an attack on the Shedgum gas plant in the Eastern Province, Reuters reported. Iran International, citing a Houthi Telegram channel, said it caused major fires. Saudi authorities and Aramco did not comment.",
+      "sources": [
+        {
+          "publisher": "WHTC (Reuters)",
+          "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+          "url": "https://whtc.com/2026/12/23/saudi-led-coalition-intercepts-houthi-missile-as-group-claims-attacks-on-kingdom/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Times of Israel (agencies)",
+          "title": "Saudi-led coalition intercepts Houthi missile as Iran-backed group claims attacks",
+          "url": "https://www.timesofisrael.com/saudi-led-coalition-intercepts-houthi-missile-as-iran-backed-group-claims-attacks/",
           "date": "2026-12-24"
         }
       ]
