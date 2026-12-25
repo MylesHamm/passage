@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-25T13:13:22Z",
+  "reviewedAt": "2026-12-25T19:13:09Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18758,6 +18758,37 @@
       ]
     },
     {
+      "id": "2026-12-25-air-attack-hits-fuel-vessel-at-ras-isa-port",
+      "date": "2026-12-25",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Unattributed (Houthis blame Saudi Arabia)",
+      "target": "Vessel unloading fuel",
+      "place": "Ras Isa port, Hodeidah",
+      "country": "Yemen",
+      "lat": 15.2516,
+      "lon": 42.6078,
+      "precision": "facility",
+      "confidence": "confirmed",
+      "title": "Air attack hits a vessel unloading fuel at Yemen's Ras Isa port",
+      "summary": "Two Yemeni military sources told Reuters an air attack hit a vessel unloading fuel at Ras Isa on 25 Dec. Houthi-run Al Masirah blamed Saudi Arabia and claimed 2 killed and 10 wounded. Saudi authorities did not comment.",
+      "sources": [
+        {
+          "publisher": "KFGO (Reuters)",
+          "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+          "url": "https://kfgo.com/2026/12/25/vessel-struck-at-yemens-ras-isa-port-military-sources-say/",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "Al Jazeera (Reuters)",
+          "title": "Air attack kills two at Yemen fuel port",
+          "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-coalition-says-it-intercepted-houthi-drone-toward-riyadh",
       "date": "2026-12-25",
       "time": null,
@@ -18809,6 +18840,37 @@
           "publisher": "Yeni Şafak (Anadolu)",
           "title": "Iran says 2 oil tankers exploded after striking naval mines near Hormuz",
           "url": "https://en.yenisafak.com/world/iran-says-2-oil-tankers-exploded-after-striking-naval-mines-near-hormuz-3727176",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-tanker-hit-by-projectile-66nm-northeast-of-al-jubail",
+      "date": "2026-12-25",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Persian Gulf, about 66 nm northeast of Al Jubail",
+      "country": "Saudi Arabia (Persian Gulf)",
+      "lat": 27.7746,
+      "lon": 50.5329,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by projectile about 66 nm northeast of Al Jubail, Saudi Arabia",
+      "summary": "UKMTO said a projectile struck a tanker about 66 nm northeast of Al Jubail in the Gulf on 25 Dec, causing a fire that was put out, Reuters reported. All crew were safe; no environmental impact. The ship and attacker were not named.",
+      "sources": [
+        {
+          "publisher": "Devdiscourse (Reuters)",
+          "title": "Projectile hits tanker off Al Jubail, Saudi Arabia, UKMTO says",
+          "url": "https://www.devdiscourse.com/article/international/4025901-projectile-hits-tanker-off-al-jubail-saudi-arabia-ukmto-says",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "UK maritime agency: Tanker struck in Persian Gulf, all crew safe after fire extinguished",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished",
           "date": "2026-12-25"
         }
       ]
