@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-24T19:12:47Z",
+  "reviewedAt": "2026-12-25T01:14:54Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18301,6 +18301,37 @@
       ]
     },
     {
+      "id": "2026-12-23-drones-hit-three-tankers-off-basra-oil-port",
+      "date": "2026-12-23",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Tankers Floria, Wildebeest and Stella",
+      "place": "Off Basra oil port, Iraqi waters",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.6819,
+      "lon": 48.8097,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Drones hit three tankers off Iraq's Basra oil port",
+      "summary": "Iraqi officials said drones hit the tankers Floria, Wildebeest and Stella off Basra on 23 Dec, Reuters and Anadolu reported. No casualties; one tanker had minor damage. An Iraqi committee said the drones were not launched from Iraq.",
+      "sources": [
+        {
+          "publisher": "Marine Insight (Reuters, Anadolu)",
+          "title": "3 Oil Tankers Hit By Drones Off Iraq's Basra Port In A Single Day",
+          "url": "https://www.marineinsight.com/oil-tankers-drone-attacks-basra-iraq/",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "News of Bahrain",
+          "title": "Three Tankers Hit Off Basra",
+          "url": "https://www.newsofbahrain.com/en/article/three-tankers-hit-off-basra",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-houthis-say-saudi-strike-on-sanaa-market-kills-one",
       "date": "2026-12-23",
       "time": null,
@@ -18480,6 +18511,43 @@
       ]
     },
     {
+      "id": "2026-12-24-iran-claims-more-tankers-hit-mines-hormuz",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy and Army, claimed)",
+      "target": "Unnamed tankers (claimed)",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran claims more tankers hit mines and caught fire near Hormuz",
+      "summary": "Iran's army claimed 4 tankers caught fire after hitting mines east of Hormuz late on 23 Dec and early 24 Dec, for 11 in two days. The IRGC Navy claimed 3 more on 24 Dec, 1 east and 2 west of the strait. No ships named; not verified.",
+      "sources": [
+        {
+          "publisher": "MENAFN (Anadolu)",
+          "title": "Iran Says 3 Oil Tankers Explode After Hitting Naval Mines In Strait Of Hormuz",
+          "url": "https://menafn.com/1112161713/Iran-Says-3-Oil-Tankers-Explode-After-Hitting-Naval-Mines-In-Strait-Of-Hormuz",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Türkiye Today",
+          "title": "Iran claims 4 more tankers hit mines near Strait of Hormuz",
+          "url": "https://www.turkiyetoday.com/region/iran-claims-4-more-tankers-hit-mines-near-strait-of-hormuz-3235164",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East war: Multiple casualties in tanker attack off Oman as UAE condemns Iran",
+          "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-kuwait-says-air-defences-responding-to-hostile-drones",
       "date": "2026-12-24",
       "time": null,
@@ -18507,6 +18575,43 @@
           "title": "Kuwait’s air defenses engage ‘hostile’ drones: Army",
           "url": "https://www.anews.com.tr/middle-east/2026/12/24/kuwaits-air-defenses-engage-hostile-drones-army",
           "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tanker-attacked-19nm-northeast-of-khasab",
+      "date": "2026-12-24",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker, outbound",
+      "place": "Strait of Hormuz, about 19 nm northeast of Khasab",
+      "country": "Oman",
+      "lat": 26.4069,
+      "lon": 56.4998,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker attacked about 19 nm northeast of Khasab in Strait of Hormuz",
+      "summary": "UKMTO classified as an attack an incident reported by an outbound tanker about 19 nm northeast of Khasab, Oman, on 24 Dec, APA and Gulf News reported. Crew safe, no environmental impact. The ship and attacker were not named.",
+      "sources": [
+        {
+          "publisher": "Newsquawk",
+          "title": "UKMTO has received a report of an incident 19NM northeast of Khasab, Oman.",
+          "url": "https://www.newsquawk.com/headlines/ukmto-has-received-a-report-of-an-incident-19nm-northeast-of-khasab-oman",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "APA",
+          "title": "UKMTO reports another tanker attack in Strait of Hormuz",
+          "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+          "date": "2026-12-24"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Middle East war: Multiple casualties in tanker attack off Oman as UAE condemns Iran",
+          "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+          "date": "2026-12-25"
         }
       ]
     },
