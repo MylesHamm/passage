@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-26T13:12:32Z",
+  "reviewedAt": "2026-12-26T19:12:54Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18927,6 +18927,99 @@
           "title": "UK maritime agency: Tanker struck in Persian Gulf, all crew safe after fire extinguished",
           "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished",
           "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-debris-from-intercepted-houthi-missile-kills-two-in-riyadh",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Debris from intercepted Houthi cruise missile kills two women in Riyadh",
+      "summary": "The coalition said it intercepted a Houthi cruise missile over Riyadh on 26 Dec. Saudi Civil Defense said debris killed 2 women and injured 24, AP reported. The Houthis claimed they struck two power stations in Riyadh.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Coalition: Air defenses down Houthi cruise missile targeting Riyadh",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-down-houthi-cruise-missile-targeting-riyadh-3017843",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "KSAT (AP)",
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "url": "https://ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "The National",
+          "title": "Houthi attacks cause deaths and injuries in Saudi Arabia and Yemen",
+          "url": "https://thenationalnews.com/news/mena/2026/12/26/two-women-killed-by-debris-of-houthi-cruise-missile-in-riyadh",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-drone-strike-on-taiz-school-kills-seven",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis (government claim)",
+      "target": "School sheltering displaced people",
+      "place": "Taiz",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Yemen government says Houthi drone strike on Taiz school kills seven",
+      "summary": "Yemen’s government military spokesman claimed a Houthi drone strike on a Taiz school sheltering displaced people killed 7 civilians and wounded 60 on 26 Dec, Reuters reported. Medics confirmed 7 dead. The Houthis did not comment.",
+      "sources": [
+        {
+          "publisher": "Cyprus Mail (Reuters)",
+          "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says",
+          "url": "https://cyprus-mail.com/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "The New Arab",
+          "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz",
+          "url": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-houthi-media-report-air-strikes-on-hamdan-sanaa",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Unknown (Houthi media claim)",
+      "target": "Hamdan and Qaa al-Munqab districts",
+      "place": "Hamdan district, Sanaa",
+      "country": "Yemen",
+      "lat": 15.5,
+      "lon": 44.083,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi media report air strikes on Sanaa’s Hamdan and Qaa al-Munqab districts",
+      "summary": "Houthi-affiliated media claimed air strikes hit the Hamdan and Qaa al-Munqab districts of Sanaa on 26 Dec, Middle East Eye reported. It was not clear who carried them out or whether there were casualties.",
+      "sources": [
+        {
+          "publisher": "Middle East Eye",
+          "title": "Air strikes hit Yemeni capital of Sanaa",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa",
+          "date": "2026-12-26"
         }
       ]
     },
