@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-25T19:13:09Z",
+  "reviewedAt": "2026-12-26T01:12:52Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18621,16 +18621,16 @@
       "time": null,
       "layer": "missile-drone",
       "type": "drone",
-      "actor": "Unattributed",
-      "target": "Kuwait",
+      "actor": "Kataib Hezbollah (Iraq)",
+      "target": "US base in Kuwait (claimed)",
       "place": "Kuwait",
       "country": "Kuwait",
       "lat": 29.3759,
       "lon": 47.9774,
       "precision": "area",
-      "confidence": "claimed",
-      "title": "Kuwait says its air defences are responding to hostile drones",
-      "summary": "Kuwait's army claimed on 24 Dec that its air defences were responding to hostile drone threats and said explosions heard were interceptions, AFP and Anadolu reported. It named no attacker; no casualties or damage were reported.",
+      "confidence": "confirmed",
+      "title": "Kuwait says hostile drones came from Iraq; Kataib Hezbollah claims attack on US base",
+      "summary": "Kuwait’s army said on 24 Dec its air defences were responding to hostile drone threats. Its foreign ministry said the drones were launched from Iraq. Kataib Hezbollah claimed on 25 Dec it attacked a US base in Kuwait (AFP). No damage given.",
       "sources": [
         {
           "publisher": "Times of Israel (AFP)",
@@ -18643,6 +18643,18 @@
           "title": "Kuwait’s air defenses engage ‘hostile’ drones: Army",
           "url": "https://www.anews.com.tr/middle-east/2026/12/24/kuwaits-air-defenses-engage-hostile-drones-army",
           "date": "2026-12-24"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Iraq’s Kataeb Hezbollah claims Thursday attack on Kuwait",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "Times of Israel (AFP)",
+          "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
+          "url": "https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -18833,13 +18845,19 @@
       "lon": 56.25,
       "precision": "sea-area",
       "confidence": "claimed",
-      "title": "Iran claims two oil tankers exploded after hitting mines near Hormuz",
-      "summary": "The IRGC Navy claimed two oil tankers exploded after hitting mines east of the Strait of Hormuz and north of Ghanam Island since dawn on 25 Dec, Anadolu reported, saying they were in ship to ship transfers. No ships named; not verified.",
+      "title": "Iran claims oil tankers hit mines near Hormuz on 25 Dec",
+      "summary": "The IRGC Navy claimed two oil tankers exploded after hitting mines east of Hormuz and north of Ghanam Island since dawn on 25 Dec. Iran’s army separately claimed 2 more caught fire east of the strait early 25 Dec (Anadolu). Not verified.",
       "sources": [
         {
           "publisher": "Yeni Şafak (Anadolu)",
           "title": "Iran says 2 oil tankers exploded after striking naval mines near Hormuz",
           "url": "https://en.yenisafak.com/world/iran-says-2-oil-tankers-exploded-after-striking-naval-mines-near-hormuz-3727176",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "Yeni Şafak (Anadolu)",
+          "title": "Iran says 2 more oil tankers caught fire after striking naval mines",
+          "url": "https://en.yenisafak.com/world/iran-says-2-more-tankers-caught-fire-after-striking-mines-3727140",
           "date": "2026-12-25"
         }
       ]
