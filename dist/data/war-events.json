@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-26T07:13:23Z",
+  "reviewedAt": "2026-12-26T13:12:32Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18927,6 +18927,37 @@
           "title": "UK maritime agency: Tanker struck in Persian Gulf, all crew safe after fire extinguished",
           "url": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished",
           "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-iran-claims-tanker-hit-mine-east-of-hormuz",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (army navy, claimed)",
+      "target": "Unnamed oil tanker (claimed)",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran claims another tanker hit a mine east of Hormuz on 26 Dec",
+      "summary": "Iran’s army navy claimed a tanker hit mines and caught fire early on 26 Dec after entering a restricted area east of the Strait of Hormuz, Xinhua and Investing.com reported. The ship was not named; the claim was not verified.",
+      "sources": [
+        {
+          "publisher": "Investing.com",
+          "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
+          "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Iran says 5 oil tankers ablaze after hitting mines in Hormuz Strait",
+          "url": "https://english.news.cn/20261226/11a01865df3f403b90aa827825c5e127/c.html",
+          "date": "2026-12-26"
         }
       ]
     }
