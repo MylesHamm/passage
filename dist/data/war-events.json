@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-26T01:12:52Z",
+  "reviewedAt": "2026-12-26T07:13:23Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18832,13 +18832,44 @@
       ]
     },
     {
+      "id": "2026-12-25-houthis-say-saudi-strike-hit-power-station-in-ibb",
+      "date": "2026-12-25",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Power station",
+      "place": "As Saddah district, Ibb",
+      "country": "Yemen",
+      "lat": 14.1658,
+      "lon": 44.375,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthi media say air raids hit a power station in Yemen’s Ibb province",
+      "summary": "Houthi-run Al-Masirah claimed Saudi aircraft struck a power station in As Saddah district, Ibb, on 25 Dec, Shafaq News reported. Al Jazeera cited Houthi media on the raid. No casualties were reported and the coalition did not comment.",
+      "sources": [
+        {
+          "publisher": "Dawn (Al Jazeera)",
+          "title": "Houthi media say air raids hit power station in central Yemen",
+          "url": "https://www.dawn.com/news/2053699/houthi-media-say-air-raids-hit-power-station-in-central-yemen",
+          "date": "2026-12-25"
+        },
+        {
+          "publisher": "Shafaq News",
+          "title": "Saudi Arabia intercepts Houthi drone as fighting intensifies in Yemen",
+          "url": "https://shafaq.com/en/Middle-East/Saudi-Arabia-intercepts-Houthi-drone-as-fighting-intensifies-in-Yemen",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-iran-claims-two-tankers-hit-mines-north-of-ghanam",
       "date": "2026-12-25",
       "time": null,
       "layer": "shipping",
       "type": "mine",
       "actor": "Iran (IRGC Navy, claimed)",
-      "target": "Two unnamed oil tankers (claimed)",
+      "target": "Four unnamed oil tankers (claimed)",
       "place": "Strait of Hormuz",
       "country": "Strait of Hormuz",
       "lat": 26.5667,
@@ -18846,7 +18877,7 @@
       "precision": "sea-area",
       "confidence": "claimed",
       "title": "Iran claims oil tankers hit mines near Hormuz on 25 Dec",
-      "summary": "The IRGC Navy claimed two oil tankers exploded after hitting mines east of Hormuz and north of Ghanam Island since dawn on 25 Dec. Iran’s army separately claimed 2 more caught fire east of the strait early 25 Dec (Anadolu). Not verified.",
+      "summary": "The IRGC Navy claimed 4 tankers exploded after hitting mines on 25 Dec: 2 west of Hormuz and 2 east of it, one north of Ghanam Island (Xinhua). Iran’s army separately claimed 2 caught fire east of the strait early 25 Dec. Not verified.",
       "sources": [
         {
           "publisher": "Yeni Şafak (Anadolu)",
@@ -18859,6 +18890,12 @@
           "title": "Iran says 2 more oil tankers caught fire after striking naval mines",
           "url": "https://en.yenisafak.com/world/iran-says-2-more-tankers-caught-fire-after-striking-mines-3727140",
           "date": "2026-12-25"
+        },
+        {
+          "publisher": "Xinhua (Chinese state media)",
+          "title": "Iran says 4 \"violating\" oil tankers explode after hitting mines in Hormuz Strait",
+          "url": "https://english.news.cn/20261226/cdbc968530a1442ea79d54233237fdcf/c.html",
+          "date": "2026-12-26"
         }
       ]
     },
