@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-27T07:14:05Z",
+  "reviewedAt": "2026-12-27T13:14:16Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19138,6 +19138,68 @@
           "title": "Iran says 5 oil tankers ablaze after hitting mines in Hormuz Strait",
           "url": "https://english.news.cn/20261226/11a01865df3f403b90aa827825c5e127/c.html",
           "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-tanker-hit-by-projectile-69nm-northeast-of-al-jubail",
+      "date": "2026-12-26",
+      "time": "22:45Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Persian Gulf, about 69 nm northeast of Al Jubail",
+      "country": "Saudi Arabia (Persian Gulf)",
+      "lat": 27.8096,
+      "lon": 50.5732,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by projectile about 69 nm northeast of Al Jubail, Saudi Arabia",
+      "summary": "UKMTO said an unknown projectile hit a tanker’s engine room about 69 nm northeast of Jubail at 22:45 GMT on 26 Dec, starting a fire on the upper deck, Anadolu reported. All crew were safe. The ship and attacker were not named.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
+          "url": "https://aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "The New Arab (agencies)",
+          "title": "Tanker struck by unknown projectile off Saudi Arabia",
+          "url": "https://www.newarab.com/news/tanker-struck-unknown-projectile-saudi-arabia",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-iran-claims-tankers-hit-mines-near-hormuz",
+      "date": "2026-12-27",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (IRGC Navy and army navy, claimed)",
+      "target": "Unnamed oil tankers (claimed)",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran claims more tankers hit mines near Hormuz on 27 Dec",
+      "summary": "Iran’s navy claimed 2 tankers caught fire after hitting mines east of Hormuz early 27 Dec (Shafaq News). The IRGC Navy claimed 2 tankers exploded, one north of Ghanam Island, one west of the strait (Press TV). Not verified.",
+      "sources": [
+        {
+          "publisher": "Shafaq News",
+          "title": "Iranian Navy reports two tanker fires near Strait of Hormuz",
+          "url": "https://shafaq.com/en/World/Iranian-Navy-reports-two-tanker-fires-near-Strait-of-Hormuz",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "Press TV (Iranian state media)",
+          "title": "Two tankers suffer explosions in Hormuz; IRGC Navy warns against unauthorized passage",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
+          "date": "2026-12-27"
         }
       ]
     }
