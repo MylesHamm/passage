@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-27T01:14:24Z",
+  "reviewedAt": "2026-12-27T07:14:05Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18863,6 +18863,37 @@
       ]
     },
     {
+      "id": "2026-12-25-houthis-say-strike-hit-amran-power-station",
+      "date": "2026-12-25",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Power station",
+      "place": "Amran",
+      "country": "Yemen",
+      "lat": 15.6594,
+      "lon": 43.9439,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis say a strike on a power station in Amran killed one",
+      "summary": "Houthi-run Health Ministry spokesman Anees al-Asbahi claimed a strike on a power station in Amran city on the night of 25 Dec killed 1 and wounded 10, blaming Saudi Arabia, AP reported. Saudi Arabia did not respond; AP could not verify.",
+      "sources": [
+        {
+          "publisher": "GSM News (AP)",
+          "title": "Yemen's Houthi Health Ministry Says Strikes on Taiz and Amran Killed at Least Two and Wounded More Than Ten",
+          "url": "https://gsmglobalnews.com/article/d20261226-sub15060-yemenstrikes1.html",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "Bozeman Daily Chronicle (AP)",
+          "title": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+          "url": "https://www.bozemandailychronicle.com/wire/business/israeli-fire-kills-at-least-10-people-in-gaza-and-other-mideast-news/article_7e03d733-4bb4-550a-b932-4b3c9cc05cb3.html",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-iran-claims-two-tankers-hit-mines-north-of-ghanam",
       "date": "2026-12-25",
       "time": null,
@@ -19050,6 +19081,31 @@
           "publisher": "NationPress",
           "title": "Houthis claim attacks on Riyadh power stations, Saudi radar",
           "url": "https://www.nationpress.com/international/houthis-claim-hits-on-riyadh-power-stations",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-houthis-say-air-strikes-hit-salif-and-ras-isa-ports",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (claimed by Houthis)",
+      "target": "Salif and Ras Isa ports",
+      "place": "Salif port, Hodeidah",
+      "country": "Yemen",
+      "lat": 15.3086,
+      "lon": 42.6731,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Houthis say air strikes hit the Red Sea ports of Salif and Ras Isa",
+      "summary": "The Houthis claimed air strikes hit Salif and Ras Isa ports in Hodeidah early on 26 Dec, and Houthi-run Al-Masirah blamed Saudi Arabia, Anadolu reported. No casualty figures were given; the claim was not independently verified.",
+      "sources": [
+        {
+          "publisher": "Yeni Safak (Anadolu)",
+          "title": "Houthis say airstrikes targeted 2 Red Sea ports in Yemen",
+          "url": "https://en.yenisafak.com/world/houthis-say-airstrikes-targeted-two-red-sea-ports-in-yemen-3727184",
           "date": "2026-12-26"
         }
       ]
