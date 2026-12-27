@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-26T19:12:54Z",
+  "reviewedAt": "2026-12-27T01:14:24Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19019,6 +19019,37 @@
           "publisher": "Middle East Eye",
           "title": "Air strikes hit Yemeni capital of Sanaa",
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/air-strikes-hit-yemeni-capital-sanaa",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-houthis-claim-attack-on-khamis-mushait-radar",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Radar site",
+      "place": "Khamis Mushait",
+      "country": "Saudi Arabia",
+      "lat": 18.3,
+      "lon": 42.7333,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on radar in Khamis Mushait",
+      "summary": "Houthi spokesman Yahya Sarea claimed on 26 Dec an attack on a radar in Khamis Mushait, saying it was put out of operation, Reuters and NationPress reported. The coalition statement did not mention the site; not verified.",
+      "sources": [
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "Yemen's Houthis say they targeted two power stations in Riyadh as strikes kill seven in Taiz, Yemen",
+          "url": "https://www.jpost.com/middle-east/article-919401",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "NationPress",
+          "title": "Houthis claim attacks on Riyadh power stations, Saudi radar",
+          "url": "https://www.nationpress.com/international/houthis-claim-hits-on-riyadh-power-stations",
           "date": "2026-12-26"
         }
       ]
