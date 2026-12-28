@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-27T19:13:29Z",
+  "reviewedAt": "2026-12-28T01:12:54Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19287,6 +19287,68 @@
           "title": "Two tankers suffer explosions in Hormuz; IRGC Navy warns against unauthorized passage",
           "url": "https://www.presstv.co.uk/Detail/2026/12/27/784190/two-tankers-suffer-explosions-in-hormuz-irgc-navy-warns-against-unauthorized-passage",
           "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-strike-on-mafraq-market-in-taiz",
+      "date": "2026-12-27",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Disputed (the Houthis blame a Saudi airstrike; the government blames a Houthi missile)",
+      "target": "Mafraq market",
+      "place": "Taiz",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Strike on Mafraq market in Taiz kills 18, Houthis say; government blames Houthi missile",
+      "summary": "Houthi-run Al-Masirah claimed a Saudi airstrike on the Mafraq market in southeast Taiz on 27 Dec killed 18 and wounded 21, AFP reported. Yemen's government blamed a Houthi missile. Saudi Arabia did not immediately respond to Reuters.",
+      "sources": [
+        {
+          "publisher": "Al-Monitor (Reuters)",
+          "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+          "url": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "The Standard (AFP)",
+          "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+          "url": "https://www.standardmedia.co.ke/world/article/2001564994/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-tanker-hit-by-projectile-18nm-northeast-of-khasab",
+      "date": "2026-12-27",
+      "time": "19:02Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unknown",
+      "target": "Tanker, inbound",
+      "place": "Strait of Hormuz, about 18 nm northeast of Khasab",
+      "country": "Oman",
+      "lat": 26.3951,
+      "lon": 56.4867,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker hit by unidentified projectile about 18 nm northeast of Khasab",
+      "summary": "UKMTO said an inbound tanker was struck by an unidentified projectile about 18 nm northeast of Khasab, Oman, at 19:02 GMT on 27 Dec, Anadolu and Iran International reported. All crew were safe; no environmental impact. No attacker named.",
+      "sources": [
+        {
+          "publisher": "Iran International",
+          "title": "Tanker hit by unidentified projectile in Strait of Hormuz, UKMTO says",
+          "url": "https://iranintl.com/en/liveblog/202612267802",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
+          "url": "https://aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+          "date": "2026-12-28"
         }
       ]
     }
