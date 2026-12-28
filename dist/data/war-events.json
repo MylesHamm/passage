@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-28T01:12:54Z",
+  "reviewedAt": "2026-12-28T07:12:06Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19249,13 +19249,19 @@
       "precision": "city",
       "confidence": "claimed",
       "title": "Houthis say Saudi strikes hit the presidential palace and other sites in Sanaa",
-      "summary": "Houthi-run Saba claimed Saudi strikes on 27 Dec hit the presidential palace in Sanaa's Tahrir district, a power plant and a clothing warehouse in Bani al-Harith, injuring 7, Anadolu reported. Saudi authorities did not comment.",
+      "summary": "Houthi-run Saba claimed Saudi strikes on 27 Dec hit the presidential palace in Sanaa's Tahrir district, a power plant and a warehouse in Bani al-Harith, injuring 7, Anadolu reported. The coalition called the claims misleading.",
       "sources": [
         {
           "publisher": "Anadolu Agency",
           "title": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa",
           "url": "https://aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130",
           "date": "2026-12-27"
+        },
+        {
+          "publisher": "Express Tribune (Anadolu)",
+          "title": "Saudi-led coalition rejects Houthi claims it targeted presidential palace in Yemen's capital",
+          "url": "https://tribune.com.pk/story/2647795/saudi-led-coalition-rejects-houthi-claims-it-targeted-presidential-palace-in-yemens-capital",
+          "date": "2026-12-28"
         }
       ]
     },
