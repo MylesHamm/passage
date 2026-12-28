@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-28T07:12:06Z",
+  "reviewedAt": "2026-12-28T13:12:37Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19231,6 +19231,68 @@
           "title": "Saudi-led coalition intercepts 2 Houthi drones targeting western Saudi Arabia",
           "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204",
           "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-houthis-claim-attack-on-18th-brigade-hq-in-jazan",
+      "date": "2026-12-27",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Saudi army 18th Brigade headquarters",
+      "place": "Jazan",
+      "country": "Saudi Arabia",
+      "lat": 16.8892,
+      "lon": 42.5511,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attack on Saudi army 18th Brigade headquarters in Jazan",
+      "summary": "Houthi spokesman Yahya Sarea claimed on 27 Dec an attack on the headquarters of the Saudi army 18th Brigade in Jazan, claiming significant casualties, Xinhua and Roya News reported. Saudi authorities did not comment; not verified.",
+      "sources": [
+        {
+          "publisher": "Roya News",
+          "title": "Houthis claim 4 operations targeting Riyadh, Jeddah , Jizan",
+          "url": "https://en.royanews.tv/news/77681",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Yemen's Houthis claim responsibility for attacks on Saudi power stations, Jeddah port",
+          "url": "https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-houthis-claim-renewed-attack-on-riyadh-power-station-8",
+      "date": "2026-12-27",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis",
+      "target": "Power Station No. 8 and a sensitive site in Riyadh",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim renewed attack on Riyadh Power Station No. 8",
+      "summary": "Houthi spokesman Yahya Sarea claimed on 27 Dec a renewed attack on Riyadh Power Station No. 8 and an attack on a sensitive site in Riyadh, Xinhua and Roya News reported. No weapon was named; the claims were not independently verified.",
+      "sources": [
+        {
+          "publisher": "Roya News",
+          "title": "Houthis claim 4 operations targeting Riyadh, Jeddah , Jizan",
+          "url": "https://en.royanews.tv/news/77681",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "Xinhua",
+          "title": "Yemen's Houthis claim responsibility for attacks on Saudi power stations, Jeddah port",
+          "url": "https://english.news.cn/20261228/0c0f1411f5c143c585d6ea33c6cca503/c.html",
+          "date": "2026-12-28"
         }
       ]
     },
