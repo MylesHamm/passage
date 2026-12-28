@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-28T13:12:37Z",
+  "reviewedAt": "2026-12-28T19:12:28Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -18962,6 +18962,37 @@
       ]
     },
     {
+      "id": "2026-12-26-coalition-says-it-acted-against-four-ships-at-ras-isa",
+      "date": "2026-12-26",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition",
+      "target": "Four vessels at the Ras Isa anchorage",
+      "place": "Ras Isa port",
+      "country": "Yemen",
+      "lat": 15.2167,
+      "lon": 42.6167,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Coalition says it acted against four ships accused of supplying the Houthis at Ras Isa",
+      "summary": "The Saudi-led coalition said on 26 Dec it took action against four vessels it accused of smuggling supplies to the Houthis via Ras Isa, without saying what action. JMIC said the four were reportedly struck. No casualties reported.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Coalition takes action against four vessels accused of smuggling supplies to Houthis",
+          "url": "https://www.arabnews.pk/saudi-arabia/coalition-takes-action-against-four-vessels-accused-of-smuggling-supplies-to-houthis-3011140",
+          "date": "2026-12-26"
+        },
+        {
+          "publisher": "gCaptain",
+          "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+          "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-debris-from-intercepted-houthi-missile-kills-two-in-riyadh",
       "date": "2026-12-26",
       "time": null,
@@ -19216,21 +19247,33 @@
       "layer": "missile-drone",
       "type": "drone",
       "actor": "Houthis",
-      "target": "Western Saudi Arabia",
+      "target": "Western Saudi Arabia and the Riyadh region",
       "place": "Western region",
       "country": "Saudi Arabia",
       "lat": 21.4225,
       "lon": 39.8262,
       "precision": "area",
       "confidence": "claimed",
-      "title": "Coalition says it intercepted two Houthi drones toward western Saudi Arabia",
-      "summary": "Coalition spokesman Turki al-Maliki claimed on X on 27 Dec that air defences intercepted and destroyed two drones launched by the Houthis toward western Saudi Arabia, Anadolu reported. No targets, casualties or damage were given.",
+      "title": "Coalition says it intercepted three Houthi drones toward western Saudi Arabia and Riyadh",
+      "summary": "Coalition spokesman Turki al-Maliki claimed on X on 27 Dec that air defences intercepted two Houthi drones toward western Saudi Arabia (Anadolu), then a third toward Riyadh, three in all (Middle East Eye). No damage given.",
       "sources": [
         {
           "publisher": "Anadolu Agency",
           "title": "Saudi-led coalition intercepts 2 Houthi drones targeting western Saudi Arabia",
           "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204",
           "date": "2026-12-27"
+        },
+        {
+          "publisher": "Middle East Eye",
+          "title": "Saudi-led coalition says it intercepted three Houthi drones launched at Saudi Arabia",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-three-houthi-drones-launched",
+          "date": "2026-12-27"
+        },
+        {
+          "publisher": "SANA (Syrian state media)",
+          "title": "Saudi air defenses downed three Houthi drones, coalition says",
+          "url": "https://sana.sy/en/international/2372106/",
+          "date": "2026-12-28"
         }
       ]
     },
