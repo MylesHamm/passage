@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-29T07:15:05Z",
+  "reviewedAt": "2026-12-29T13:13:50Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19464,6 +19464,37 @@
       ]
     },
     {
+      "id": "2026-12-28-nakilat-lng-carrier-bu-samra-hit-in-hormuz",
+      "date": "2026-12-28",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Qatari LNG carrier Bu Samra (Nakilat)",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Nakilat LNG carrier Bu Samra hit by unidentified objects in the Strait of Hormuz",
+      "summary": "Nakilat said its LNG carrier Bu Samra was hit by multiple unidentified objects while transiting the Strait of Hormuz on 28 Dec, QNA and Anadolu reported. No crew were injured; damage was being assessed. No attacker named.",
+      "sources": [
+        {
+          "publisher": "Qatar Tribune (QNA)",
+          "title": "Nakilat LNG carrier Bu Samra hit by multiple unidentified objects in Strait of Hormuz",
+          "url": "https://www.qatar-tribune.com/article/271941/latest-news/nakilat-lng-carrier-bu-samra-hit-by-multiple-unidentified-objects-in-strait-of-hormuz",
+          "date": "2026-12-29"
+        },
+        {
+          "publisher": "Yeni Safak (Anadolu)",
+          "title": "Qatari LNG tanker struck by unidentified objects in Hormuz, none injured",
+          "url": "https://en.yenisafak.com/world/qatari-lng-tanker-bu-samra-struck-in-strait-of-hormuz-3727277",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-tanker-hit-by-projectile-7nm-north-of-khasab",
       "date": "2026-12-28",
       "time": null,
@@ -19509,7 +19540,7 @@
       "precision": "sea-area",
       "confidence": "confirmed",
       "title": "Tanker hit by unknown projectile about 9 nm east of Kumzar",
-      "summary": "UKMTO said an outbound tanker was struck by an unknown projectile about 9 nm east of Kumzar, Oman, on 28 Dec, injuring one crew member, Middle East Eye and Arab News reported. The ship continued under its own power. No attacker named.",
+      "summary": "UKMTO said a ship struck about 9 nm east of Kumzar on 28 Dec had one crew member injured. India's shipping minister later said Indian seafarer Tudar Bellarmine Fernando was killed on the bulk carrier Ocean Freedom. No attacker named.",
       "sources": [
         {
           "publisher": "Middle East Eye",
@@ -19521,6 +19552,18 @@
           "publisher": "Arab News",
           "title": "2 tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
           "url": "https://www.arabnews.com/middle-east/2-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-3018102",
+          "date": "2026-12-29"
+        },
+        {
+          "publisher": "Baird Maritime",
+          "title": "Seafarer killed after projectiles strike at least four vessels in Strait of Hormuz over three-day period",
+          "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/strait-hormuz-vessels-projectile-strikes",
+          "date": "2026-12-29"
+        },
+        {
+          "publisher": "Antigua News",
+          "title": "Drone attack kills sailor on Antigua and Barbuda-flagged ship in Hormuz",
+          "url": "https://antigua.news/2026/12/29/ocean-freedom-antigua-barbuda-drone-attack-hormuz",
           "date": "2026-12-29"
         }
       ]
@@ -19583,6 +19626,37 @@
           "publisher": "Yeni Safak (Anadolu)",
           "title": "Iran’s Revolutionary Guard Navy says 3 tankers hit sea mines in Hormuz",
           "url": "https://en.yenisafak.com/world/three-tankers-hit-sea-mines-in-strait-of-hormuz-irgc-says-3727275",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-projectile-explodes-near-tanker-42nm-south-of-al-faw",
+      "date": "2026-12-29",
+      "time": "10:55Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Tanker",
+      "place": "About 42 nm south of Al Faw, Iraq",
+      "country": "Iraq (northern Persian Gulf)",
+      "lat": 29.2763,
+      "lon": 48.4722,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Projectile explodes near tanker about 42 nm south of Iraq's Al Faw; no damage",
+      "summary": "UKMTO said an unidentified projectile exploded near a tanker's starboard side about 42 nm south of Al Faw at 10:55 GMT on 29 Dec, Anadolu and Reuters reported. No damage, casualties or environmental impact were reported.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Projectile explodes near tanker off Iraq's Al-Faw: UKMTO",
+          "url": "https://www.aa.com.tr/en/middle-east/projectile-explodes-near-tanker-off-iraq-s-al-faw-ukmto/4174684",
+          "date": "2026-12-29"
+        },
+        {
+          "publisher": "Devdiscourse (Reuters)",
+          "title": "Projectile explodes near tanker off Iraq, UKMTO says",
+          "url": "https://www.devdiscourse.com/article/international/4026682-projectile-explodes-near-tanker-off-iraq-ukmto-says",
           "date": "2026-12-29"
         }
       ]
