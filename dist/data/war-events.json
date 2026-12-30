@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-30T13:12:48Z",
+  "reviewedAt": "2026-12-30T19:12:25Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19762,6 +19762,37 @@
           "publisher": "Gulf News",
           "title": "Another tanker hit in Hormuz: UKMTO issues fresh warning as Gulf shipping risks mount",
           "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-houthis-claim-attacks-on-riyadh-power-station-jeddah-and-jazan-ports",
+      "date": "2026-12-30",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "drone",
+      "actor": "Houthis",
+      "target": "Power station in Riyadh; Jeddah Port; Jazan Economic Port and a tanker there; Abha airport",
+      "place": "Riyadh",
+      "country": "Saudi Arabia",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis claim attacks on a Riyadh power station, Jeddah and Jazan ports and Abha airport",
+      "summary": "Houthi spokesman Yahya Saree claimed on 30 Dec four attacks, on a power station in Riyadh, Jeddah Port, Jazan Economic Port and a tanker there, and Abha airport, Anadolu and Reuters reported. No weapon named. Saudi Arabia did not confirm.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Houthis claim 4 attacks targeting infrastructure in Saudi Arabia",
+          "url": "https://aa.com.tr/en/middle-east/houthis-claim-4-attacks-targeting-infrastructure-in-saudi-arabia/4176092",
+          "date": "2026-12-30"
+        },
+        {
+          "publisher": "Jerusalem Post (Reuters)",
+          "title": "'Siege for a siege': Houthis claim four attacks on Saudi infrastructure, vow to continue strikes",
+          "url": "https://www.jpost.com/middle-east/article-919848",
           "date": "2026-12-30"
         }
       ]
