@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-31T01:12:46Z",
+  "reviewedAt": "2026-12-31T07:13:22Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19829,6 +19829,37 @@
       ]
     },
     {
+      "id": "2026-12-30-iran-navy-claims-six-tankers-hit-mines-east-of-hormuz",
+      "date": "2026-12-30",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (army navy and IRGC Navy, claimed)",
+      "target": "Unnamed tankers (claimed)",
+      "place": "East of the Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran's navy claims six tankers caught fire after hitting mines east of Hormuz",
+      "summary": "Iran's navy claimed six tankers caught fire after hitting mines east of the Strait of Hormuz from the night of 29 Dec into 30 Dec, Press TV reported. The IRGC Navy claimed two tankers exploded early 30 Dec. No ships named. Not verified.",
+      "sources": [
+        {
+          "publisher": "The Defense Post",
+          "title": "Iran’s Navy Says Four Tankers Hit Mines in Hormuz Overnight, Guards Claim Two More",
+          "url": "https://thedefensepost.com/2026/12/30/iran-hormuz-tankers-mines/",
+          "date": "2026-12-30"
+        },
+        {
+          "publisher": "Press TV (Iranian state media)",
+          "title": "Two more tankers hit sea mines after violating maritime regulations in Strait of Hormuz: Iran Navy",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/30/784479/another-tanker-hits-sea-mine-after-violating-maritime-regulations-in-hormuz-iran-navy",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-missile-strike-on-residential-taiz",
       "date": "2026-12-30",
       "time": null,
@@ -19887,6 +19918,68 @@
           "title": "Tanker at Saudi refinery hit by projectile, maritime agency says",
           "url": "https://www.timesofisrael.com/liveblog_entry/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency-says/",
           "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-vehicle-carrier-hit-by-projectile-5nm-east-of-fujairah",
+      "date": "2026-12-30",
+      "time": "07:00Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Vehicle carrier",
+      "place": "About 5 nm east of Fujairah",
+      "country": "United Arab Emirates (Gulf of Oman)",
+      "lat": 25.1222,
+      "lon": 56.4264,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Vehicle carrier hit by projectile and set on fire about 5 nm east of Fujairah",
+      "summary": "UKMTO said an unidentified projectile struck a vehicle carrier about 5 nm east of Fujairah at 07:00 UTC on 30 Dec, starting a fire on board, Anadolu and Reuters reported. No casualty details were given. No attacker named.",
+      "sources": [
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Vehicle carrier hit by projectile, catches fire off UAE’s Fujairah: UKMTO",
+          "url": "https://www.aa.com.tr/en/middle-east/vehicle-carrier-hit-by-projectile-catches-fire-off-uae-s-fujairah-ukmto/4175550",
+          "date": "2026-12-30"
+        },
+        {
+          "publisher": "Oman Observer (Reuters)",
+          "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+          "url": "https://www.omanobserver.om/article/1201829/world/region/projectile-hits-vehicle-carrier-in-gulf-of-oman-ukmto-says",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-iran-claims-seven-tankers-hit-mines-in-hormuz",
+      "date": "2026-12-31",
+      "time": null,
+      "layer": "shipping",
+      "type": "mine",
+      "actor": "Iran (army, claimed)",
+      "target": "Seven unnamed tankers (claimed)",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "claimed",
+      "title": "Iran claims seven tankers caught fire after hitting mines in the Strait of Hormuz",
+      "summary": "Iran's army claimed on 31 Dec, via state media, that seven tankers had caught fire after hitting naval mines in the Strait of Hormuz since 11:30 pm on 30 Dec, Reuters reported. No ships named. Reuters could not verify it.",
+      "sources": [
+        {
+          "publisher": "Cyprus Mail (Reuters)",
+          "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+          "url": "https://cyprus-mail.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz",
+          "date": "2026-12-31"
+        },
+        {
+          "publisher": "Arab News (Reuters)",
+          "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+          "url": "https://www.arabnews.com/middle-east/iran-fire-breaks-out-in-7-tankers-after-colliding-with-naval-mines-in-the-strait-of-hormuz-3018371",
+          "date": "2026-12-31"
         }
       ]
     }
