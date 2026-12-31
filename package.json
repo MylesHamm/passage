@@ -19,7 +19,7 @@
     "check:events": "node scripts/check-events.mjs && node --test test/war-events.test.mjs test/curated-events.test.mjs test/ops-events.test.mjs"
   },
   "dependencies": {
-    "ws": "8.23.0"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "wrangler": "4.149.0"
