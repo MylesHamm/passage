@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2026-12-30T19:12:25Z",
+  "reviewedAt": "2026-12-31T01:12:46Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19793,6 +19793,68 @@
           "publisher": "Jerusalem Post (Reuters)",
           "title": "'Siege for a siege': Houthis claim four attacks on Saudi infrastructure, vow to continue strikes",
           "url": "https://www.jpost.com/middle-east/article-919848",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-houthis-say-saudi-strike-on-vehicle-in-dhale-kills-12",
+      "date": "2026-12-30",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi-led coalition (Houthi claim)",
+      "target": "Vehicle",
+      "place": "Dhale governorate",
+      "country": "Yemen",
+      "lat": 13.6957,
+      "lon": 44.7314,
+      "precision": "area",
+      "confidence": "claimed",
+      "title": "Houthis say a Saudi airstrike on a vehicle in Dhale killed 12",
+      "summary": "A spokesman for the Houthi-run health ministry claimed a Saudi airstrike on a vehicle in Al Dalea province on 30 Dec killed 12 people, Reuters reported. IANS said Saba placed it in Qatabah district. Saudi Arabia had no immediate comment.",
+      "sources": [
+        {
+          "publisher": "Yahoo News (Reuters)",
+          "title": "Saudi airstrike kills 12 people in Yemen, Houthi health ministry says",
+          "url": "https://www.yahoo.com/news/articles/saudi-airstrike-kills-12-people-132833322.html",
+          "date": "2026-12-30"
+        },
+        {
+          "publisher": "Social News XYZ (IANS)",
+          "title": "Houthis claim 12 killed in Saudi airstrike in Southern Yemen",
+          "url": "https://www.socialnews.xyz/2026/12/30/houthis-claim-12-killed-in-saudi-airstrike-in-southern-yemen",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-30-missile-strike-on-residential-taiz",
+      "date": "2026-12-30",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Houthis (government claim)",
+      "target": "Residential areas of Taiz city",
+      "place": "Taiz",
+      "country": "Yemen",
+      "lat": 13.5795,
+      "lon": 44.0209,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Missile hits residential Taiz; government blames Houthis, who deny it",
+      "summary": "Yemen’s government military claimed the Houthis fired a ballistic missile into residential Taiz on 30 Dec. A Taiz health official told AP 2 were killed and over 50 hurt; local authorities told Arab News over 40 were hurt. Houthis denied it.",
+      "sources": [
+        {
+          "publisher": "Arab News",
+          "title": "Houthi missile kills civilians in Taiz as Yemeni forces press offensive",
+          "url": "https://www.arabnews.com/middle-east/houthi-missile-kills-civilians-in-taiz-as-yemeni-forces-press-offensive-3018278",
+          "date": "2026-12-30"
+        },
+        {
+          "publisher": "Pittsburgh Post-Gazette (AP)",
+          "title": "Airstrikes reported across Yemen and Saudi Arabia",
+          "url": "https://www.post-gazette.com/nation-world/yemen-saudi-arabia-houthis-israel-JYYNFISMB2CMXZONQWGRM24QAU/",
           "date": "2026-12-30"
         }
       ]
