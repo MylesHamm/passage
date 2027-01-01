@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2027-01-01T07:12:33Z",
+  "reviewedAt": "2027-01-01T13:12:47Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -20004,7 +20004,7 @@
       "precision": "sea-area",
       "confidence": "claimed",
       "title": "Iran claims seven tankers caught fire after hitting mines in the Strait of Hormuz",
-      "summary": "Iran's army claimed on 31 Dec, via state media, that seven tankers had caught fire after hitting naval mines in the Strait of Hormuz since 11:30 pm on 30 Dec, Reuters reported. No ships named. Reuters could not verify it.",
+      "summary": "Iran’s army claimed via state media that seven tankers caught fire after hitting mines in Hormuz from late 30 Dec, Reuters reported. On 31 Dec the IRGC Navy claimed four more tankers and the navy two more, Anadolu reported. Not verified.",
       "sources": [
         {
           "publisher": "Cyprus Mail (Reuters)",
@@ -20016,6 +20016,12 @@
           "publisher": "Arab News (Reuters)",
           "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
           "url": "https://www.arabnews.com/middle-east/iran-fire-breaks-out-in-7-tankers-after-colliding-with-naval-mines-in-the-strait-of-hormuz-3018371",
+          "date": "2026-12-31"
+        },
+        {
+          "publisher": "Anadolu Agency",
+          "title": "Iran’s Revolutionary Guards say 4 tankers caught fire in Strait of Hormuz",
+          "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guards-say-4-tankers-caught-fire-in-strait-of-hormuz/4177350",
           "date": "2026-12-31"
         }
       ]
@@ -20047,6 +20053,37 @@
           "publisher": "The Week",
           "title": "Two Indian seafarers missing after projectile strikes oil tanker in Strait of Hormuz",
           "url": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-tanker-explosion-9nm-north-of-sohar",
+      "date": "2026-12-31",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unattributed",
+      "target": "Unnamed tanker",
+      "place": "Gulf of Oman, about 9 nm north of Sohar",
+      "country": "Oman (Gulf of Oman)",
+      "lat": 24.4919,
+      "lon": 56.7299,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker reports explosion from unknown projectile about 9 nm north of Sohar, Oman",
+      "summary": "UKMTO said a tanker reported an explosion on its port side from an unknown projectile about 9 nm north of Sohar late on 31 Dec, Reuters reported. No casualties were reported. Damage unknown. Ship not named; no attacker named.",
+      "sources": [
+        {
+          "publisher": "Times of Israel (Reuters)",
+          "title": "Tanker reports explosion caused by unknown projectile off Oman’s Sohar",
+          "url": "https://www.timesofisrael.com/liveblog_entry/tanker-reports-explosion-casued-by-unknown-projectile-off-omans-sohar",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "The Defense Post",
+          "title": "Projectile Causes Explosion on Tanker off Oman’s Sohar, UKMTO Says",
+          "url": "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/",
           "date": "2027-01-01"
         }
       ]
