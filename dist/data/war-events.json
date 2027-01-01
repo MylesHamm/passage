@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2027-01-01T13:12:47Z",
+  "reviewedAt": "2027-01-01T19:12:27Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -20084,6 +20084,37 @@
           "publisher": "The Defense Post",
           "title": "Projectile Causes Explosion on Tanker off Oman’s Sohar, UKMTO Says",
           "url": "https://thedefensepost.com/2027/01/01/projectile-causes-explosion-on-tanker-off-omans-sohar-ukmto-says/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-projectile-lands-near-tanker-10nm-north-of-sohar",
+      "date": "2027-01-01",
+      "time": "16:00Z",
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "Unnamed tanker",
+      "place": "Gulf of Oman, about 10 nm north of Sohar",
+      "country": "Oman (Gulf of Oman)",
+      "lat": 24.5086,
+      "lon": 56.7299,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Unidentified projectile lands in the sea near a tanker about 10 nm north of Sohar, Oman",
+      "summary": "UKMTO said a third party reported an unidentified projectile landed in the sea close to a tanker about 10 nm north of Sohar at 16:00 GMT on 1 Jan, Anadolu reported. All crew were safe and the ship was not damaged. No attacker named.",
+      "sources": [
+        {
+          "publisher": "A News (Anadolu)",
+          "title": "Unidentified projectile lands near tanker off coast of Oman: UKMTO",
+          "url": "https://www.anews.com.tr/world/2027/01/01/unidentified-projectile-lands-near-tanker-off-coast-of-oman-ukmto",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "Iran International",
+          "title": "Unidentified projectile lands near tanker off Oman, UKMTO says",
+          "url": "https://www.iranintl.com/en/liveblog/202612267802",
           "date": "2027-01-01"
         }
       ]
