@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2027-01-01T01:12:46Z",
+  "reviewedAt": "2027-01-01T07:12:33Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -19967,7 +19967,7 @@
       "precision": "area",
       "confidence": "claimed",
       "title": "Saudi-led coalition says it intercepted a Houthi ballistic missile fired at Riyadh",
-      "summary": "The Saudi-led coalition claimed it intercepted a Houthi ballistic missile fired toward the Riyadh region early 31 Dec, after the Houthis warned people to leave Al Majdoul Tower, Reuters reported. No damage or casualties were reported.",
+      "summary": "The Saudi-led coalition claimed it intercepted a Houthi ballistic missile fired toward the Riyadh region early 31 Dec, Reuters reported, then a cruise missile and a drone aimed at Riyadh, IANS reported. No damage or casualties reported.",
       "sources": [
         {
           "publisher": "The Express Tribune (Reuters)",
@@ -19980,6 +19980,12 @@
           "title": "Saudi-Led Coalition Says It Intercepted Houthi Missile Fired at Riyadh",
           "url": "https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/",
           "date": "2026-12-31"
+        },
+        {
+          "publisher": "Telangana Today (IANS)",
+          "title": "Saudi-led coalition says Houthi missile, drones intercepted",
+          "url": "https://telanganatoday.com/saudi-led-coalition-says-houthi-missile-drones-intercepted",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -20011,6 +20017,37 @@
           "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
           "url": "https://www.arabnews.com/middle-east/iran-fire-breaks-out-in-7-tankers-after-colliding-with-naval-mines-in-the-strait-of-hormuz-3018371",
           "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-tanker-al-faya-attacked-in-hormuz-three-crew-missing",
+      "date": "2026-12-31",
+      "time": null,
+      "layer": "shipping",
+      "type": "shipping-attack",
+      "actor": "Unidentified",
+      "target": "MT Al Faya, Liberia-flagged VLCC",
+      "place": "Strait of Hormuz",
+      "country": "Strait of Hormuz",
+      "lat": 26.5667,
+      "lon": 56.25,
+      "precision": "sea-area",
+      "confidence": "confirmed",
+      "title": "Tanker Al Faya hit by projectile in the Strait of Hormuz, three crew missing",
+      "summary": "India said the Liberia-flagged VLCC Al Faya was attacked while transiting the Strait of Hormuz on 31 Dec, PTI reported. India’s shipping minister said a projectile hit it and three crew, two Indian, were missing. No attacker named.",
+      "sources": [
+        {
+          "publisher": "The Hans India (PTI)",
+          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+          "url": "https://www.thehansindia.com/news/international/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz-1158220",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "The Week",
+          "title": "Two Indian seafarers missing after projectile strikes oil tanker in Strait of Hormuz",
+          "url": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html",
+          "date": "2027-01-01"
         }
       ]
     }
