@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2027-01-02T01:13:39Z",
+  "reviewedAt": "2027-01-02T07:13:51Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -20165,12 +20165,18 @@
       "precision": "city",
       "confidence": "confirmed",
       "title": "US and Israel resume strikes on Iran; blasts reported in Tehran and other cities",
-      "summary": "Trump and Israel’s military said the US and Israel struck Iran on 1 Jan in Operation True Alliance. Al Jazeera reported blasts in 11 cities including Tehran, Mashhad and Qom, and state media reported strikes in Bandar Abbas. No toll yet.",
+      "summary": "The US and Israel struck Iran on 1 Jan; Al Jazeera reported blasts in 11 cities including Tehran. Iranian state media reported a 2 year old killed and eight injured, and state TV confirmed Saeed Jalili’s death, AP reported.",
       "sources": [
         {
           "publisher": "Al Jazeera",
           "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
           "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "PBS NewsHour (AP)",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
           "date": "2027-01-01"
         },
         {
@@ -20215,6 +20221,142 @@
           "title": "Some 30 ballistic missiles fired by Iran at Israel so far",
           "url": "https://www.timesofisrael.com/liveblog_entry/some-30-ballistic-missiles-fired-by-iran-at-israel-so-far/",
           "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-iran-fires-seven-ballistic-missiles-at-al-kharj",
+      "date": "2027-01-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Iran",
+      "target": "Al Kharj, site of a base hosting US troops",
+      "place": "Al Kharj",
+      "country": "Saudi Arabia",
+      "lat": 24.1556,
+      "lon": 47.312,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "Saudi Arabia intercepts seven ballistic missiles fired from Iran at Al Kharj",
+      "summary": "Saudi Arabia’s defence ministry said it intercepted five ballistic missiles launched from Iran toward Al Kharj early on 2 Jan, then two more, Reuters reported. Al Kharj hosts a base with US troops. No damage or casualties were reported.",
+      "sources": [
+        {
+          "publisher": "PBS NewsHour (AP)",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "KFGO (Reuters)",
+          "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+          "url": "https://kfgo.com/2027/01/01/saudi-arabia-says-it-intercepts-five-missiles-launched-from-iran-reserves-right-to-respond/",
+          "date": "2027-01-02"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Iran attacks Gulf states and Israel as Jordan shoots down seven missiles",
+          "url": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-jordan-destroys-seven-iranian-ballistic-missiles",
+      "date": "2027-01-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Iran",
+      "target": "Jordan",
+      "place": "Jordan",
+      "country": "Jordan",
+      "lat": 31.9539,
+      "lon": 35.9106,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Jordan says it destroyed seven ballistic missiles fired from Iran",
+      "summary": "Jordan’s armed forces said they destroyed seven ballistic missiles launched from Iranian territory toward the kingdom on 2 Jan, Petra and AFP reported. No casualties were reported.",
+      "sources": [
+        {
+          "publisher": "Petra (Jordanian state news agency)",
+          "title": "Armed Forces Destroy Seven Ballistic Missiles from Iran",
+          "url": "https://petra.gov.jo/en/news/armed-forces-destroy-seven-ballistic-missiles-from-iran",
+          "date": "2027-01-02"
+        },
+        {
+          "publisher": "Times of Israel (AFP)",
+          "title": "Jordan says it shot down seven ballistic missiles fired by Iran",
+          "url": "https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-kuwait-air-defences-respond-to-iranian-missiles",
+      "date": "2027-01-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Iran",
+      "target": "Kuwait",
+      "place": "Kuwait",
+      "country": "Kuwait",
+      "lat": 29.3759,
+      "lon": 47.9774,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Kuwait says its air defences are responding to an Iranian missile attack",
+      "summary": "Kuwait’s military said its air defences were responding to an Iranian missile attack early on 2 Jan and sirens sounded across the country, KUNA reported. The IRGC claimed it hit a drone control centre at Ali Al Salem; not verified.",
+      "sources": [
+        {
+          "publisher": "Yahoo News (AP)",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+          "url": "https://www.yahoo.com/news/world/articles/iranian-state-media-reports-explosions-224108629.html",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "PBS NewsHour (AP)",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "Gulf News",
+          "title": "Iran attacks Gulf states and Israel as Jordan shoots down seven missiles",
+          "url": "https://gulfnews.com/world/gulf/iran-attacks-gulf-states-and-israel-as-jordan-shoots-down-seven-missiles-1.500802968",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-us-israeli-strikes-hit-fordo-nuclear-site",
+      "date": "2027-01-02",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "United States and Israel",
+      "target": "Fordo nuclear facility",
+      "place": "Fordo nuclear facility",
+      "country": "Iran",
+      "lat": 34.8848,
+      "lon": 50.9955,
+      "precision": "facility",
+      "confidence": "claimed",
+      "title": "Iran says US and Israeli strikes hit the Fordo nuclear facility",
+      "summary": "Iran’s Atomic Energy Organization claimed US and Israeli strikes early on 2 Jan hit the Fordo nuclear facility, AP reported. It said there was no risk to people or the nearby area. The extent of damage was not given.",
+      "sources": [
+        {
+          "publisher": "Yahoo News (AP)",
+          "title": "US and Israel launch joint campaign against Iran as unpopular war intensifies again",
+          "url": "https://www.yahoo.com/news/world/articles/iranian-state-media-reports-explosions-224108629.html",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "PBS NewsHour (AP)",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+          "date": "2027-01-01"
         }
       ]
     }
