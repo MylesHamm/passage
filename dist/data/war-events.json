@@ -1,6 +1,6 @@
 {
   "schema": "passage-war-events/v1",
-  "reviewedAt": "2027-01-01T19:12:27Z",
+  "reviewedAt": "2027-01-02T01:13:39Z",
   "basis": "Curated from cited reporting; locations are the named place, not a precise impact point.",
   "events": [
     {
@@ -20089,6 +20089,37 @@
       ]
     },
     {
+      "id": "2027-01-01-houthis-say-saudi-strike-on-amran-cement-housing-kills-11",
+      "date": "2027-01-01",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "Saudi Arabia (claimed by Houthis)",
+      "target": "Housing at a cement factory",
+      "place": "Amran",
+      "country": "Yemen",
+      "lat": 15.6594,
+      "lon": 43.9439,
+      "precision": "city",
+      "confidence": "claimed",
+      "title": "Houthis claim Saudi strike on cement factory housing north of Sanaa killed 11",
+      "summary": "Houthi-run Al Masirah TV claimed a Saudi airstrike on housing at a cement factory north of Sanaa on 1 Jan killed 11 and wounded 17, Reuters reported. Reuters verified video of the aftermath in Amran. Saudi officials did not comment.",
+      "sources": [
+        {
+          "publisher": "ThePrint (Reuters)",
+          "title": "Yemen’s Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+          "url": "https://theprint.in/world/yemens-houthi-run-al-masirah-tv-says-11-killed-in-saudi-airstrike-north-of-sanaa/3142315/",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "The New Arab (Reuters)",
+          "title": "11 killed in Saudi airstrike north of Sanaa: Houthi media",
+          "url": "https://www.newarab.com/news/11-killed-saudi-airstrike-north-sanaa-houthi-media",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-projectile-lands-near-tanker-10nm-north-of-sohar",
       "date": "2027-01-01",
       "time": "16:00Z",
@@ -20116,6 +20147,74 @@
           "title": "Unidentified projectile lands near tanker off Oman, UKMTO says",
           "url": "https://www.iranintl.com/en/liveblog/202612267802",
           "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-us-israel-resume-strikes-on-iran-tehran",
+      "date": "2027-01-01",
+      "time": null,
+      "layer": "strikes-on-iran-yemen",
+      "type": "air-strike",
+      "actor": "United States and Israel",
+      "target": "Iranian military commanders, missile sites and air defenses",
+      "place": "Tehran",
+      "country": "Iran",
+      "lat": 35.6892,
+      "lon": 51.389,
+      "precision": "city",
+      "confidence": "confirmed",
+      "title": "US and Israel resume strikes on Iran; blasts reported in Tehran and other cities",
+      "summary": "Trump and Israel’s military said the US and Israel struck Iran on 1 Jan in Operation True Alliance. Al Jazeera reported blasts in 11 cities including Tehran, Mashhad and Qom, and state media reported strikes in Bandar Abbas. No toll yet.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+          "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "Nikkei Asia (Reuters)",
+          "title": "US and Israel resume strikes on Iran after months-long lull",
+          "url": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/us-and-israel-resume-strikes-on-iran-after-months-long-lull",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-iran-fires-ballistic-missiles-at-israel",
+      "date": "2027-01-02",
+      "time": null,
+      "layer": "missile-drone",
+      "type": "missile",
+      "actor": "Iran",
+      "target": "Israel",
+      "place": "Tel Aviv",
+      "country": "Israel",
+      "lat": 32.0853,
+      "lon": 34.7818,
+      "precision": "area",
+      "confidence": "confirmed",
+      "title": "Iran fires about 30 ballistic missiles at Israel after US and Israeli strikes",
+      "summary": "Iranian state TV said Iran began firing missiles at Israel early on 2 Jan. Israel’s military put the count at about 30 ballistic missiles; sirens sounded in central Israel, Jerusalem and the north. No direct injuries were reported.",
+      "sources": [
+        {
+          "publisher": "Al Jazeera",
+          "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+          "url": "https://aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+          "date": "2027-01-01"
+        },
+        {
+          "publisher": "Times of Israel",
+          "title": "No reports of injuries amid ongoing Iranian missile attacks",
+          "url": "https://www.timesofisrael.com/liveblog_entry/no-reports-of-injuries-amid-ongoing-iranian-missile-attacks/",
+          "date": "2027-01-02"
+        },
+        {
+          "publisher": "Times of Israel",
+          "title": "Some 30 ballistic missiles fired by Iran at Israel so far",
+          "url": "https://www.timesofisrael.com/liveblog_entry/some-30-ballistic-missiles-fired-by-iran-at-israel-so-far/",
+          "date": "2027-01-02"
         }
       ]
     }
